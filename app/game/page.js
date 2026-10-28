@@ -5,7 +5,7 @@ import { useSearchParams } from "next/navigation";
 import GameBoard from "@/components/game/GameBoard";
 import FlowerFormation from "@/components/game/FlowerFormation";
 import PageLoader from "@/components/PageLoader";
-import GameCompanion from "@/components/game/AraihanGuide";
+import GameCompanion, { preloadAraihanCharacter } from "@/components/game/AraihanGuide";
 import companionStyles from "@/components/game/AraihanGuide.module.css";
 import { hasAllPetals } from "@/lib/gameRules.mjs";
 import { countriesData } from "@/lib/gameData";
@@ -28,6 +28,7 @@ import { playGuideAudio } from "@/lib/gameSpeech.mjs";
 export default function GamePage() {
   const [mounted, setMounted] = useState(false);
   useEffect(() => { setMounted(true); }, []);
+  useEffect(() => { preloadAraihanCharacter(); }, []);
   const { locale, isLoading: translationsLoading } = useTranslation();
   const searchParams = useSearchParams();
   useEffect(() => {

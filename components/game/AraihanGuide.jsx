@@ -10,6 +10,8 @@ import styles from './AraihanGuide.module.css';
 
 const AraihanCharacter = dynamic(() => import('./AraihanCharacter'), { ssr: false });
 
+export const preloadAraihanCharacter = () => AraihanCharacter.preload?.();
+
 export default function GameCompanion({ gameState, petalsCollected, cardType, cardData, cardEvent, quizMessage, isMuted, onToggleMute, skipInitialNarration, stopInitialNarration }) {
   const { locale, messages } = useTranslation();
   const copy = messages.gameGuide;
