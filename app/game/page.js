@@ -24,12 +24,11 @@ import VictoryScreen from "@/components/game/VictoryScreen";
 import FlowerDetailsReveal from "@/components/game/FlowerDetailsReveal";
 import PollinatorQuiz from "@/components/game/PollinatorQuiz";
 import { playGuideAudio } from "@/lib/gameSpeech.mjs";
-import guideAudio from "@/lib/gameGuideAudio.json";
 
 export default function GamePage() {
   const [mounted, setMounted] = useState(false);
   useEffect(() => { setMounted(true); }, []);
-  const { locale, messages, isLoading: translationsLoading } = useTranslation();
+  const { locale, isLoading: translationsLoading } = useTranslation();
   const searchParams = useSearchParams();
   useEffect(() => {
     const requestedLocale = searchParams?.get("lang");
@@ -115,10 +114,9 @@ export default function GamePage() {
 
   const startGame = () => {
     stopWelcomeNarration();
-    const welcome = messages?.gameGuide?.welcome;
     const narration = playGuideAudio({
       Audio: window.Audio,
-      audioSrc: guideAudio[locale]?.[welcome],
+      audioSrc: `/game/araihan/${locale}/welcome.mp3`,
       onStatus: status => { if (status === "retry") setWelcomeNarrationStarted(false); },
     });
     welcomeNarrationStop.current = narration.stop;

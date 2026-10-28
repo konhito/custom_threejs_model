@@ -1,13 +1,14 @@
 "use client";
 
-import { useEffect, useRef, useState } from 'react';
-import { speakGuide } from '@/lib/gameSpeech.mjs';
-import guideAudio from '@/lib/gameGuideAudio.json';
+import { useCallback, useEffect, useRef, useState } from 'react';
+import { playGuideAudio, speakGuide } from '@/lib/gameSpeech.mjs';
 
 export function useGameVoice({ message, locale, enabled, isMuted, repeat, skipInitialNarration = false, stopInitialNarration }) {
   const [status, setStatus] = useState('ready');
   const [voiceVersion, setVoiceVersion] = useState(0);
   const shouldSkipInitialNarration = useRef(skipInitialNarration);
+  const directMessage = useRef(null);
+  const narrationStop = useRef(null);
   useEffect(() => {
     const synthesis = window.speechSynthesis;
     const update = () => setVoiceVersion(version => version + 1);
@@ -20,8 +21,20 @@ export function useGameVoice({ message, locale, enabled, isMuted, repeat, skipIn
       shouldSkipInitialNarration.current = false;
       return;
     }
+    if (directMessage.current === message) {
+      directMessage.current = null;
+      return;
+    }
+    narrationStop.current?.();
     stopInitialNarration?.();
-    return speakGuide({ synthesis: window.speechSynthesis, Utterance: window.SpeechSynthesisUtterance, Audio: window.Audio, audioSrc: guideAudio[locale]?.[message], text: message, locale, onStatus: setStatus });
+    let active = true;
+    let stop = () => {};
+    import('@/lib/gameGuideAudio.json').then(({ default: guideAudio }) => {
+      if (!active) return;
+      stop = speakGuide({ synthesis: window.speechSynthesis, Utterance: window.SpeechSynthesisUtterance, Audio: window.Audio, audioSrc: guideAudio[locale]?.[message], text: message, locale, onStatus: setStatus });
+      narrationStop.current = stop;
+    });
+    return () => { active = false; stop(); };
   }, [message, locale, enabled, isMuted, repeat, voiceVersion, stopInitialNarration]);
   useEffect(() => {
     let active = true;
@@ -32,5 +45,12 @@ export function useGameVoice({ message, locale, enabled, isMuted, repeat, skipIn
     });
     return () => { active = false; };
   }, [enabled, status, isMuted]);
-  return enabled && !isMuted ? status : 'ready';
+  const speakImmediately = useCallback((text, audioSrc) => {
+    narrationStop.current?.();
+    stopInitialNarration?.();
+    directMessage.current = text;
+    const narration = playGuideAudio({ Audio: window.Audio, audioSrc, onStatus: setStatus });
+    narrationStop.current = narration.stop;
+  }, [stopInitialNarration]);
+  return { status: enabled && !isMuted ? status : 'ready', speakImmediately };
 }

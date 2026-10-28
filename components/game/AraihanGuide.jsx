@@ -18,7 +18,7 @@ export default function GameCompanion({ gameState, petalsCollected, cardType, ca
   const minionName = copy.cardNames[cardData?.id] || copy.minion;
   const context = getGuideMessage({ state: gameState, cardType, petalCount: petalsCollected, quizMessage, copy, minionName, countryId: cardData?.country?.id });
   const message = helpContext === context ? copy.rules : context;
-  const status = useGameVoice({ message, locale, enabled: gameState !== 'intro', isMuted, repeat: `${repeat}:${cardEvent}`, skipInitialNarration, stopInitialNarration });
+  const { status, speakImmediately } = useGameVoice({ message, locale, enabled: gameState !== 'intro', isMuted, repeat: `${repeat}:${cardEvent}`, skipInitialNarration, stopInitialNarration });
 
   return <aside className={styles.dock} aria-label={`Araihan · ${copy.subtitle}`}>
     <div className={styles.inner}>
@@ -29,7 +29,7 @@ export default function GameCompanion({ gameState, petalsCollected, cardType, ca
         <div className={styles.controls}>
           <button type="button" onClick={() => { setRepeat(value => value + 1); if (isMuted) onToggleMute(); }}><RotateCcw size={16}/>{copy.replay}</button>
           <button type="button" onClick={onToggleMute} aria-pressed={isMuted}>{isMuted ? <VolumeX size={16}/> : <Volume2 size={16}/>}{isMuted ? copy.unmute : copy.mute}</button>
-          <button type="button" onClick={() => { setHelpContext(context); setRepeat(value => value + 1); }}><CircleHelp size={16}/>{copy.help}</button>
+          <button type="button" onClick={() => { setHelpContext(context); if (isMuted) onToggleMute(); speakImmediately(copy.rules, `/game/araihan/${locale}/rules.mp3`); setRepeat(value => value + 1); }}><CircleHelp size={16}/>{copy.help}</button>
         </div>
         {(status === 'unavailable' || status === 'retry') && <p role="status" className={styles.status}>{copy[status]}</p>}
       </div>

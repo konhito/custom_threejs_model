@@ -1,6 +1,6 @@
 "use client";
 import { useState, useCallback } from "react";
-import { getPetalPath, getCardBackPath, minionTypes, guardianTypes } from "@/lib/gameData";
+import { getPetalPath, getCardBackPath } from "@/lib/gameData";
 
 export function useGameAssets({ selectedCountry, setGameState }) {
   const [isLoadingAssets, setIsLoadingAssets] = useState(false);
@@ -20,9 +20,6 @@ export function useGameAssets({ selectedCountry, setGameState }) {
     if (selectedCountry) {
       for (let i = 1; i <= 6; i++) promises.push(loadImage(getPetalPath(selectedCountry.folder, i)));
     }
-    minionTypes.forEach((m) => promises.push(loadImage(m.image)));
-    guardianTypes.forEach((g) => promises.push(loadImage(g.image)));
-
     try {
       await Promise.race([Promise.all(promises), new Promise((r) => setTimeout(r, 5000))]);
     } catch {}
