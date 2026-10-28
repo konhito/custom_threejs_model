@@ -663,6 +663,5 @@ body {
 }
 
 @media (max-width: 767px) {
-  .wildfire-banner { position: relative; top: auto; }
+  :root[data-announcements-hidden="true"] .wildfire-banner { visibility: hidden; pointer-events: none; }
 }
-
