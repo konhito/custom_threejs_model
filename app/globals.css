@@ -661,3 +661,8 @@ body {
 @media (max-width: 380px) {
   :root { --site-banner-height: 12rem; }
 }
+
+@media (max-width: 767px) {
+  .wildfire-banner { position: relative; top: auto; }
+}
+
