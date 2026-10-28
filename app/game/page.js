@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useEffect } from "react";
+import { useState, useEffect, useRef, useCallback } from "react";
 import { useSearchParams } from "next/navigation";
 import GameBoard from "@/components/game/GameBoard";
 import FlowerFormation from "@/components/game/FlowerFormation";
@@ -23,11 +23,13 @@ import GlobeAnimation from "@/components/game/GlobeAnimation";
 import VictoryScreen from "@/components/game/VictoryScreen";
 import FlowerDetailsReveal from "@/components/game/FlowerDetailsReveal";
 import PollinatorQuiz from "@/components/game/PollinatorQuiz";
+import { playGuideAudio } from "@/lib/gameSpeech.mjs";
+import guideAudio from "@/lib/gameGuideAudio.json";
 
 export default function GamePage() {
   const [mounted, setMounted] = useState(false);
   useEffect(() => { setMounted(true); }, []);
-  const { locale, isLoading: translationsLoading } = useTranslation();
+  const { locale, messages, isLoading: translationsLoading } = useTranslation();
   const searchParams = useSearchParams();
   useEffect(() => {
     const requestedLocale = searchParams?.get("lang");
@@ -47,6 +49,13 @@ export default function GamePage() {
   const [hasGuardian, setHasGuardian] = useState(false);
   const [collectedPetals, setCollectedPetals] = useState([]);
   const [quizMessage, setQuizMessage] = useState("");
+  const [welcomeNarrationStarted, setWelcomeNarrationStarted] = useState(false);
+  const welcomeNarrationStop = useRef(null);
+  const stopWelcomeNarration = useCallback(() => {
+    welcomeNarrationStop.current?.();
+    welcomeNarrationStop.current = null;
+  }, []);
+  useEffect(() => stopWelcomeNarration, [stopWelcomeNarration]);
 
   // Hooks
   const { isLoading } = useGameLoader();
@@ -104,17 +113,31 @@ export default function GamePage() {
 
   if (!mounted || translationsLoading) return <PageLoader isLoading />;
 
+  const startGame = () => {
+    stopWelcomeNarration();
+    const welcome = messages?.gameGuide?.welcome;
+    const narration = playGuideAudio({
+      Audio: window.Audio,
+      audioSrc: guideAudio[locale]?.[welcome],
+      onStatus: status => { if (status === "retry") setWelcomeNarrationStarted(false); },
+    });
+    welcomeNarrationStop.current = narration.stop;
+    setWelcomeNarrationStarted(narration.started);
+    markIntroSeen();
+    handleStartButtonClick();
+  };
+
   return (
     <div className={`${companionStyles.page} min-h-screen relative overflow-x-hidden overflow-y-auto ${gameState === "playing" ? "bg-[#174538] text-white" : gameState === "completed" ? "text-black" : "bg-black text-white"}`}>
       <PageLoader isLoading={isLoading} />
 
       <GameBackground isLoading={isLoading} />
 
-      {showStartButton && gameState === "intro" && <GameIntroScreen onStart={() => { markIntroSeen(); handleStartButtonClick(); }} />}
+      {showStartButton && gameState === "intro" && <GameIntroScreen onStart={startGame} />}
 
       {gameState === "intro" && <MuteButton isMuted={isMuted} onToggle={toggleMute} gameState={gameState} isLoadingAssets={isLoadingAssets} />}
 
-      {!isLoading && gameState !== "intro" && <GameCompanion gameState={gameState} petalsCollected={petalsCollected} cardType={lastCardType} cardData={lastCardData} cardEvent={cardEvent} quizMessage={quizMessage} isMuted={isMuted} onToggleMute={toggleMute} />}
+      {!isLoading && gameState !== "intro" && <GameCompanion gameState={gameState} petalsCollected={petalsCollected} cardType={lastCardType} cardData={lastCardData} cardEvent={cardEvent} quizMessage={quizMessage} isMuted={isMuted} onToggleMute={toggleMute} skipInitialNarration={welcomeNarrationStarted} stopInitialNarration={stopWelcomeNarration} />}
 
       <div className={`${companionStyles.scenes} relative z-10 container mx-auto px-2 py-2 md:py-4 ${gameState === "playing" ? "min-h-screen" : "h-screen"} flex flex-col`}>
 

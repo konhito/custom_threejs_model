@@ -1,12 +1,13 @@
 "use client";
 
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { speakGuide } from '@/lib/gameSpeech.mjs';
 import guideAudio from '@/lib/gameGuideAudio.json';
 
-export function useGameVoice({ message, locale, enabled, isMuted, repeat }) {
+export function useGameVoice({ message, locale, enabled, isMuted, repeat, skipInitialNarration = false, stopInitialNarration }) {
   const [status, setStatus] = useState('ready');
   const [voiceVersion, setVoiceVersion] = useState(0);
+  const shouldSkipInitialNarration = useRef(skipInitialNarration);
   useEffect(() => {
     const synthesis = window.speechSynthesis;
     const update = () => setVoiceVersion(version => version + 1);
@@ -15,8 +16,13 @@ export function useGameVoice({ message, locale, enabled, isMuted, repeat }) {
   }, []);
   useEffect(() => {
     if (!enabled || isMuted || !message) return;
+    if (shouldSkipInitialNarration.current) {
+      shouldSkipInitialNarration.current = false;
+      return;
+    }
+    stopInitialNarration?.();
     return speakGuide({ synthesis: window.speechSynthesis, Utterance: window.SpeechSynthesisUtterance, Audio: window.Audio, audioSrc: guideAudio[locale]?.[message], text: message, locale, onStatus: setStatus });
-  }, [message, locale, enabled, isMuted, repeat, voiceVersion]);
+  }, [message, locale, enabled, isMuted, repeat, voiceVersion, stopInitialNarration]);
   useEffect(() => {
     let active = true;
     import('@/lib/soundUtils').then(({ default: sound }) => {

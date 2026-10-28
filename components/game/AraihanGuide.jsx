@@ -10,7 +10,7 @@ import styles from './AraihanGuide.module.css';
 
 const AraihanCharacter = dynamic(() => import('./AraihanCharacter'), { ssr: false });
 
-export default function GameCompanion({ gameState, petalsCollected, cardType, cardData, cardEvent, quizMessage, isMuted, onToggleMute }) {
+export default function GameCompanion({ gameState, petalsCollected, cardType, cardData, cardEvent, quizMessage, isMuted, onToggleMute, skipInitialNarration, stopInitialNarration }) {
   const { locale, messages } = useTranslation();
   const copy = messages.gameGuide;
   const [repeat, setRepeat] = useState(0);
@@ -18,7 +18,7 @@ export default function GameCompanion({ gameState, petalsCollected, cardType, ca
   const minionName = copy.cardNames[cardData?.id] || copy.minion;
   const context = getGuideMessage({ state: gameState, cardType, petalCount: petalsCollected, quizMessage, copy, minionName, countryId: cardData?.country?.id });
   const message = helpContext === context ? copy.rules : context;
-  const status = useGameVoice({ message, locale, enabled: gameState !== 'intro', isMuted, repeat: `${repeat}:${cardEvent}` });
+  const status = useGameVoice({ message, locale, enabled: gameState !== 'intro', isMuted, repeat: `${repeat}:${cardEvent}`, skipInitialNarration, stopInitialNarration });
 
   return <aside className={styles.dock} aria-label={`Araihan · ${copy.subtitle}`}>
     <div className={styles.inner}>

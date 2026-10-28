@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { speakGuide } from '../lib/gameSpeech.mjs';
+import { playGuideAudio, speakGuide } from '../lib/gameSpeech.mjs';
 
 function fixture(voices = [{lang:'es-ES',localService:true}]) {
   const statuses = [];
@@ -61,4 +61,18 @@ test('bundled narration works without device voices and stops on mute or navigat
   assert.equal(timers.size,0);
   player.onerror();
   assert.equal(statuses.at(-1),'ready');
+});
+
+test('welcome narration can begin directly from the Play tap on mobile', () => {
+  let player;
+  class Audio {
+    constructor(src) { this.src = src; player = this; }
+    play() { this.played = true; return Promise.resolve(); }
+    pause() { this.paused = true; }
+  }
+  const narration = playGuideAudio({ Audio, audioSrc: '/game/araihan/en/welcome.mp3' });
+  assert.equal(narration.started, true);
+  assert.equal(player.played, true);
+  narration.stop();
+  assert.equal(player.paused, true);
 });
