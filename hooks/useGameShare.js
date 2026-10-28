@@ -1,16 +1,22 @@
 "use client";
 import { useState, useCallback } from "react";
+import { useTranslation } from "@/lib/useTranslation";
 
 export function useGameShare({ selectedCountry }) {
   const [isSharing, setIsSharing] = useState(false);
+  const { locale, t } = useTranslation();
 
   const handleShare = useCallback(async () => {
     if (isSharing || !selectedCountry) return;
     setIsSharing(true);
 
     try {
-      const shareText = `🌸 I just restored the ${selectedCountry.flowerName} in the Guardians of Flowers game!\n\n✨ Play now at aquamundi.org/game`;
-      const shareUrl = "https://aquamundi.org/game";
+      const spanish = locale === "es";
+      const flowerName = spanish ? t(`countries.${selectedCountry.id.toLowerCase()}.flowerName`) : selectedCountry.flowerName;
+      const countryName = spanish ? t(`countries.${selectedCountry.id.toLowerCase()}.name`) : selectedCountry.country;
+      const shareText = spanish ? `¡He devuelto el ${flowerName} al jardín en Guardianes de las Flores!` : `I restored the ${flowerName} in Guardians of the Flowers!`;
+      const shareUrl = `https://aquamundi.org/game${spanish ? "?lang=es" : ""}`;
+      const shareTitle = spanish ? "Guardianes de las Flores — ¡Victoria!" : "Guardians of the Flowers — Victory!";
 
       const canvas = document.createElement("canvas");
       const ctx = canvas.getContext("2d");
@@ -34,11 +40,11 @@ export function useGameShare({ selectedCountry }) {
       ctx.fillStyle = "#7c3aed";
       ctx.font = "bold 72px Arial, sans-serif";
       ctx.textAlign = "center";
-      ctx.fillText("🌟 VICTORY! 🌟", canvas.width / 2, 120);
+      ctx.fillText(spanish ? "¡VICTORIA!" : "VICTORY!", canvas.width / 2, 120);
 
       ctx.fillStyle = "#059669";
       ctx.font = "bold 48px Arial, sans-serif";
-      ctx.fillText(selectedCountry.flowerName, canvas.width / 2, 200);
+      ctx.fillText(flowerName, canvas.width / 2, 200);
 
       ctx.fillStyle = "#6b7280";
       ctx.font = "italic 32px Arial, sans-serif";
@@ -46,15 +52,15 @@ export function useGameShare({ selectedCountry }) {
 
       ctx.fillStyle = "#10b981";
       ctx.font = "bold 36px Arial, sans-serif";
-      ctx.fillText(selectedCountry.country, canvas.width / 2, 310);
+      ctx.fillText(countryName, canvas.width / 2, 310);
 
       ctx.fillStyle = "#7c3aed";
       ctx.font = "bold 42px Arial, sans-serif";
-      ctx.fillText("🏆 Guardian of Nature 🏆", canvas.width / 2, 390);
+      ctx.fillText(spanish ? "Guardián de la Naturaleza" : "Guardian of Nature", canvas.width / 2, 390);
 
       ctx.fillStyle = "#ec4899";
       ctx.font = "bold 38px Arial, sans-serif";
-      ctx.fillText("6/6 Petals • 100% Complete • Perfect!", canvas.width / 2, 450);
+      ctx.fillText(spanish ? "6/6 pétalos · Flor restaurada" : "6/6 petals · Flower restored", canvas.width / 2, 450);
 
       ctx.fillStyle = "rgba(59, 130, 246, 0.2)";
       ctx.fillRect(250, 490, 700, 80);
@@ -66,33 +72,29 @@ export function useGameShare({ selectedCountry }) {
       ctx.font = "bold 44px monospace";
       ctx.fillText("🎮 aquamundi.org/game", canvas.width / 2, 545);
 
-      canvas.toBlob(async (blob) => {
-        try {
+      const blob = await new Promise(resolve => canvas.toBlob(resolve, "image/png"));
+      if (!blob) throw new Error("Image export failed");
           const file = new File([blob], "flower-victory.png", { type: "image/png" });
           if (navigator.share && navigator.canShare?.({ files: [file] })) {
-            await navigator.share({ title: "Guardians of Flowers - Victory!", text: shareText, url: shareUrl, files: [file] });
+            await navigator.share({ title: shareTitle, text: shareText, url: shareUrl, files: [file] });
           } else if (navigator.share) {
-            await navigator.share({ title: "Guardians of Flowers - Victory!", text: shareText, url: shareUrl });
+            await navigator.share({ title: shareTitle, text: shareText, url: shareUrl });
           } else {
             const link = document.createElement("a");
             link.download = "flower-victory.png";
             link.href = URL.createObjectURL(blob);
             link.click();
-            await navigator.clipboard.writeText(shareText + "\n" + shareUrl);
-            alert("✅ Victory screenshot downloaded!\n📋 Message copied to clipboard!\n\n" + shareText);
+            URL.revokeObjectURL(link.href);
+            let copied = false;
+            try { await navigator.clipboard?.writeText(shareText + "\n" + shareUrl); copied = Boolean(navigator.clipboard); } catch {}
+            alert(spanish ? `Imagen descargada.${copied ? " Mensaje copiado." : ""}` : `Image downloaded.${copied ? " Message copied." : ""}`);
           }
-        } catch {}
-      }, "image/png");
-    } catch {
-      const fallback = `🌸 I restored the ${selectedCountry.flowerName}!\nPlay at aquamundi.org/game`;
-      if (navigator.clipboard) {
-        await navigator.clipboard.writeText(fallback);
-        alert("📋 Copied to clipboard!\n\n" + fallback);
-      }
+    } catch (error) {
+      if (error.name !== "AbortError") alert(locale === "es" ? "No se pudo compartir. Inténtalo de nuevo." : "Sharing failed. Please try again.");
     } finally {
       setIsSharing(false);
     }
-  }, [isSharing, selectedCountry]);
+  }, [isSharing, selectedCountry, locale, t]);
 
   return { isSharing, handleShare };
 }

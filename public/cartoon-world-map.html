@@ -689,5 +689,25 @@
 
 </svg>
 </div>
+<script>
+if (new URLSearchParams(location.search).get('lang') === 'es') {
+  document.documentElement.lang = 'es';
+  document.title = 'Mapa del mundo';
+  const labels = {
+    'Atlantic': 'Atlántico', 'Pacific': 'Pacífico', 'Ocean': 'Océano',
+    'S. Atlantic': 'Atlántico S.', 'Indian Ocean': 'Océano Índico', 'S. Pacific': 'Pacífico S.',
+    'North America': 'América del Norte', 'South America': 'América del Sur',
+    'Europe': 'Europa', 'Africa': 'África', 'Asia': 'Asia', 'Australia': 'Australia',
+    'Antarctica': 'Antártida', 'Greenland': 'Groenlandia',
+    'Equator': 'Ecuador', 'Tropic of Cancer': 'Trópico de Cáncer', 'Tropic of Capricorn': 'Trópico de Capricornio',
+    'W': 'O', '✦ WORLD MAP ✦': '✦ MAPA DEL MUNDO ✦',
+    'Cartoon World Map · Not to Scale · For Illustrative Purposes': 'Mapa ilustrado del mundo · Sin escala · Solo ilustrativo'
+  };
+  document.querySelectorAll('svg text').forEach(node => {
+    const label = labels[node.textContent.trim()];
+    if (label) node.textContent = label;
+  });
+}
+</script>
 </body>
 </html>

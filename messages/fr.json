@@ -683,7 +683,7 @@
     "guardianOfNature": "Gardien de la Nature",
     "inspirationalQuote": "Chaque fleur que vous restaurez redonne vie à la nature",
     "playAt": "Jouez sur",
-    "continueToNext": "Continuer vers la prochaine fleur",
+    "continueToNext": "Découvrir cette fleur",
     "flowerRestored": "Votre fleur a été restaurée et ajoutée au jardin",
     "howToPlay": "Comment Jouer",
     "yesLetsPlay": "Oui, jouons !",
@@ -718,7 +718,7 @@
     "petal3": "Pétale 3 collecté ! Les fleurs ne sont pas seulement belles — elles jouent un rôle crucial dans la pollinisation, aidant les plantes à se reproduire et à prospérer.",
     "petal4": "Pétale 4 collecté ! Les fleurs nationales comme celle de {country} représentent l'identité culturelle et le lien avec la terre. Elles racontent des histoires d'histoire et de tradition.",
     "petal5": "Pétale 5 collecté ! La conservation des fleurs protège des écosystèmes entiers. Quand nous protégeons les fleurs, nous protégeons les pollinisateurs et la faune qui en dépendent.",
-    "petal6": "Pétale 6 collecté ! Vous avez collecté tous les pétales ! Chaque pétale que vous avez trouvé nous enseigne l'importance de préserver notre monde naturel pour les générations futures.",
+    "petal6": "Pétale 6 collecté ! Chaque pétale nous apprend à préserver la nature pour les générations futures.",
     "minionReset": "Vous avez révélé le sbire {minionName}. L'écosystème recule. Nous devons recommencer…",
     "guardianContinue": "Vous avez activé un Gardien. L'espoir est avec vous — continuez !",
     "guardianSavedFull": "Le Gardien vous a protégé du sbire ! Continuez votre quête."
@@ -728,7 +728,8 @@
     "subtitle": "Fidèle Écuyer de Nahiara",
     "intro": "Bonjour, je suis Araihan, fidèle écuyer de Nahiara. Bienvenue dans le jeu de Nahiara et les Gardiens des Fleurs. J'ai un peu sommeil… et j'adore les bonbons naturels : fraises, framboises, mûres… Mais je n'aime pas du tout les bonbons transformés. Amusons-nous ensemble. Voulez-vous jouer avec moi ?"
   },
-  "countries": { "pakistan": {
+  "countries": {
+    "pakistan": {
       "name": "Pakistan",
       "flowerName": "Jasmin",
       "scientificName": "Jasminum officinale",
@@ -1118,7 +1119,9 @@
           "guardian": "Protecteurs Sans Peur Du Renouveau Des Sanctuaires Immortels Divins Protégés De Justice Inexorable ! "
         }
       }
-    } }, "minions": {
+    }
+  },
+  "minions": {
     "climateChange": {
       "name": "Changement Climatique",
       "message": "Vous avez révélé le sbire du Changement Climatique. L'écosystème recule. Nous devons recommencer…"
@@ -1428,5 +1431,117 @@
     "reject": "Reject optional",
     "configure": "Configure",
     "accept": "Accept selected"
+  },
+  "gameGuide": {
+    "subtitle": "Ton compagnon d’aventure",
+    "ready": "À tes côtés",
+    "speaking": "Araihan parle",
+    "replay": "Réécouter",
+    "mute": "Couper le son",
+    "unmute": "Activer le son",
+    "help": "Expliquer les règles",
+    "unavailable": "Aucune voix disponible dans cette langue. Tu peux toujours lire mes conseils.",
+    "retry": "Appuie sur Réécouter pour activer la voix.",
+    "welcome": "Bonjour ! Je suis Araihan, le fidèle écuyer de Nahiara. Je suis à tes côtés. Trouve six pétales pour rendre sa fleur au jardin.",
+    "rules": "Touche une carte pour la découvrir. Il faut les six pétales, dans n’importe quel ordre. Un gardien te protège une fois. Si un sbire apparaît sans protection, nous recommençons.",
+    "complete": "Tu as maintenant les six pétales ! Ta fleur est complète. Découvrons comment en prendre soin et qui la pollinise.",
+    "details": "Voici l’histoire de ta fleur. Ouvre les fiches pour découvrir son habitat, sa culture et son pollinisateur. Ensuite, nous essaierons ce que tu as appris.",
+    "quiz": "Découvrons ce que tu as appris. Lis la question et choisis une réponse. Chaque réponse est une occasion d’apprendre.",
+    "result": "Regarde tes réponses et ce que tu as découvert. Chaque nouvelle idée nous aide à protéger les fleurs et leurs pollinisateurs.",
+    "garden": "Ta fleur retrouve le jardin. Les fleurs et les pollinisateurs ont besoin les uns des autres. Toi aussi, tu es un gardien !",
+    "victory": "Bravo ! Tu as terminé cette aventure. Rejoue pour découvrir une autre fleur, ou partage ta réussite.",
+    "progress": "Nous avons {count} pétales sur six. {fact}Continue à explorer !",
+    "guardianContinue": "Tu as activé un gardien. Il te protégera une fois. Continue ton exploration !",
+    "guardianSavedFull": "Le gardien t’a protégé du sbire ! Continue ta recherche.",
+    "minionReset": "Tu as découvert le sbire {minionName}. L’écosystème recule. Nous devons recommencer.",
+    "minion": "sbire",
+    "cardNames": {
+      "climatechange": "Changement climatique",
+      "deforestation": "Déforestation",
+      "exploitation": "Exploitation",
+      "ignorance": "Ignorance",
+      "intentionalfire": "Incendie volontaire"
+    },
+    "correctAnswer": "C’est juste ! Chaque découverte nous aide à protéger les fleurs et leurs pollinisateurs.",
+    "tryAgain": "Pas tout à fait. Lis l’explication et continuons à apprendre ensemble.",
+    "flowerFacts": {
+      "PAKISTAN": [
+        "Le jasmin a des fleurs blanches en forme d’étoile.",
+        "Le parfum du jasmin peut attirer les papillons de nuit.",
+        "Le jasmin est un arbuste grimpant.",
+        "Ses fleurs servent à confectionner des guirlandes parfumées.",
+        "Son nom scientifique est Jasminum officinale.",
+        "Cette plante appartient à la famille botanique des Oleaceae."
+      ],
+      "PERU": [
+        "Les fleurs de cantuta pendent comme de petits tubes.",
+        "Les colibris visitent les longues fleurs tubulaires de la cantuta.",
+        "La cantuta pousse sur les pentes rocheuses des Andes.",
+        "Ses fleurs peuvent être rouges, roses, jaunes ou blanches.",
+        "Son nom scientifique est Cantua buxifolia.",
+        "Cette plante appartient à la famille botanique des Polemoniaceae."
+      ],
+      "TANZANIA": [
+        "Le giroflier est un arbre à feuilles persistantes.",
+        "Les clous de girofle sont des boutons floraux séchés avant leur ouverture.",
+        "Il pousse dans des régions tropicales chaudes et humides.",
+        "Les clous de girofle parfument des plats comme le pilau.",
+        "Son nom scientifique est Syzygium aromaticum.",
+        "Cette plante appartient à la famille botanique des Myrtaceae."
+      ],
+      "NICARAGUA": [
+        "Les fleurs de sacuanjoche ressemblent à un moulinet.",
+        "Le sacuanjoche porte des fleurs parfumées au cœur jaune chaleureux.",
+        "Le sacuanjoche pousse dans les forêts tropicales sèches.",
+        "Ses fleurs composent des guirlandes de bienvenue.",
+        "Son nom scientifique est Plumeria rubra.",
+        "Cette plante appartient à la famille botanique des Apocynaceae."
+      ],
+      "JAMAICA": [
+        "Le gaïac est un arbre à croissance lente.",
+        "Les fleurs bleu-violet du gaïac peuvent pâlir jusqu’à devenir blanc argenté.",
+        "Il pousse dans les forêts côtières sèches des Caraïbes.",
+        "Ses fleurs ont cinq pétales distincts.",
+        "Son nom scientifique est Guaiacum officinale.",
+        "Cette plante appartient à la famille botanique des Zygophyllaceae."
+      ],
+      "SPAIN": [
+        "Les œillets peuvent être rouges, roses ou bicolores.",
+        "Les œillets ont des pétales plissés aux bords frangés ou dentés.",
+        "Les œillets aiment les jardins méditerranéens ensoleillés.",
+        "Les œillets décorent les fêtes espagnoles.",
+        "Son nom scientifique est Dianthus caryophyllus.",
+        "Cette plante appartient à la famille botanique des Caryophyllaceae."
+      ],
+      "SCOTLAND": [
+        "La tête du chardon rassemble de nombreuses petites fleurs.",
+        "Le chardon protège ses fleurs violettes avec des épines pointues.",
+        "Les chardons peuvent pousser dans des sols pauvres et rocheux.",
+        "Ils offrent du nectar aux bourdons et aux papillons.",
+        "Son nom scientifique est Onopordum acanthium.",
+        "Cette plante appartient à la famille botanique des Asteraceae."
+      ],
+      "GERMANY": [
+        "Les capitules du bleuet contiennent de nombreuses petites fleurs.",
+        "Les fleurs bleu vif du bleuet attirent les abeilles et les papillons.",
+        "Les bleuets poussaient traditionnellement parmi les céréales.",
+        "Ils poussent aussi dans les prairies de fleurs sauvages.",
+        "Son nom scientifique est Centaurea cyanus.",
+        "Cette plante appartient à la famille botanique des Asteraceae."
+      ]
+    }
+  },
+  "gameExperience": {
+    "petal": "Pétale trouvé",
+    "guardian": "Gardien prêt : protège d’une attaque",
+    "protected": "Protection utilisée : tes pétales sont saufs",
+    "reset": "Pétales remis à zéro : réessaie",
+    "unprotected": "Pas encore de protection",
+    "journal": "Ton carnet de fleurs",
+    "gardenHint": "Choisis une fleur restaurée sur la carte pour revoir ses faits ou son quiz.",
+    "recap": "Ce que tu as découvert",
+    "actionTitle": "Ton prochain geste pour la nature",
+    "action": "Cultive des fleurs locales adaptées sans pesticides, laisse des fleurs aux insectes et observe les pollinisateurs.",
+    "locked": "Restaure cette fleur pour ouvrir son carnet."
   }
 }

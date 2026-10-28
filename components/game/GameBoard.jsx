@@ -78,6 +78,10 @@ export default function GameBoard({ country, petalsCollected, hasGuardian, isMut
   const countryName = locale === "es" ? t(`countries.${country.id.toLowerCase()}.name`) : country.country;
   const flowerName = locale === "es" ? t(`countries.${country.id.toLowerCase()}.flowerName`) : country.flowerName;
 
+  useEffect(() => {
+    onPetalsCollectedUpdate?.(collectedPetals);
+  }, [collectedPetals, onPetalsCollectedUpdate]);
+
   // Initialize deck
   useEffect(() => {
     initializeDeck();
@@ -198,7 +202,7 @@ export default function GameBoard({ country, petalsCollected, hasGuardian, isMut
   };
 
   const handleCardFlip = useCallback(async (cardId) => {
-    if (isProcessing || flippedCards.has(cardId)) return;
+    if (isProcessing || petalsCollected === PETAL_COUNT || flippedCards.has(cardId)) return;
 
     const card = cards.find((c) => c.id === cardId);
     if (!card) return;
@@ -215,15 +219,11 @@ export default function GameBoard({ country, petalsCollected, hasGuardian, isMut
     // Handle different card types
     if (card.type === "petal") {
       playSound("petal");
-      onPetalCollected();
+      onPetalCollected(card.petalNumber);
       // Add to collected petals if not already collected
       setCollectedPetals((prev) => {
         if (!prev.find((p) => p.id === card.id)) {
-          const updated = [...prev, card];
-          if (onPetalsCollectedUpdate) {
-            onPetalsCollectedUpdate(updated);
-          }
-          return updated;
+          return [...prev, card];
         }
         return prev;
       });
@@ -256,14 +256,12 @@ export default function GameBoard({ country, petalsCollected, hasGuardian, isMut
         initializeDeck();
         setLastCardType(null);
         setLastRevealedCard(null);
-        if (onCardTypeChange) onCardTypeChange(null);
       } else {
         playSound("guardian-protect");
         setLastCardType("guardian-protect");
         if (onCardTypeChange) onCardTypeChange("guardian-protect");
         setTimeout(() => {
           setLastCardType(null);
-          if (onCardTypeChange) onCardTypeChange(null);
         }, 2000);
       }
     } else if (card.type === "guardian") {
@@ -275,12 +273,11 @@ export default function GameBoard({ country, petalsCollected, hasGuardian, isMut
       if (onCardTypeChange) onCardTypeChange("guardian");
       setTimeout(() => {
         setLastCardType(null);
-        if (onCardTypeChange) onCardTypeChange(null);
       }, 2000);
     }
 
     setIsProcessing(false);
-  }, [cards, flippedCards, isProcessing, onPetalCollected, onMinionRevealed, onGuardianActivated, onCardTypeChange, onPetalsCollectedUpdate, locale, t]);
+  }, [cards, flippedCards, isProcessing, petalsCollected, onPetalCollected, onMinionRevealed, onGuardianActivated, onCardTypeChange, onPetalsCollectedUpdate, locale, t]);
 
   const playSound = (type) => {
     // Import sound manager dynamically to avoid SSR issues
@@ -327,11 +324,14 @@ export default function GameBoard({ country, petalsCollected, hasGuardian, isMut
               card={card}
               isFlipped={flippedCards.has(card.id)}
               onFlip={handleCardFlip}
-              disabled={isProcessing}
+              disabled={isProcessing || petalsCollected === PETAL_COUNT}
             />
           ))}
         </div>
-        <p className={styles.hint}>{t("gamePilot.ui.boardHint")}</p>
+        <div className={styles.hint} role="status" aria-live="polite" aria-atomic="true">
+          <p className="font-bold">{lastCardType === 'petal' ? `${t('gameExperience.petal')} · ${petalsCollected}/6` : lastCardType === 'guardian' ? t('gameExperience.guardian') : lastCardType === 'guardian-protect' ? t('gameExperience.protected') : lastCardType === 'minion' ? t('gameExperience.reset') : t('gamePilot.ui.boardHint')}</p>
+          <p className="mt-1 text-sm">{hasGuardian ? `🛡 ${t('gameExperience.guardian')}` : t('gameExperience.unprotected')}</p>
+        </div>
       </section>
 
       {/* How to Play Modal */}

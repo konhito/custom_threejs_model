@@ -683,7 +683,7 @@
     "guardianOfNature": "Wächter der Natur",
     "inspirationalQuote": "Jede Blume, die du wiederherstellst, bringt Leben zurück in die Natur",
     "playAt": "Spielen bei",
-    "continueToNext": "Zur nächsten Blume",
+    "continueToNext": "Diese Blume entdecken",
     "flowerRestored": "Deine Blume wurde wiederhergestellt und zum Garten hinzugefügt",
     "howToPlay": "Wie man spielt",
     "yesLetsPlay": "Ja, lass uns spielen!",
@@ -718,7 +718,7 @@
     "petal3": "Blütenblatt 3 gesammelt! Blumen sind nicht nur schön—sie spielen eine entscheidende Rolle bei der Bestäubung und helfen Pflanzen, sich zu vermehren und zu gedeihen.",
     "petal4": "Blütenblatt 4 gesammelt! Nationalblumen wie {country}'s repräsentieren kulturelle Identität und Verbindung zum Land. Sie erzählen Geschichten von Geschichte und Tradition.",
     "petal5": "Blütenblatt 5 gesammelt! Der Schutz von Blumen schützt ganze Ökosysteme. Wenn wir Blumen schützen, schützen wir die Bestäuber und Wildtiere, die von ihnen abhängen.",
-    "petal6": "Blütenblatt 6 gesammelt! Du hast alle Blütenblätter gesammelt! Jedes Blütenblatt, das du gefunden hast, lehrt uns über die Wichtigkeit, unsere natürliche Welt für zukünftige Generationen zu bewahren.",
+    "petal6": "Blütenblatt 6 gesammelt! Jedes Blütenblatt lehrt uns, die Natur für künftige Generationen zu bewahren.",
     "minionReset": "Du hast den {minionName}-Minion aufgedeckt. Das Ökosystem fällt zurück. Wir müssen von vorne beginnen…",
     "guardianContinue": "Du hast einen Wächter aktiviert. Die Hoffnung ist bei dir — mach weiter!",
     "guardianSavedFull": "Der Wächter hat dich vor dem Minion geschützt! Setze deine Quest fort."
@@ -728,7 +728,8 @@
     "subtitle": "Loyaler Knappe von Nahiara",
     "intro": "Hallo, ich bin Araihan, loyaler Knappe von Nahiara. Willkommen zum Nahiara und die Wächter der Blumen Spiel. Ich bin ein bisschen schläfrig… und ich liebe natürliche Gummis: Erdbeeren, Himbeeren, Brombeeren… Aber ich mag verarbeitete Süßigkeiten überhaupt nicht. Lass uns zusammen Spaß haben. Möchtest du mit mir spielen?"
   },
-  "countries": { "pakistan": {
+  "countries": {
+    "pakistan": {
       "name": "Pakistan",
       "flowerName": "Jasmin",
       "scientificName": "Jasminum officinale",
@@ -1098,7 +1099,9 @@
           "guardian": "Förderung vielseitigen Schutzes, Reduktion giftiger chemischer Ausrottungspraktiken und das konsequente Bewahren von Acker-Schutzstreifen."
         }
       }
-    } }, "minions": {
+    }
+  },
+  "minions": {
     "climateChange": {
       "name": "Klimawandel",
       "message": "Du hast den Klimawandel-Minion aufgedeckt. Das Ökosystem fällt zurück. Wir müssen von vorne beginnen…"
@@ -1409,5 +1412,117 @@
     "reject": "Reject optional",
     "configure": "Configure",
     "accept": "Accept selected"
+  },
+  "gameGuide": {
+    "subtitle": "Dein Abenteuerbegleiter",
+    "ready": "An deiner Seite",
+    "speaking": "Araihan spricht",
+    "replay": "Noch einmal hören",
+    "mute": "Ton ausschalten",
+    "unmute": "Ton einschalten",
+    "help": "Spielregeln erklären",
+    "unavailable": "Für diese Sprache ist keine Stimme verfügbar. Du kannst meine Hinweise weiterhin lesen.",
+    "retry": "Drücke Noch einmal hören, um die Stimme zu starten.",
+    "welcome": "Hallo! Ich bin Araihan, Nahiaras treuer Knappe. Ich begleite dich. Finde sechs Blütenblätter, um deine Blume in den Garten zurückzubringen.",
+    "rules": "Tippe auf eine Karte, um sie aufzudecken. Sammle alle sechs Blütenblätter in beliebiger Reihenfolge. Ein Wächter schützt dich einmal. Erscheint ein Scherge ohne Schutz, beginnen wir von vorn.",
+    "complete": "Jetzt hast du alle sechs Blütenblätter! Deine Blume ist vollständig. Entdecken wir, wie wir sie schützen und wer sie bestäubt.",
+    "details": "Hier ist die Geschichte deiner Blume. Öffne die Wissenskarten und entdecke ihren Lebensraum, ihre Kultur und ihren Bestäuber. Danach probieren wir dein neues Wissen aus.",
+    "quiz": "Entdecken wir, was du gelernt hast. Lies die Frage und wähle eine Antwort. Jede Antwort ist eine Gelegenheit zum Lernen.",
+    "result": "Sieh dir deine Antworten und Entdeckungen an. Jede neue Erkenntnis hilft uns, Blumen und ihre Bestäuber zu schützen.",
+    "garden": "Deine Blume ist zurück im Garten. Blumen und Bestäuber brauchen einander. Auch du bist ein Wächter!",
+    "victory": "Gut gemacht! Du hast dieses Abenteuer abgeschlossen. Spiele erneut, um eine andere Blume zu entdecken, oder teile deinen Erfolg.",
+    "progress": "Wir haben {count} von sechs Blütenblättern. {fact}Suche weiter!",
+    "guardianContinue": "Du hast einen Wächter aktiviert. Er schützt dich einmal. Suche weiter!",
+    "guardianSavedFull": "Der Wächter hat dich vor dem Schergen geschützt! Suche weiter.",
+    "minionReset": "Du hast den Schergen {minionName} aufgedeckt. Das Ökosystem erleidet einen Rückschlag. Wir beginnen von vorn.",
+    "minion": "Scherge",
+    "cardNames": {
+      "climatechange": "Klimawandel",
+      "deforestation": "Abholzung",
+      "exploitation": "Ausbeutung",
+      "ignorance": "Unwissenheit",
+      "intentionalfire": "Brandstiftung"
+    },
+    "correctAnswer": "Richtig! Jede Entdeckung hilft uns, Blumen und ihre Bestäuber zu schützen.",
+    "tryAgain": "Noch nicht ganz. Lies die Erklärung und lerne mit mir weiter.",
+    "flowerFacts": {
+      "PAKISTAN": [
+        "Jasmin hat weiße, sternförmige Blüten.",
+        "Der Duft des Jasmins kann nachtaktive Falter anlocken.",
+        "Jasmin wächst als Kletterstrauch.",
+        "Seine Blüten werden für duftende Girlanden verwendet.",
+        "Ihr wissenschaftlicher Name ist Jasminum officinale.",
+        "Sie gehört zur Pflanzenfamilie Oleaceae."
+      ],
+      "PERU": [
+        "Cantuta-Blüten hängen wie kleine Röhren herab.",
+        "Kolibris besuchen die langen, röhrenförmigen Blüten der Cantuta.",
+        "Cantuta wächst an felsigen Hängen der Anden.",
+        "Ihre Blüten können rot, rosa, gelb oder weiß sein.",
+        "Ihr wissenschaftlicher Name ist Cantua buxifolia.",
+        "Sie gehört zur Pflanzenfamilie Polemoniaceae."
+      ],
+      "TANZANIA": [
+        "Der Gewürznelkenbaum ist immergrün.",
+        "Gewürznelken sind getrocknete, noch ungeöffnete Blütenknospen.",
+        "Er wächst in warmen, feuchten Tropengebieten.",
+        "Gewürznelken würzen Gerichte wie Pilau.",
+        "Ihr wissenschaftlicher Name ist Syzygium aromaticum.",
+        "Sie gehört zur Pflanzenfamilie Myrtaceae."
+      ],
+      "NICARAGUA": [
+        "Sacuanjoche-Blüten sehen wie kleine Windräder aus.",
+        "Die Sacuanjoche hat duftende Blüten mit einer warmgelben Mitte.",
+        "Sacuanjoche wächst in tropischen Trockenwäldern.",
+        "Ihre Blüten werden zu Willkommensgirlanden gebunden.",
+        "Ihr wissenschaftlicher Name ist Plumeria rubra.",
+        "Sie gehört zur Pflanzenfamilie Apocynaceae."
+      ],
+      "JAMAICA": [
+        "Der Pockholzbaum wächst langsam.",
+        "Die blauvioletten Blüten des Guajakbaums können zu einem blassen Silberweiß verblassen.",
+        "Er wächst in trockenen Küstenwäldern der Karibik.",
+        "Seine Blüten haben fünf einzelne Blütenblätter.",
+        "Ihr wissenschaftlicher Name ist Guaiacum officinale.",
+        "Sie gehört zur Pflanzenfamilie Zygophyllaceae."
+      ],
+      "SPAIN": [
+        "Nelken können rote, rosa oder zweifarbige Blüten haben.",
+        "Nelken haben gewellte Blütenblätter mit gefransten oder gezähnten Rändern.",
+        "Nelken gedeihen in sonnigen mediterranen Gärten.",
+        "Nelken schmücken spanische Feste.",
+        "Ihr wissenschaftlicher Name ist Dianthus caryophyllus.",
+        "Sie gehört zur Pflanzenfamilie Caryophyllaceae."
+      ],
+      "SCOTLAND": [
+        "Ein Distelkopf besteht aus vielen winzigen Blüten.",
+        "Die Distel schützt ihre violetten Blütenköpfe mit scharfen Stacheln.",
+        "Disteln können auf kargen, felsigen Böden wachsen.",
+        "Disteln liefern Nektar für Hummeln und Schmetterlinge.",
+        "Ihr wissenschaftlicher Name ist Onopordum acanthium.",
+        "Sie gehört zur Pflanzenfamilie Asteraceae."
+      ],
+      "GERMANY": [
+        "Kornblumenköpfe enthalten viele kleine Blüten.",
+        "Die leuchtend blauen Blüten der Kornblume locken Bienen und Schmetterlinge an.",
+        "Kornblumen wuchsen traditionell zwischen Getreide.",
+        "Sie wachsen auch auf Wildblumenwiesen.",
+        "Ihr wissenschaftlicher Name ist Centaurea cyanus.",
+        "Sie gehört zur Pflanzenfamilie Asteraceae."
+      ]
+    }
+  },
+  "gameExperience": {
+    "petal": "Blütenblatt gefunden",
+    "guardian": "Wächter bereit: schützt vor einem Angriff",
+    "protected": "Schutz verbraucht: deine Blütenblätter sind sicher",
+    "reset": "Blütenblätter zurückgesetzt: versuche es erneut",
+    "unprotected": "Noch kein Schutz",
+    "journal": "Dein Blumenbuch",
+    "gardenHint": "Wähle eine wiederhergestellte Blume auf der Karte für Fakten oder Quiz.",
+    "recap": "Das hast du entdeckt",
+    "actionTitle": "Dein nächster Schritt für die Natur",
+    "action": "Pflanze geeignete heimische Blumen ohne Pestizide, lasse Blüten für Insekten stehen und beobachte ihre Bestäuber.",
+    "locked": "Stelle diese Blume wieder her, um ihr Blumenbuch zu öffnen."
   }
 }

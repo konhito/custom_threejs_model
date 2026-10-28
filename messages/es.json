@@ -683,7 +683,7 @@
     "guardianOfNature": "Guardián de la Naturaleza",
     "inspirationalQuote": "Cada flor que restauras devuelve vida a la naturaleza",
     "playAt": "Juega en",
-    "continueToNext": "Continuar a la siguiente flor",
+    "continueToNext": "Descubrir esta flor",
     "flowerRestored": "Tu flor ha sido restaurada y añadida al jardín",
     "howToPlay": "Cómo Jugar",
     "yesLetsPlay": "¡Sí, juguemos!",
@@ -718,7 +718,7 @@
     "petal3": "¡Pétalo 3 recogido! Las flores no son solo hermosas—desempeñan un papel crucial en la polinización, ayudando a las plantas a reproducirse y prosperar.",
     "petal4": "¡Pétalo 4 recogido! Las flores nacionales como la de {country} representan la identidad cultural y la conexión con la tierra. Cuentan historias de historia y tradición.",
     "petal5": "¡Pétalo 5 recogido! La conservación de las flores protege ecosistemas enteros. Cuando protegemos las flores, protegemos a los polinizadores y la vida silvestre que dependen de ellas.",
-    "petal6": "¡Pétalo 6 recogido! ¡Has recogido todos los pétalos! Cada pétalo que encontraste nos enseña sobre la importancia de preservar nuestro mundo natural para las generaciones futuras.",
+    "petal6": "¡Pétalo 6 recogido! Cada pétalo nos enseña a preservar nuestro mundo natural para las generaciones futuras.",
     "minionReset": "Revelaste al súbdito {minionName}. El ecosistema retrocede. Debemos comenzar de nuevo…",
     "guardianContinue": "Activaste un Guardián. La esperanza está contigo — ¡continúa!",
     "guardianSavedFull": "¡El Guardián te protegió del súbdito! Continúa tu búsqueda."
@@ -728,7 +728,8 @@
     "subtitle": "Leal Escudero de Nahiara",
     "intro": "Hola, soy Araihan, leal escudero de Nahiara. Bienvenido al juego de Nahiara y los Guardianes de las Flores. Tengo un poco de sueño… y me encantan las gomitas naturales: fresas, frambuesas, moras… Pero no me gustan para nada los dulces procesados. Divirtámonos juntos. ¿Te gustaría jugar conmigo?"
   },
-  "countries": { "pakistan": {
+  "countries": {
+    "pakistan": {
       "name": "Pakistán",
       "flowerName": "Jazmín",
       "scientificName": "Jasminum officinale",
@@ -1335,7 +1336,9 @@
           "guardian": "Resguardo Mesetario"
         }
       }
-    } }, "minions": {
+    }
+  },
+  "minions": {
     "climateChange": {
       "name": "Cambio Climático",
       "message": "Revelaste al súbdito Cambio Climático. El ecosistema retrocede. Debemos comenzar de nuevo…"
@@ -1780,5 +1783,123 @@
     "reject": "Rechazar opcionales",
     "configure": "Configurar",
     "accept": "Aceptar selección"
+  },
+  "gameGuide": {
+    "subtitle": "Tu compañero de aventura",
+    "ready": "Listo para acompañarte",
+    "speaking": "Araihan está hablando",
+    "replay": "Escuchar de nuevo",
+    "mute": "Silenciar audio",
+    "unmute": "Activar audio",
+    "help": "Explica las reglas",
+    "unavailable": "No hay una voz disponible para este idioma. Puedes seguir leyendo mi guía.",
+    "retry": "Pulsa Escuchar de nuevo para activar la voz.",
+    "welcome": "¡Hola! Soy Araihan, el fiel escudero de Nahiara. Estoy contigo. Descubre seis pétalos para devolverle su flor al jardín.",
+    "rules": "Toca una carta para descubrirla. Necesitas los seis pétalos, en cualquier orden. Un guardián te protege una vez. Si aparece un esbirro sin protección, volvemos a empezar.",
+    "complete": "¡Ahora sí! Has reunido los seis pétalos. La flor está completa. Descubramos juntos cómo cuidarla y quién la poliniza.",
+    "details": "Esta es la historia de tu flor. Descubre cada ficha para conocer su hábitat, su cultura y su polinizador. Después pondremos a prueba lo aprendido.",
+    "quiz": "Vamos a descubrir cuánto has aprendido. Lee la pregunta y elige una respuesta. Si te equivocas, te explicaré el porqué: estamos aquí para aprender.",
+    "result": "Revisa tus respuestas y lo que has descubierto. Cada nueva idea nos ayuda a proteger a las flores y a sus polinizadores.",
+    "garden": "Tu flor vuelve al jardín. Las flores y sus polinizadores se necesitan mutuamente. ¡Tú también eres un guardián!",
+    "victory": "¡Bien hecho! Has completado esta aventura. Puedes volver a jugar con el clavel de España o compartir tu logro.",
+    "progress": "Llevamos {count} de seis pétalos. {fact}¡Sigue explorando!",
+    "guardianContinue": "Activaste un Guardián. La esperanza está contigo — ¡continúa!",
+    "guardianSavedFull": "¡El Guardián te protegió del súbdito! Continúa tu búsqueda.",
+    "minionReset": "Revelaste al súbdito {minionName}. El ecosistema retrocede. Debemos comenzar de nuevo…",
+    "minion": "súbdito",
+    "cardNames": {
+      "climatechange": "Cambio climático",
+      "deforestation": "Deforestación",
+      "exploitation": "Explotación",
+      "ignorance": "Ignorancia",
+      "intentionalfire": "Incendio intencionado",
+      "education": "Educación",
+      "floraljustice": "Justicia floral",
+      "naturalbalance": "Equilibrio natural",
+      "reforestation": "Reforestación",
+      "water": "Agua",
+      "wildcard": "Comodín"
+    },
+    "correctAnswer": "¡Correcto! Cada descubrimiento nos ayuda a proteger a las flores y a sus polinizadores.",
+    "tryAgain": "Esta vez no. Lee la explicación y sigue aprendiendo conmigo.",
+    "flowerFacts": {
+      "PAKISTAN": [
+        "El jazmín tiene flores blancas con forma de estrella.",
+        "El aroma del jazmín puede atraer a las polillas que vuelan de noche.",
+        "El jazmín crece como un arbusto trepador.",
+        "Sus flores se usan en guirnaldas perfumadas.",
+        "Su nombre científico es Jasminum officinale.",
+        "Pertenece a la familia botánica Oleaceae."
+      ],
+      "PERU": [
+        "Las flores de cantuta cuelgan como pequeños tubos.",
+        "Los colibríes visitan las flores largas y tubulares de la cantuta.",
+        "La cantuta crece en laderas rocosas de los Andes.",
+        "Sus flores pueden ser rojas, rosas, amarillas o blancas.",
+        "Su nombre científico es Cantua buxifolia.",
+        "Pertenece a la familia botánica Polemoniaceae."
+      ],
+      "TANZANIA": [
+        "El clavo crece en un árbol de hoja perenne.",
+        "La especia del clavo se obtiene de botones florales secos que aún no se han abierto.",
+        "El clavero crece en lugares tropicales cálidos y húmedos.",
+        "El clavo se usa para dar sabor a platos como el pilau.",
+        "Su nombre científico es Syzygium aromaticum.",
+        "Pertenece a la familia botánica Myrtaceae."
+      ],
+      "NICARAGUA": [
+        "Las flores de sacuanjoche tienen forma de molinillo.",
+        "El sacuanjoche tiene flores perfumadas con centros de un amarillo cálido.",
+        "El sacuanjoche crece en bosques tropicales secos.",
+        "Sus flores se usan en guirnaldas de bienvenida.",
+        "Su nombre científico es Plumeria rubra.",
+        "Pertenece a la familia botánica Apocynaceae."
+      ],
+      "JAMAICA": [
+        "El guayacán es un árbol de crecimiento lento.",
+        "Las flores azul violáceas del guayacán pueden volverse de un blanco plateado pálido.",
+        "Crece en bosques costeros secos del Caribe.",
+        "Sus flores tienen cinco pétalos bien diferenciados.",
+        "Su nombre científico es Guaiacum officinale.",
+        "Pertenece a la familia botánica Zygophyllaceae."
+      ],
+      "SPAIN": [
+        "Los claveles pueden ser rojos, rosas o bicolores.",
+        "Los claveles tienen pétalos rizados con bordes festoneados o dentados.",
+        "Los claveles crecen bien en jardines mediterráneos soleados.",
+        "Los claveles decoran fiestas españolas.",
+        "Su nombre científico es Dianthus caryophyllus.",
+        "Pertenece a la familia botánica Caryophyllaceae."
+      ],
+      "SCOTLAND": [
+        "La cabezuela del cardo reúne muchas flores diminutas.",
+        "El cardo protege sus cabezuelas moradas con espinas afiladas.",
+        "Los cardos pueden crecer en suelos pobres y rocosos.",
+        "Los cardos ofrecen néctar a abejorros y mariposas.",
+        "Su nombre científico es Onopordum acanthium.",
+        "Pertenece a la familia botánica Asteraceae."
+      ],
+      "GERMANY": [
+        "Las cabezuelas del aciano contienen muchas florecillas.",
+        "Las flores azul intenso del aciano atraen a abejas y mariposas.",
+        "Los acianos crecían tradicionalmente entre los cereales.",
+        "También pueden crecer en praderas de flores silvestres.",
+        "Su nombre científico es Centaurea cyanus.",
+        "Pertenece a la familia botánica Asteraceae."
+      ]
+    }
+  },
+  "gameExperience": {
+    "petal": "Pétalo encontrado",
+    "guardian": "Guardián listo: protege de un ataque",
+    "protected": "Protección usada: tus pétalos están a salvo",
+    "reset": "Pétalos reiniciados: inténtalo de nuevo",
+    "unprotected": "Aún sin protección",
+    "journal": "Tu diario de flores",
+    "gardenHint": "Elige una flor restaurada en el mapa para repasar sus datos o su cuestionario.",
+    "recap": "Lo que has descubierto",
+    "actionTitle": "Tu próximo paso en la naturaleza",
+    "action": "Cultiva flores locales adecuadas sin pesticidas, deja algunas para los insectos y observa qué polinizadores las visitan.",
+    "locked": "Restaura esta flor para desbloquear su diario."
   }
 }

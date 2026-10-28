@@ -683,7 +683,7 @@
     "guardianOfNature": "Guardian of Nature",
     "inspirationalQuote": "Every flower you restore brings life back to nature",
     "playAt": "Play at",
-    "continueToNext": "Continue to next flower",
+    "continueToNext": "Scopri questo fiore",
     "flowerRestored": "Your flower has been restored and added to the garden",
     "howToPlay": "How to Play",
     "yesLetsPlay": "Yes, let's play!",
@@ -718,7 +718,7 @@
     "petal3": "Petal 3 collected! Flowers are not just beautiful—they play a crucial role in pollination, helping plants reproduce and thrive.",
     "petal4": "Petal 4 collected! National flowers like {country}'s represent cultural identity and connection to the land. They tell stories of history and tradition.",
     "petal5": "Petal 5 collected! Conservation of flowers protects entire ecosystems. When we protect flowers, we protect the pollinators and wildlife that depend on them.",
-    "petal6": "Petal 6 collected! You've collected all petals! Each petal you found teaches us about the importance of preserving our natural world for future generations.",
+    "petal6": "Petalo 6 raccolto! Ogni petalo ci insegna a preservare la natura per le generazioni future.",
     "minionReset": "You revealed the {minionName} minion. The ecosystem falls back. We must start again…",
     "guardianContinue": "You activated a Guardian. Hope is with you — continue!",
     "guardianSavedFull": "The Guardian protected you from the minion! Continue your quest."
@@ -1648,5 +1648,117 @@
     "reject": "Reject optional",
     "configure": "Configure",
     "accept": "Accept selected"
+  },
+  "gameGuide": {
+    "subtitle": "Il tuo compagno d’avventura",
+    "ready": "Al tuo fianco",
+    "speaking": "Araihan sta parlando",
+    "replay": "Ascolta di nuovo",
+    "mute": "Disattiva audio",
+    "unmute": "Attiva audio",
+    "help": "Spiega le regole",
+    "unavailable": "Non è disponibile una voce per questa lingua. Puoi comunque leggere la mia guida.",
+    "retry": "Premi Ascolta di nuovo per attivare la voce.",
+    "welcome": "Ciao! Sono Araihan, il fedele scudiero di Nahiara. Sono al tuo fianco. Trova sei petali per riportare il tuo fiore nel giardino.",
+    "rules": "Tocca una carta per scoprirla. Servono tutti e sei i petali, in qualsiasi ordine. Un guardiano ti protegge una volta. Se compare un seguace senza protezione, ricominciamo.",
+    "complete": "Ora hai tutti e sei i petali! Il tuo fiore è completo. Scopriamo come proteggerlo e chi lo impollina.",
+    "details": "Ecco la storia del tuo fiore. Apri ogni scheda per conoscerne l’habitat, la cultura e l’impollinatore. Poi metteremo alla prova ciò che hai imparato.",
+    "quiz": "Scopriamo cosa hai imparato. Leggi la domanda e scegli una risposta. Ogni risposta è un’occasione per imparare.",
+    "result": "Rivedi le tue risposte e ciò che hai scoperto. Ogni nuova idea ci aiuta a proteggere i fiori e i loro impollinatori.",
+    "garden": "Il tuo fiore torna nel giardino. I fiori e gli impollinatori hanno bisogno gli uni degli altri. Anche tu sei un guardiano!",
+    "victory": "Ben fatto! Hai completato questa avventura. Gioca ancora per scoprire un altro fiore oppure condividi il tuo risultato.",
+    "progress": "Abbiamo {count} petali su sei. {fact}Continua a esplorare!",
+    "guardianContinue": "Hai attivato un guardiano. Ti proteggerà una volta. Continua a esplorare!",
+    "guardianSavedFull": "Il guardiano ti ha protetto dal seguace! Continua la ricerca.",
+    "minionReset": "Hai scoperto il seguace {minionName}. L’ecosistema subisce un danno. Dobbiamo ricominciare.",
+    "minion": "seguace",
+    "cardNames": {
+      "climatechange": "Cambiamento climatico",
+      "deforestation": "Deforestazione",
+      "exploitation": "Sfruttamento",
+      "ignorance": "Ignoranza",
+      "intentionalfire": "Incendio doloso"
+    },
+    "correctAnswer": "Esatto! Ogni scoperta ci aiuta a proteggere i fiori e i loro impollinatori.",
+    "tryAgain": "Non proprio. Leggi la spiegazione e continua a imparare con me.",
+    "flowerFacts": {
+      "PAKISTAN": [
+        "Il gelsomino ha fiori bianchi a forma di stella.",
+        "Il profumo del gelsomino può attirare le falene notturne.",
+        "Il gelsomino cresce come arbusto rampicante.",
+        "I suoi fiori si usano per ghirlande profumate.",
+        "Il suo nome scientifico è Jasminum officinale.",
+        "Appartiene alla famiglia botanica Oleaceae."
+      ],
+      "PERU": [
+        "I fiori di cantuta pendono come piccoli tubi.",
+        "I colibrì visitano i lunghi fiori tubolari della cantuta.",
+        "La cantuta cresce sui pendii rocciosi delle Ande.",
+        "I suoi fiori possono essere rossi, rosa, gialli o bianchi.",
+        "Il suo nome scientifico è Cantua buxifolia.",
+        "Appartiene alla famiglia botanica Polemoniaceae."
+      ],
+      "TANZANIA": [
+        "Il chiodo di garofano cresce su un albero sempreverde.",
+        "I chiodi di garofano sono boccioli floreali essiccati prima di aprirsi.",
+        "Questo albero cresce nei tropici caldi e umidi.",
+        "I chiodi di garofano insaporiscono piatti come il pilau.",
+        "Il suo nome scientifico è Syzygium aromaticum.",
+        "Appartiene alla famiglia botanica Myrtaceae."
+      ],
+      "NICARAGUA": [
+        "I fiori di sacuanjoche hanno la forma di una girandola.",
+        "Il sacuanjoche ha fiori profumati con un centro giallo caldo.",
+        "Il sacuanjoche cresce nelle foreste tropicali secche.",
+        "I suoi fiori si usano nelle ghirlande di benvenuto.",
+        "Il suo nome scientifico è Plumeria rubra.",
+        "Appartiene alla famiglia botanica Apocynaceae."
+      ],
+      "JAMAICA": [
+        "Il guaiaco è un albero a crescita lenta.",
+        "I fiori blu violacei del guaiaco possono schiarirsi fino a diventare bianco argentato.",
+        "Cresce nelle foreste costiere secche dei Caraibi.",
+        "I suoi fiori hanno cinque petali distinti.",
+        "Il suo nome scientifico è Guaiacum officinale.",
+        "Appartiene alla famiglia botanica Zygophyllaceae."
+      ],
+      "SPAIN": [
+        "I garofani possono avere fiori rossi, rosa o bicolori.",
+        "I garofani hanno petali arricciati con bordi sfrangiati o dentati.",
+        "I garofani crescono bene nei giardini mediterranei soleggiati.",
+        "I garofani decorano le feste spagnole.",
+        "Il suo nome scientifico è Dianthus caryophyllus.",
+        "Appartiene alla famiglia botanica Caryophyllaceae."
+      ],
+      "SCOTLAND": [
+        "Il capolino del cardo racchiude tanti piccoli fiori.",
+        "Il cardo protegge i suoi capolini viola con spine appuntite.",
+        "I cardi possono crescere in terreni poveri e rocciosi.",
+        "I cardi offrono nettare a bombi e farfalle.",
+        "Il suo nome scientifico è Onopordum acanthium.",
+        "Appartiene alla famiglia botanica Asteraceae."
+      ],
+      "GERMANY": [
+        "I capolini del fiordaliso contengono tanti piccoli fiori.",
+        "I fiori blu intenso del fiordaliso attirano api e farfalle.",
+        "I fiordalisi crescevano tradizionalmente tra i cereali.",
+        "Crescono anche nei prati di fiori selvatici.",
+        "Il suo nome scientifico è Centaurea cyanus.",
+        "Appartiene alla famiglia botanica Asteraceae."
+      ]
+    }
+  },
+  "gameExperience": {
+    "petal": "Petalo trovato",
+    "guardian": "Guardiano pronto: protegge da un attacco",
+    "protected": "Protezione usata: i tuoi petali sono al sicuro",
+    "reset": "Petali azzerati: riprova",
+    "unprotected": "Ancora senza protezione",
+    "journal": "Il tuo diario dei fiori",
+    "gardenHint": "Scegli un fiore ripristinato sulla mappa per rivedere curiosità o quiz.",
+    "recap": "Che cosa hai scoperto",
+    "actionTitle": "Il tuo prossimo gesto per la natura",
+    "action": "Coltiva fiori locali adatti senza pesticidi, lascia qualche fiore agli insetti e osserva gli impollinatori.",
+    "locked": "Ripristina questo fiore per aprire il suo diario."
   }
 }

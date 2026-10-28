@@ -5,9 +5,11 @@ import { useSearchParams } from "next/navigation";
 import GameBoard from "@/components/game/GameBoard";
 import FlowerFormation from "@/components/game/FlowerFormation";
 import PageLoader from "@/components/PageLoader";
-import AraihanGuide from "@/components/game/AraihanGuide";
+import GameCompanion from "@/components/game/AraihanGuide";
+import companionStyles from "@/components/game/AraihanGuide.module.css";
+import { hasAllPetals } from "@/lib/gameRules.mjs";
 import { countriesData } from "@/lib/gameData";
-import { useTranslation, getCurrentLocale } from "@/lib/useTranslation";
+import { useTranslation, getCurrentLocale, locales } from "@/lib/useTranslation";
 import { useGameLoader } from "@/hooks/useGameLoader";
 import { useGamePersistence } from "@/hooks/useGamePersistence";
 import { useGameHandlers } from "@/hooks/useGameHandlers";
@@ -23,11 +25,14 @@ import FlowerDetailsReveal from "@/components/game/FlowerDetailsReveal";
 import PollinatorQuiz from "@/components/game/PollinatorQuiz";
 
 export default function GamePage() {
-  const { t, locale, isLoading: translationsLoading } = useTranslation();
+  const [mounted, setMounted] = useState(false);
+  useEffect(() => { setMounted(true); }, []);
+  const { locale, isLoading: translationsLoading } = useTranslation();
   const searchParams = useSearchParams();
   useEffect(() => {
-    if (searchParams?.get("lang") === "es" && getCurrentLocale() !== "es") {
-      document.cookie = "NEXT_LOCALE=es;path=/;max-age=86400;samesite=lax";
+    const requestedLocale = searchParams?.get("lang");
+    if (locales.includes(requestedLocale) && getCurrentLocale() !== requestedLocale) {
+      document.cookie = `NEXT_LOCALE=${requestedLocale};path=/;max-age=86400;samesite=lax`;
       window.location.reload();
     }
   }, [searchParams]);
@@ -41,16 +46,18 @@ export default function GamePage() {
   const [petalsCollected, setPetalsCollected] = useState(0);
   const [hasGuardian, setHasGuardian] = useState(false);
   const [collectedPetals, setCollectedPetals] = useState([]);
+  const [quizMessage, setQuizMessage] = useState("");
 
   // Hooks
   const { isLoading } = useGameLoader();
-  const { showIntro, markIntroSeen, completedFlowers, addCompletedFlower, selectedCountry, setSelectedCountry } = useGamePersistence();
+  const { markIntroSeen, completedFlowers, addCompletedFlower, selectedCountry, setSelectedCountry } = useGamePersistence();
   const { isMuted, toggleMute } = useGameAudio();
   const { isLoadingAssets, showStartButton, handleStartButtonClick } = useGameAssets({ selectedCountry, setGameState });
   const { isSharing, handleShare } = useGameShare({ selectedCountry });
   const {
     lastCardType,
     lastCardData,
+    cardEvent,
     handlePetalCollected,
     handleMinionRevealed,
     handleGuardianActivated,
@@ -70,7 +77,14 @@ export default function GamePage() {
     setShowIntro: markIntroSeen,
     addCompletedFlower,
     countriesData,
+    locale,
   });
+
+  useEffect(() => {
+    if (gameState !== "playing" || !hasAllPetals(petalsCollected)) return;
+    const timer = setTimeout(() => setGameState("flowerFormation"), 1800);
+    return () => clearTimeout(timer);
+  }, [gameState, petalsCollected]);
 
   // Check for country parameter in URL
   useEffect(() => {
@@ -79,48 +93,30 @@ export default function GamePage() {
 
   useEffect(() => {
     const countryParam = searchParams?.get('country');
-    if (countryParam && !isLoading && locale !== "es") {
+    if (countryParam && !isLoading && (locale !== "es" || countryParam === "SPAIN")) {
       const country = countriesData.find(c => c.id === countryParam);
       if (country) {
         setSelectedCountry(country);
-        setGameState("flowerDetails");
+        setGameState(searchParams.get('view') === 'quiz' ? 'quiz' : 'flowerDetails');
       }
     }
   }, [searchParams, isLoading, locale, setSelectedCountry]);
 
-  if (translationsLoading) return <PageLoader isLoading />;
+  if (!mounted || translationsLoading) return <PageLoader isLoading />;
 
   return (
-    <div className={`min-h-screen relative overflow-x-hidden overflow-y-auto ${gameState === "playing" ? "bg-[#174538] text-white" : gameState === "completed" ? "text-black" : "bg-black text-white"}`}>
+    <div className={`${companionStyles.page} min-h-screen relative overflow-x-hidden overflow-y-auto ${gameState === "playing" ? "bg-[#174538] text-white" : gameState === "completed" ? "text-black" : "bg-black text-white"}`}>
       <PageLoader isLoading={isLoading} />
 
       <GameBackground isLoading={isLoading} />
 
-      {showStartButton && gameState === "intro" && <GameIntroScreen onStart={handleStartButtonClick} />}
+      {showStartButton && gameState === "intro" && <GameIntroScreen onStart={() => { markIntroSeen(); handleStartButtonClick(); }} />}
 
-      {gameState !== "playing" && <MuteButton isMuted={isMuted} onToggle={toggleMute} gameState={gameState} isLoadingAssets={isLoadingAssets} />}
+      {gameState === "intro" && <MuteButton isMuted={isMuted} onToggle={toggleMute} gameState={gameState} isLoadingAssets={isLoadingAssets} />}
 
-      {showIntro && !isLoading && !showStartButton && gameState === "playing" && (
-        <AraihanGuide
-          message={t("araihan.intro")}
-          onAction={markIntroSeen}
-          actionText={t("game.yesLetsPlay")}
-          showAction={false}
-          isIntro={true}
-        />
-      )}
+      {!isLoading && gameState !== "intro" && <GameCompanion gameState={gameState} petalsCollected={petalsCollected} cardType={lastCardType} cardData={lastCardData} cardEvent={cardEvent} quizMessage={quizMessage} isMuted={isMuted} onToggleMute={toggleMute} />}
 
-      <div className={`relative z-10 container mx-auto px-2 py-2 md:py-4 ${gameState === "playing" ? "min-h-screen" : "h-screen"} flex flex-col`}>
-        {gameState === "playing" && lastCardType && (
-          <AraihanGuide
-            message=""
-            cardType={lastCardType}
-            country={selectedCountry}
-            guardianData={lastCardType === "minion" || lastCardType === "guardian" || lastCardType === "guardian-protect" ? lastCardData : null}
-            petalData={lastCardType === "petal" ? lastCardData : null}
-            showAction={false}
-          />
-        )}
+      <div className={`${companionStyles.scenes} relative z-10 container mx-auto px-2 py-2 md:py-4 ${gameState === "playing" ? "min-h-screen" : "h-screen"} flex flex-col`}>
 
         {gameState === "playing" && selectedCountry && (
           <div className="w-full flex-1 flex flex-col overflow-visible">
@@ -158,6 +154,7 @@ export default function GamePage() {
           <PollinatorQuiz
             country={selectedCountry}
             onComplete={handleQuizComplete}
+            onGuideMessage={setQuizMessage}
           />
         )}
 
@@ -176,4 +173,3 @@ export default function GamePage() {
     </div>
   );
 }
-

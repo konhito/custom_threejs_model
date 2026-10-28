@@ -1,31 +1,28 @@
 "use client";
-import { useState, useCallback } from "react";
+import { useState, useCallback, useRef } from "react";
+import { collectPetal, replayCountry } from "@/lib/gameRules.mjs";
 
-export function useGameHandlers({ selectedCountry, setSelectedCountry, hasGuardian, setHasGuardian, setPetalsCollected, setCollectedPetals, setGameState, setShowIntro, addCompletedFlower, countriesData }) {
+export function useGameHandlers({ selectedCountry, setSelectedCountry, hasGuardian, setHasGuardian, setPetalsCollected, setCollectedPetals, setGameState, setShowIntro, addCompletedFlower, countriesData, locale }) {
+  const petalNumbers = useRef([]);
   const [lastCardType, setLastCardType] = useState(null);
   const [lastCardData, setLastCardData] = useState(null);
+  const [cardEvent, setCardEvent] = useState(0);
 
-  const handlePetalCollected = useCallback(() => {
-    setPetalsCollected((prev) => {
-      const next = prev + 1;
-      if (next >= 6) {
-        if (typeof window !== "undefined") {
-          import("@/lib/soundUtils").then((m) => m.default.play("flower-complete")).catch(() => {});
-        }
-        setTimeout(() => setGameState("flowerFormation"), 1000);
-      }
-      return next;
-    });
-  }, [setPetalsCollected, setGameState]);
+  const handlePetalCollected = useCallback((number) => {
+    petalNumbers.current = collectPetal(petalNumbers.current, number);
+    setPetalsCollected(petalNumbers.current.length);
+  }, [setPetalsCollected]);
 
   const handleMinionRevealed = useCallback(() => {
     if (hasGuardian) {
       setHasGuardian(false);
       return "protected";
     }
+    petalNumbers.current = [];
     setPetalsCollected(0);
+    setCollectedPetals([]);
     return "reset";
-  }, [hasGuardian, setHasGuardian, setPetalsCollected]);
+  }, [hasGuardian, setHasGuardian, setPetalsCollected, setCollectedPetals]);
 
   const handleGuardianActivated = useCallback(() => {
     setHasGuardian(true);
@@ -53,21 +50,21 @@ export function useGameHandlers({ selectedCountry, setSelectedCountry, hasGuardi
   }, [selectedCountry, addCompletedFlower, setGameState]);
 
   const handleRestart = useCallback(() => {
-    const others = countriesData.filter((c) => c.id !== selectedCountry?.id);
-    const pool = others.length > 0 ? others : countriesData;
-    const newCountry = pool[Math.floor(Math.random() * pool.length)];
+    const newCountry = replayCountry(countriesData, selectedCountry?.id, locale);
 
     setSelectedCountry(newCountry);
     setGameState("playing");
+    petalNumbers.current = [];
     setPetalsCollected(0);
     setHasGuardian(false);
     setCollectedPetals([]);
     setShowIntro(false);
     setLastCardType(null);
     setLastCardData(null);
-  }, [selectedCountry, setSelectedCountry, countriesData, setGameState, setPetalsCollected, setHasGuardian, setCollectedPetals, setShowIntro]);
+  }, [selectedCountry, setSelectedCountry, countriesData, locale, setGameState, setPetalsCollected, setHasGuardian, setCollectedPetals, setShowIntro]);
 
   const handleCardTypeChange = useCallback((type, data) => {
+    setCardEvent(event => event + 1);
     setLastCardType(type);
     setLastCardData(data);
   }, []);
@@ -75,6 +72,7 @@ export function useGameHandlers({ selectedCountry, setSelectedCountry, hasGuardi
   return {
     lastCardType,
     lastCardData,
+    cardEvent,
     handlePetalCollected,
     handleMinionRevealed,
     handleGuardianActivated,

@@ -683,7 +683,7 @@
     "guardianOfNature": "Guardian of Nature",
     "inspirationalQuote": "Every flower you restore brings life back to nature",
     "playAt": "Play at",
-    "continueToNext": "Continue to next flower",
+    "continueToNext": "Discover this flower",
     "flowerRestored": "Your flower has been restored and added to the garden",
     "howToPlay": "How to Play",
     "yesLetsPlay": "Yes, let's play!",
@@ -718,7 +718,7 @@
     "petal3": "Petal 3 collected! Flowers are not just beautiful—they play a crucial role in pollination, helping plants reproduce and thrive.",
     "petal4": "Petal 4 collected! National flowers like {country}'s represent cultural identity and connection to the land. They tell stories of history and tradition.",
     "petal5": "Petal 5 collected! Conservation of flowers protects entire ecosystems. When we protect flowers, we protect the pollinators and wildlife that depend on them.",
-    "petal6": "Petal 6 collected! You've collected all petals! Each petal you found teaches us about the importance of preserving our natural world for future generations.",
+    "petal6": "Petal 6 collected! Each petal teaches us about preserving our natural world for future generations.",
     "minionReset": "You revealed the {minionName} minion. The ecosystem falls back. We must start again…",
     "guardianContinue": "You activated a Guardian. Hope is with you — continue!",
     "guardianSavedFull": "The Guardian protected you from the minion! Continue your quest."
@@ -1648,5 +1648,123 @@
     "reject": "Reject optional",
     "configure": "Configure",
     "accept": "Accept selected"
+  },
+  "gameGuide": {
+    "subtitle": "Your adventure companion",
+    "ready": "Here with you",
+    "speaking": "Araihan is speaking",
+    "replay": "Listen again",
+    "mute": "Mute audio",
+    "unmute": "Enable audio",
+    "help": "Explain the rules",
+    "unavailable": "No voice is available for this language. You can still read my guidance.",
+    "retry": "Press Listen again to activate the voice.",
+    "welcome": "Hello! I am Araihan, Nahiara’s faithful squire. I am here with you. Find six petals to bring your flower back to the garden.",
+    "rules": "Touch a card to uncover it. Collect all six petals in any order. A guardian protects you once. If a minion appears without protection, we start again.",
+    "complete": "Now you have all six petals! Your flower is complete. Let us discover how to care for it and who pollinates it.",
+    "details": "Here is your flower’s story. Open each fact to explore its habitat, culture and pollinator. Then we will try what you have learned.",
+    "quiz": "Let us discover what you have learned. Read the question and choose an answer. If you get it wrong, I will explain why: we are here to learn.",
+    "result": "Review your answers and what you have discovered. Every new idea helps us protect flowers and their pollinators.",
+    "garden": "Your flower is back in the garden. Flowers and pollinators need each other. You are a guardian too!",
+    "victory": "Well done! You have completed this adventure. Play again to discover another flower, or share what you achieved.",
+    "progress": "We have {count} of six petals. {fact}Keep exploring!",
+    "guardianContinue": "You activated a Guardian. Hope is with you — continue!",
+    "guardianSavedFull": "The Guardian protected you from the minion! Continue your quest.",
+    "minionReset": "You revealed the {minionName} minion. The ecosystem falls back. We must start again…",
+    "minion": "minion",
+    "cardNames": {
+      "climatechange": "Climate Change",
+      "deforestation": "Deforestation",
+      "exploitation": "Exploitation",
+      "ignorance": "Ignorance",
+      "intentionalfire": "Intentional Fire",
+      "education": "Education",
+      "floraljustice": "Floral Justice",
+      "naturalbalance": "Natural Balance",
+      "reforestation": "Reforestation",
+      "water": "Water",
+      "wildcard": "Wildcard"
+    },
+    "correctAnswer": "That is right! Every discovery helps us protect flowers and pollinators.",
+    "tryAgain": "Not quite. Read the explanation and keep learning with me.",
+    "flowerFacts": {
+      "PAKISTAN": [
+        "Jasmine has white, star-shaped blossoms.",
+        "Jasmine’s fragrance can attract night-flying moths.",
+        "Jasmine grows as a climbing shrub.",
+        "Jasmine flowers are used in fragrant garlands.",
+        "Its scientific name is Jasminum officinale.",
+        "It belongs to the Oleaceae botanical family."
+      ],
+      "PERU": [
+        "Cantuta flowers hang down like little tubes.",
+        "Cantuta’s long, tubular flowers are visited by hummingbirds.",
+        "Cantuta grows on rocky Andean slopes.",
+        "Cantuta flowers can be red, pink, yellow or white.",
+        "Its scientific name is Cantua buxifolia.",
+        "It belongs to the Polemoniaceae botanical family."
+      ],
+      "TANZANIA": [
+        "Clove grows on an evergreen tree.",
+        "The clove spice comes from dried, unopened flower buds.",
+        "Clove trees grow in warm, humid tropical places.",
+        "Cloves are used to flavour dishes such as pilau.",
+        "Its scientific name is Syzygium aromaticum.",
+        "It belongs to the Myrtaceae botanical family."
+      ],
+      "NICARAGUA": [
+        "Sacuanjoche flowers have a pinwheel shape.",
+        "Sacuanjoche has fragrant flowers with warm yellow centres.",
+        "Sacuanjoche grows in tropical dry forests.",
+        "Its flowers are used in welcoming garlands.",
+        "Its scientific name is Plumeria rubra.",
+        "It belongs to the Apocynaceae botanical family."
+      ],
+      "JAMAICA": [
+        "Lignum Vitae is a slow-growing tree.",
+        "Lignum Vitae’s blue-purple flowers can fade to a pale, silvery white.",
+        "It grows in dry coastal forests of the Caribbean.",
+        "Its flowers have five distinct petals.",
+        "Its scientific name is Guaiacum officinale.",
+        "It belongs to the Zygophyllaceae botanical family."
+      ],
+      "SPAIN": [
+        "Carnations can have red, pink or two-coloured flowers.",
+        "Carnations have ruffled petals with fringed or toothed edges.",
+        "Carnations grow well in sunny Mediterranean gardens.",
+        "Carnations are used to decorate Spanish festivals.",
+        "Its scientific name is Dianthus caryophyllus.",
+        "It belongs to the Caryophyllaceae botanical family."
+      ],
+      "SCOTLAND": [
+        "A thistle flower head holds many tiny flowers.",
+        "The thistle protects its purple flower heads with sharp spines.",
+        "Thistles can grow in poor, rocky soils.",
+        "Thistles provide nectar for bumblebees and butterflies.",
+        "Its scientific name is Onopordum acanthium.",
+        "It belongs to the Asteraceae botanical family."
+      ],
+      "GERMANY": [
+        "Cornflower heads contain many small florets.",
+        "Cornflowers have vivid blue blooms that attract bees and butterflies.",
+        "Cornflowers traditionally grew among cereal crops.",
+        "Cornflowers can also grow in wildflower meadows.",
+        "Its scientific name is Centaurea cyanus.",
+        "It belongs to the Asteraceae botanical family."
+      ]
+    }
+  },
+  "gameExperience": {
+    "petal": "Petal found",
+    "guardian": "Guardian ready — one hit protected",
+    "protected": "Protection used — your petals are safe",
+    "reset": "Petals reset — try again",
+    "unprotected": "No protection yet",
+    "journal": "Your flower journal",
+    "gardenHint": "Choose a restored flower on the map to revisit its facts or quiz.",
+    "recap": "What you discovered",
+    "actionTitle": "Your next step in nature",
+    "action": "Grow suitable local flowers without pesticides, leave some blooms for insects, and watch which pollinators visit.",
+    "locked": "Restore this flower to unlock its journal."
   }
 }

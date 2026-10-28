@@ -2,15 +2,14 @@
 import Image from "next/image";
 import StartButton from "@/components/game/StartButton";
 import { getCardBackPath } from "@/lib/gameData";
-import { useTranslation, changeLanguage } from "@/lib/useTranslation";
+import { useTranslation } from "@/lib/useTranslation";
+import LanguageSwitcher from "@/components/LanguageSwitcher";
 
 export default function GameIntroScreen({ onStart }) {
   const { locale, t } = useTranslation();
   return (
     <div className="fixed inset-0 z-30 flex flex-col items-center justify-center gap-5 px-5 text-center text-[#fff5d3]">
-      <button type="button" onClick={() => { if (locale === "es") window.history.replaceState(null, "", "/game"); changeLanguage(locale === "es" ? "en" : "es"); }} className="absolute right-5 top-5 rounded-full border border-[#f3cb79] px-4 py-2 text-sm font-bold text-[#fff5d3] focus-visible:outline-3 focus-visible:outline-offset-4 focus-visible:outline-[#fff4c7]">
-        {t("gamePilot.ui.switchLanguage")}
-      </button>
+      <div className="absolute right-5 top-5 z-40"><LanguageSwitcher currentLocale={locale}/></div>
       <div className="relative mb-2 h-[190px] w-[280px]" aria-hidden="true">
         {[-15, 0, 15].map((angle, index) => (
           <div

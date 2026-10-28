@@ -1,0 +1,3827 @@
+[
+  {
+    "locale": "es",
+    "id": "welcome",
+    "text": "¡Hola! Soy Araihan, el fiel escudero de Nahiara. Estoy contigo. Descubre seis pétalos para devolverle su flor al jardín."
+  },
+  {
+    "locale": "es",
+    "id": "rules",
+    "text": "Toca una carta para descubrirla. Necesitas los seis pétalos, en cualquier orden. Un guardián te protege una vez. Si aparece un esbirro sin protección, volvemos a empezar."
+  },
+  {
+    "locale": "es",
+    "id": "complete",
+    "text": "¡Ahora sí! Has reunido los seis pétalos. La flor está completa. Descubramos juntos cómo cuidarla y quién la poliniza."
+  },
+  {
+    "locale": "es",
+    "id": "details",
+    "text": "Esta es la historia de tu flor. Descubre cada ficha para conocer su hábitat, su cultura y su polinizador. Después pondremos a prueba lo aprendido."
+  },
+  {
+    "locale": "es",
+    "id": "quiz",
+    "text": "Vamos a descubrir cuánto has aprendido. Lee la pregunta y elige una respuesta. Si te equivocas, te explicaré el porqué: estamos aquí para aprender."
+  },
+  {
+    "locale": "es",
+    "id": "result",
+    "text": "Revisa tus respuestas y lo que has descubierto. Cada nueva idea nos ayuda a proteger a las flores y a sus polinizadores."
+  },
+  {
+    "locale": "es",
+    "id": "garden",
+    "text": "Tu flor vuelve al jardín. Las flores y sus polinizadores se necesitan mutuamente. ¡Tú también eres un guardián!"
+  },
+  {
+    "locale": "es",
+    "id": "victory",
+    "text": "¡Bien hecho! Has completado esta aventura. Puedes volver a jugar con el clavel de España o compartir tu logro."
+  },
+  {
+    "locale": "es",
+    "id": "correctAnswer",
+    "text": "¡Correcto! Cada descubrimiento nos ayuda a proteger a las flores y a sus polinizadores."
+  },
+  {
+    "locale": "es",
+    "id": "tryAgain",
+    "text": "Esta vez no. Lee la explicación y sigue aprendiendo conmigo."
+  },
+  {
+    "locale": "es",
+    "id": "petal-1-PAKISTAN",
+    "text": "Llevamos 1 de seis pétalos. El jazmín tiene flores blancas con forma de estrella. ¡Sigue explorando!"
+  },
+  {
+    "locale": "es",
+    "id": "petal-1-PERU",
+    "text": "Llevamos 1 de seis pétalos. Las flores de cantuta cuelgan como pequeños tubos. ¡Sigue explorando!"
+  },
+  {
+    "locale": "es",
+    "id": "petal-1-TANZANIA",
+    "text": "Llevamos 1 de seis pétalos. El clavo crece en un árbol de hoja perenne. ¡Sigue explorando!"
+  },
+  {
+    "locale": "es",
+    "id": "petal-1-NICARAGUA",
+    "text": "Llevamos 1 de seis pétalos. Las flores de sacuanjoche tienen forma de molinillo. ¡Sigue explorando!"
+  },
+  {
+    "locale": "es",
+    "id": "petal-1-JAMAICA",
+    "text": "Llevamos 1 de seis pétalos. El guayacán es un árbol de crecimiento lento. ¡Sigue explorando!"
+  },
+  {
+    "locale": "es",
+    "id": "petal-1-SPAIN",
+    "text": "Llevamos 1 de seis pétalos. Los claveles pueden ser rojos, rosas o bicolores. ¡Sigue explorando!"
+  },
+  {
+    "locale": "es",
+    "id": "petal-1-SCOTLAND",
+    "text": "Llevamos 1 de seis pétalos. La cabezuela del cardo reúne muchas flores diminutas. ¡Sigue explorando!"
+  },
+  {
+    "locale": "es",
+    "id": "petal-1-GERMANY",
+    "text": "Llevamos 1 de seis pétalos. Las cabezuelas del aciano contienen muchas florecillas. ¡Sigue explorando!"
+  },
+  {
+    "locale": "es",
+    "id": "petal-2-PAKISTAN",
+    "text": "Llevamos 2 de seis pétalos. El aroma del jazmín puede atraer a las polillas que vuelan de noche. ¡Sigue explorando!"
+  },
+  {
+    "locale": "es",
+    "id": "petal-2-PERU",
+    "text": "Llevamos 2 de seis pétalos. Los colibríes visitan las flores largas y tubulares de la cantuta. ¡Sigue explorando!"
+  },
+  {
+    "locale": "es",
+    "id": "petal-2-TANZANIA",
+    "text": "Llevamos 2 de seis pétalos. La especia del clavo se obtiene de botones florales secos que aún no se han abierto. ¡Sigue explorando!"
+  },
+  {
+    "locale": "es",
+    "id": "petal-2-NICARAGUA",
+    "text": "Llevamos 2 de seis pétalos. El sacuanjoche tiene flores perfumadas con centros de un amarillo cálido. ¡Sigue explorando!"
+  },
+  {
+    "locale": "es",
+    "id": "petal-2-JAMAICA",
+    "text": "Llevamos 2 de seis pétalos. Las flores azul violáceas del guayacán pueden volverse de un blanco plateado pálido. ¡Sigue explorando!"
+  },
+  {
+    "locale": "es",
+    "id": "petal-2-SPAIN",
+    "text": "Llevamos 2 de seis pétalos. Los claveles tienen pétalos rizados con bordes festoneados o dentados. ¡Sigue explorando!"
+  },
+  {
+    "locale": "es",
+    "id": "petal-2-SCOTLAND",
+    "text": "Llevamos 2 de seis pétalos. El cardo protege sus cabezuelas moradas con espinas afiladas. ¡Sigue explorando!"
+  },
+  {
+    "locale": "es",
+    "id": "petal-2-GERMANY",
+    "text": "Llevamos 2 de seis pétalos. Las flores azul intenso del aciano atraen a abejas y mariposas. ¡Sigue explorando!"
+  },
+  {
+    "locale": "es",
+    "id": "petal-3-PAKISTAN",
+    "text": "Llevamos 3 de seis pétalos. El jazmín crece como un arbusto trepador. ¡Sigue explorando!"
+  },
+  {
+    "locale": "es",
+    "id": "petal-3-PERU",
+    "text": "Llevamos 3 de seis pétalos. La cantuta crece en laderas rocosas de los Andes. ¡Sigue explorando!"
+  },
+  {
+    "locale": "es",
+    "id": "petal-3-TANZANIA",
+    "text": "Llevamos 3 de seis pétalos. El clavero crece en lugares tropicales cálidos y húmedos. ¡Sigue explorando!"
+  },
+  {
+    "locale": "es",
+    "id": "petal-3-NICARAGUA",
+    "text": "Llevamos 3 de seis pétalos. El sacuanjoche crece en bosques tropicales secos. ¡Sigue explorando!"
+  },
+  {
+    "locale": "es",
+    "id": "petal-3-JAMAICA",
+    "text": "Llevamos 3 de seis pétalos. Crece en bosques costeros secos del Caribe. ¡Sigue explorando!"
+  },
+  {
+    "locale": "es",
+    "id": "petal-3-SPAIN",
+    "text": "Llevamos 3 de seis pétalos. Los claveles crecen bien en jardines mediterráneos soleados. ¡Sigue explorando!"
+  },
+  {
+    "locale": "es",
+    "id": "petal-3-SCOTLAND",
+    "text": "Llevamos 3 de seis pétalos. Los cardos pueden crecer en suelos pobres y rocosos. ¡Sigue explorando!"
+  },
+  {
+    "locale": "es",
+    "id": "petal-3-GERMANY",
+    "text": "Llevamos 3 de seis pétalos. Los acianos crecían tradicionalmente entre los cereales. ¡Sigue explorando!"
+  },
+  {
+    "locale": "es",
+    "id": "petal-4-PAKISTAN",
+    "text": "Llevamos 4 de seis pétalos. Sus flores se usan en guirnaldas perfumadas. ¡Sigue explorando!"
+  },
+  {
+    "locale": "es",
+    "id": "petal-4-PERU",
+    "text": "Llevamos 4 de seis pétalos. Sus flores pueden ser rojas, rosas, amarillas o blancas. ¡Sigue explorando!"
+  },
+  {
+    "locale": "es",
+    "id": "petal-4-TANZANIA",
+    "text": "Llevamos 4 de seis pétalos. El clavo se usa para dar sabor a platos como el pilau. ¡Sigue explorando!"
+  },
+  {
+    "locale": "es",
+    "id": "petal-4-NICARAGUA",
+    "text": "Llevamos 4 de seis pétalos. Sus flores se usan en guirnaldas de bienvenida. ¡Sigue explorando!"
+  },
+  {
+    "locale": "es",
+    "id": "petal-4-JAMAICA",
+    "text": "Llevamos 4 de seis pétalos. Sus flores tienen cinco pétalos bien diferenciados. ¡Sigue explorando!"
+  },
+  {
+    "locale": "es",
+    "id": "petal-4-SPAIN",
+    "text": "Llevamos 4 de seis pétalos. Los claveles decoran fiestas españolas. ¡Sigue explorando!"
+  },
+  {
+    "locale": "es",
+    "id": "petal-4-SCOTLAND",
+    "text": "Llevamos 4 de seis pétalos. Los cardos ofrecen néctar a abejorros y mariposas. ¡Sigue explorando!"
+  },
+  {
+    "locale": "es",
+    "id": "petal-4-GERMANY",
+    "text": "Llevamos 4 de seis pétalos. También pueden crecer en praderas de flores silvestres. ¡Sigue explorando!"
+  },
+  {
+    "locale": "es",
+    "id": "petal-5-PAKISTAN",
+    "text": "Llevamos 5 de seis pétalos. Su nombre científico es Jasminum officinale. ¡Sigue explorando!"
+  },
+  {
+    "locale": "es",
+    "id": "petal-5-PERU",
+    "text": "Llevamos 5 de seis pétalos. Su nombre científico es Cantua buxifolia. ¡Sigue explorando!"
+  },
+  {
+    "locale": "es",
+    "id": "petal-5-TANZANIA",
+    "text": "Llevamos 5 de seis pétalos. Su nombre científico es Syzygium aromaticum. ¡Sigue explorando!"
+  },
+  {
+    "locale": "es",
+    "id": "petal-5-NICARAGUA",
+    "text": "Llevamos 5 de seis pétalos. Su nombre científico es Plumeria rubra. ¡Sigue explorando!"
+  },
+  {
+    "locale": "es",
+    "id": "petal-5-JAMAICA",
+    "text": "Llevamos 5 de seis pétalos. Su nombre científico es Guaiacum officinale. ¡Sigue explorando!"
+  },
+  {
+    "locale": "es",
+    "id": "petal-5-SPAIN",
+    "text": "Llevamos 5 de seis pétalos. Su nombre científico es Dianthus caryophyllus. ¡Sigue explorando!"
+  },
+  {
+    "locale": "es",
+    "id": "petal-5-SCOTLAND",
+    "text": "Llevamos 5 de seis pétalos. Su nombre científico es Onopordum acanthium. ¡Sigue explorando!"
+  },
+  {
+    "locale": "es",
+    "id": "petal-5-GERMANY",
+    "text": "Llevamos 5 de seis pétalos. Su nombre científico es Centaurea cyanus. ¡Sigue explorando!"
+  },
+  {
+    "locale": "es",
+    "id": "petal-6-PAKISTAN",
+    "text": "¡Ahora sí! Has reunido los seis pétalos. La flor está completa. Descubramos juntos cómo cuidarla y quién la poliniza. Pertenece a la familia botánica Oleaceae."
+  },
+  {
+    "locale": "es",
+    "id": "petal-6-PERU",
+    "text": "¡Ahora sí! Has reunido los seis pétalos. La flor está completa. Descubramos juntos cómo cuidarla y quién la poliniza. Pertenece a la familia botánica Polemoniaceae."
+  },
+  {
+    "locale": "es",
+    "id": "petal-6-TANZANIA",
+    "text": "¡Ahora sí! Has reunido los seis pétalos. La flor está completa. Descubramos juntos cómo cuidarla y quién la poliniza. Pertenece a la familia botánica Myrtaceae."
+  },
+  {
+    "locale": "es",
+    "id": "petal-6-NICARAGUA",
+    "text": "¡Ahora sí! Has reunido los seis pétalos. La flor está completa. Descubramos juntos cómo cuidarla y quién la poliniza. Pertenece a la familia botánica Apocynaceae."
+  },
+  {
+    "locale": "es",
+    "id": "petal-6-JAMAICA",
+    "text": "¡Ahora sí! Has reunido los seis pétalos. La flor está completa. Descubramos juntos cómo cuidarla y quién la poliniza. Pertenece a la familia botánica Zygophyllaceae."
+  },
+  {
+    "locale": "es",
+    "id": "petal-6-SPAIN",
+    "text": "¡Ahora sí! Has reunido los seis pétalos. La flor está completa. Descubramos juntos cómo cuidarla y quién la poliniza. Pertenece a la familia botánica Caryophyllaceae."
+  },
+  {
+    "locale": "es",
+    "id": "petal-6-SCOTLAND",
+    "text": "¡Ahora sí! Has reunido los seis pétalos. La flor está completa. Descubramos juntos cómo cuidarla y quién la poliniza. Pertenece a la familia botánica Asteraceae."
+  },
+  {
+    "locale": "es",
+    "id": "petal-6-GERMANY",
+    "text": "¡Ahora sí! Has reunido los seis pétalos. La flor está completa. Descubramos juntos cómo cuidarla y quién la poliniza. Pertenece a la familia botánica Asteraceae."
+  },
+  {
+    "locale": "es",
+    "id": "guardianContinue",
+    "text": "Activaste un Guardián. La esperanza está contigo — ¡continúa!"
+  },
+  {
+    "locale": "es",
+    "id": "guardianSavedFull",
+    "text": "¡El Guardián te protegió del súbdito! Continúa tu búsqueda."
+  },
+  {
+    "locale": "es",
+    "id": "minion-climatechange",
+    "text": "Revelaste al súbdito Cambio climático. El ecosistema retrocede. Debemos comenzar de nuevo…"
+  },
+  {
+    "locale": "es",
+    "id": "minion-deforestation",
+    "text": "Revelaste al súbdito Deforestación. El ecosistema retrocede. Debemos comenzar de nuevo…"
+  },
+  {
+    "locale": "es",
+    "id": "minion-exploitation",
+    "text": "Revelaste al súbdito Explotación. El ecosistema retrocede. Debemos comenzar de nuevo…"
+  },
+  {
+    "locale": "es",
+    "id": "minion-ignorance",
+    "text": "Revelaste al súbdito Ignorancia. El ecosistema retrocede. Debemos comenzar de nuevo…"
+  },
+  {
+    "locale": "es",
+    "id": "minion-intentionalfire",
+    "text": "Revelaste al súbdito Incendio intencionado. El ecosistema retrocede. Debemos comenzar de nuevo…"
+  },
+  {
+    "locale": "es",
+    "id": "quiz-SPAIN-1",
+    "text": "¿Qué significa el nombre «Dianthus»? A: Flor de Venus. B: Flor de los dioses. C: Joya roja. D: Rey del jardín"
+  },
+  {
+    "locale": "es",
+    "id": "quiz-SPAIN-1-correct",
+    "text": "🌟 ¡Correcto!. Proviene de las palabras griegas para «dios» y «flor»."
+  },
+  {
+    "locale": "es",
+    "id": "quiz-SPAIN-1-explanation",
+    "text": "💡 ¿Sabías que...?. Proviene de las palabras griegas para «dios» y «flor»."
+  },
+  {
+    "locale": "es",
+    "id": "quiz-SPAIN-2",
+    "text": "¿Con qué expresiones culturales españolas se asocia el clavel? A: Carreras de caballos. B: Flamenco y fiestas. C: Partidos de fútbol. D: Esquí"
+  },
+  {
+    "locale": "es",
+    "id": "quiz-SPAIN-2-correct",
+    "text": "🌟 ¡Correcto!. El clavel es un símbolo frecuente en el flamenco y las fiestas populares."
+  },
+  {
+    "locale": "es",
+    "id": "quiz-SPAIN-2-explanation",
+    "text": "💡 ¿Sabías que...?. El clavel es un símbolo frecuente en el flamenco y las fiestas populares."
+  },
+  {
+    "locale": "es",
+    "id": "quiz-SPAIN-3",
+    "text": "¿Qué animales pueden polinizar las flores tubulares del clavel? A: Aves marinas. B: Mariposas y polillas. C: Mamíferos. D: Peces"
+  },
+  {
+    "locale": "es",
+    "id": "quiz-SPAIN-3-correct",
+    "text": "🌟 ¡Correcto!. Las mariposas y las polillas de lengua larga pueden llegar al néctar."
+  },
+  {
+    "locale": "es",
+    "id": "quiz-SPAIN-3-explanation",
+    "text": "💡 ¿Sabías que...?. Las mariposas y las polillas de lengua larga pueden llegar al néctar."
+  },
+  {
+    "locale": "es",
+    "id": "quiz-SPAIN-4",
+    "text": "¿En qué celebraciones aparecen claveles en las procesiones? A: La Tomatina. B: Semana Santa. C: Año Nuevo chino. D: Oktoberfest"
+  },
+  {
+    "locale": "es",
+    "id": "quiz-SPAIN-4-correct",
+    "text": "🌟 ¡Correcto!. Los claveles se utilizan en procesiones de Semana Santa."
+  },
+  {
+    "locale": "es",
+    "id": "quiz-SPAIN-4-explanation",
+    "text": "💡 ¿Sabías que...?. Los claveles se utilizan en procesiones de Semana Santa."
+  },
+  {
+    "locale": "es",
+    "id": "quiz-SPAIN-5",
+    "text": "¿Qué presión ambiental afecta a algunas especies silvestres de Dianthus? A: Hielo polar. B: Sequías mediterráneas. C: Actividad volcánica. D: Mareas"
+  },
+  {
+    "locale": "es",
+    "id": "quiz-SPAIN-5-correct",
+    "text": "🌟 ¡Correcto!. Las sequías y la pérdida de hábitat pueden afectar a sus poblaciones silvestres."
+  },
+  {
+    "locale": "es",
+    "id": "quiz-SPAIN-5-explanation",
+    "text": "💡 ¿Sabías que...?. Las sequías y la pérdida de hábitat pueden afectar a sus poblaciones silvestres."
+  },
+  {
+    "locale": "en",
+    "id": "welcome",
+    "text": "Hello! I am Araihan, Nahiara’s faithful squire. I am here with you. Find six petals to bring your flower back to the garden."
+  },
+  {
+    "locale": "en",
+    "id": "rules",
+    "text": "Touch a card to uncover it. Collect all six petals in any order. A guardian protects you once. If a minion appears without protection, we start again."
+  },
+  {
+    "locale": "en",
+    "id": "complete",
+    "text": "Now you have all six petals! Your flower is complete. Let us discover how to care for it and who pollinates it."
+  },
+  {
+    "locale": "en",
+    "id": "details",
+    "text": "Here is your flower’s story. Open each fact to explore its habitat, culture and pollinator. Then we will try what you have learned."
+  },
+  {
+    "locale": "en",
+    "id": "quiz",
+    "text": "Let us discover what you have learned. Read the question and choose an answer. If you get it wrong, I will explain why: we are here to learn."
+  },
+  {
+    "locale": "en",
+    "id": "result",
+    "text": "Review your answers and what you have discovered. Every new idea helps us protect flowers and their pollinators."
+  },
+  {
+    "locale": "en",
+    "id": "garden",
+    "text": "Your flower is back in the garden. Flowers and pollinators need each other. You are a guardian too!"
+  },
+  {
+    "locale": "en",
+    "id": "victory",
+    "text": "Well done! You have completed this adventure. Play again to discover another flower, or share what you achieved."
+  },
+  {
+    "locale": "en",
+    "id": "correctAnswer",
+    "text": "That is right! Every discovery helps us protect flowers and pollinators."
+  },
+  {
+    "locale": "en",
+    "id": "tryAgain",
+    "text": "Not quite. Read the explanation and keep learning with me."
+  },
+  {
+    "locale": "en",
+    "id": "petal-1-PAKISTAN",
+    "text": "We have 1 of six petals. Jasmine has white, star-shaped blossoms. Keep exploring!"
+  },
+  {
+    "locale": "en",
+    "id": "petal-1-PERU",
+    "text": "We have 1 of six petals. Cantuta flowers hang down like little tubes. Keep exploring!"
+  },
+  {
+    "locale": "en",
+    "id": "petal-1-TANZANIA",
+    "text": "We have 1 of six petals. Clove grows on an evergreen tree. Keep exploring!"
+  },
+  {
+    "locale": "en",
+    "id": "petal-1-NICARAGUA",
+    "text": "We have 1 of six petals. Sacuanjoche flowers have a pinwheel shape. Keep exploring!"
+  },
+  {
+    "locale": "en",
+    "id": "petal-1-JAMAICA",
+    "text": "We have 1 of six petals. Lignum Vitae is a slow-growing tree. Keep exploring!"
+  },
+  {
+    "locale": "en",
+    "id": "petal-1-SPAIN",
+    "text": "We have 1 of six petals. Carnations can have red, pink or two-coloured flowers. Keep exploring!"
+  },
+  {
+    "locale": "en",
+    "id": "petal-1-SCOTLAND",
+    "text": "We have 1 of six petals. A thistle flower head holds many tiny flowers. Keep exploring!"
+  },
+  {
+    "locale": "en",
+    "id": "petal-1-GERMANY",
+    "text": "We have 1 of six petals. Cornflower heads contain many small florets. Keep exploring!"
+  },
+  {
+    "locale": "en",
+    "id": "petal-2-PAKISTAN",
+    "text": "We have 2 of six petals. Jasmine’s fragrance can attract night-flying moths. Keep exploring!"
+  },
+  {
+    "locale": "en",
+    "id": "petal-2-PERU",
+    "text": "We have 2 of six petals. Cantuta’s long, tubular flowers are visited by hummingbirds. Keep exploring!"
+  },
+  {
+    "locale": "en",
+    "id": "petal-2-TANZANIA",
+    "text": "We have 2 of six petals. The clove spice comes from dried, unopened flower buds. Keep exploring!"
+  },
+  {
+    "locale": "en",
+    "id": "petal-2-NICARAGUA",
+    "text": "We have 2 of six petals. Sacuanjoche has fragrant flowers with warm yellow centres. Keep exploring!"
+  },
+  {
+    "locale": "en",
+    "id": "petal-2-JAMAICA",
+    "text": "We have 2 of six petals. Lignum Vitae’s blue-purple flowers can fade to a pale, silvery white. Keep exploring!"
+  },
+  {
+    "locale": "en",
+    "id": "petal-2-SPAIN",
+    "text": "We have 2 of six petals. Carnations have ruffled petals with fringed or toothed edges. Keep exploring!"
+  },
+  {
+    "locale": "en",
+    "id": "petal-2-SCOTLAND",
+    "text": "We have 2 of six petals. The thistle protects its purple flower heads with sharp spines. Keep exploring!"
+  },
+  {
+    "locale": "en",
+    "id": "petal-2-GERMANY",
+    "text": "We have 2 of six petals. Cornflowers have vivid blue blooms that attract bees and butterflies. Keep exploring!"
+  },
+  {
+    "locale": "en",
+    "id": "petal-3-PAKISTAN",
+    "text": "We have 3 of six petals. Jasmine grows as a climbing shrub. Keep exploring!"
+  },
+  {
+    "locale": "en",
+    "id": "petal-3-PERU",
+    "text": "We have 3 of six petals. Cantuta grows on rocky Andean slopes. Keep exploring!"
+  },
+  {
+    "locale": "en",
+    "id": "petal-3-TANZANIA",
+    "text": "We have 3 of six petals. Clove trees grow in warm, humid tropical places. Keep exploring!"
+  },
+  {
+    "locale": "en",
+    "id": "petal-3-NICARAGUA",
+    "text": "We have 3 of six petals. Sacuanjoche grows in tropical dry forests. Keep exploring!"
+  },
+  {
+    "locale": "en",
+    "id": "petal-3-JAMAICA",
+    "text": "We have 3 of six petals. It grows in dry coastal forests of the Caribbean. Keep exploring!"
+  },
+  {
+    "locale": "en",
+    "id": "petal-3-SPAIN",
+    "text": "We have 3 of six petals. Carnations grow well in sunny Mediterranean gardens. Keep exploring!"
+  },
+  {
+    "locale": "en",
+    "id": "petal-3-SCOTLAND",
+    "text": "We have 3 of six petals. Thistles can grow in poor, rocky soils. Keep exploring!"
+  },
+  {
+    "locale": "en",
+    "id": "petal-3-GERMANY",
+    "text": "We have 3 of six petals. Cornflowers traditionally grew among cereal crops. Keep exploring!"
+  },
+  {
+    "locale": "en",
+    "id": "petal-4-PAKISTAN",
+    "text": "We have 4 of six petals. Jasmine flowers are used in fragrant garlands. Keep exploring!"
+  },
+  {
+    "locale": "en",
+    "id": "petal-4-PERU",
+    "text": "We have 4 of six petals. Cantuta flowers can be red, pink, yellow or white. Keep exploring!"
+  },
+  {
+    "locale": "en",
+    "id": "petal-4-TANZANIA",
+    "text": "We have 4 of six petals. Cloves are used to flavour dishes such as pilau. Keep exploring!"
+  },
+  {
+    "locale": "en",
+    "id": "petal-4-NICARAGUA",
+    "text": "We have 4 of six petals. Its flowers are used in welcoming garlands. Keep exploring!"
+  },
+  {
+    "locale": "en",
+    "id": "petal-4-JAMAICA",
+    "text": "We have 4 of six petals. Its flowers have five distinct petals. Keep exploring!"
+  },
+  {
+    "locale": "en",
+    "id": "petal-4-SPAIN",
+    "text": "We have 4 of six petals. Carnations are used to decorate Spanish festivals. Keep exploring!"
+  },
+  {
+    "locale": "en",
+    "id": "petal-4-SCOTLAND",
+    "text": "We have 4 of six petals. Thistles provide nectar for bumblebees and butterflies. Keep exploring!"
+  },
+  {
+    "locale": "en",
+    "id": "petal-4-GERMANY",
+    "text": "We have 4 of six petals. Cornflowers can also grow in wildflower meadows. Keep exploring!"
+  },
+  {
+    "locale": "en",
+    "id": "petal-5-PAKISTAN",
+    "text": "We have 5 of six petals. Its scientific name is Jasminum officinale. Keep exploring!"
+  },
+  {
+    "locale": "en",
+    "id": "petal-5-PERU",
+    "text": "We have 5 of six petals. Its scientific name is Cantua buxifolia. Keep exploring!"
+  },
+  {
+    "locale": "en",
+    "id": "petal-5-TANZANIA",
+    "text": "We have 5 of six petals. Its scientific name is Syzygium aromaticum. Keep exploring!"
+  },
+  {
+    "locale": "en",
+    "id": "petal-5-NICARAGUA",
+    "text": "We have 5 of six petals. Its scientific name is Plumeria rubra. Keep exploring!"
+  },
+  {
+    "locale": "en",
+    "id": "petal-5-JAMAICA",
+    "text": "We have 5 of six petals. Its scientific name is Guaiacum officinale. Keep exploring!"
+  },
+  {
+    "locale": "en",
+    "id": "petal-5-SPAIN",
+    "text": "We have 5 of six petals. Its scientific name is Dianthus caryophyllus. Keep exploring!"
+  },
+  {
+    "locale": "en",
+    "id": "petal-5-SCOTLAND",
+    "text": "We have 5 of six petals. Its scientific name is Onopordum acanthium. Keep exploring!"
+  },
+  {
+    "locale": "en",
+    "id": "petal-5-GERMANY",
+    "text": "We have 5 of six petals. Its scientific name is Centaurea cyanus. Keep exploring!"
+  },
+  {
+    "locale": "en",
+    "id": "petal-6-PAKISTAN",
+    "text": "Now you have all six petals! Your flower is complete. Let us discover how to care for it and who pollinates it. It belongs to the Oleaceae botanical family."
+  },
+  {
+    "locale": "en",
+    "id": "petal-6-PERU",
+    "text": "Now you have all six petals! Your flower is complete. Let us discover how to care for it and who pollinates it. It belongs to the Polemoniaceae botanical family."
+  },
+  {
+    "locale": "en",
+    "id": "petal-6-TANZANIA",
+    "text": "Now you have all six petals! Your flower is complete. Let us discover how to care for it and who pollinates it. It belongs to the Myrtaceae botanical family."
+  },
+  {
+    "locale": "en",
+    "id": "petal-6-NICARAGUA",
+    "text": "Now you have all six petals! Your flower is complete. Let us discover how to care for it and who pollinates it. It belongs to the Apocynaceae botanical family."
+  },
+  {
+    "locale": "en",
+    "id": "petal-6-JAMAICA",
+    "text": "Now you have all six petals! Your flower is complete. Let us discover how to care for it and who pollinates it. It belongs to the Zygophyllaceae botanical family."
+  },
+  {
+    "locale": "en",
+    "id": "petal-6-SPAIN",
+    "text": "Now you have all six petals! Your flower is complete. Let us discover how to care for it and who pollinates it. It belongs to the Caryophyllaceae botanical family."
+  },
+  {
+    "locale": "en",
+    "id": "petal-6-SCOTLAND",
+    "text": "Now you have all six petals! Your flower is complete. Let us discover how to care for it and who pollinates it. It belongs to the Asteraceae botanical family."
+  },
+  {
+    "locale": "en",
+    "id": "petal-6-GERMANY",
+    "text": "Now you have all six petals! Your flower is complete. Let us discover how to care for it and who pollinates it. It belongs to the Asteraceae botanical family."
+  },
+  {
+    "locale": "en",
+    "id": "guardianContinue",
+    "text": "You activated a Guardian. Hope is with you — continue!"
+  },
+  {
+    "locale": "en",
+    "id": "guardianSavedFull",
+    "text": "The Guardian protected you from the minion! Continue your quest."
+  },
+  {
+    "locale": "en",
+    "id": "minion-climatechange",
+    "text": "You revealed the Climate Change minion. The ecosystem falls back. We must start again…"
+  },
+  {
+    "locale": "en",
+    "id": "minion-deforestation",
+    "text": "You revealed the Deforestation minion. The ecosystem falls back. We must start again…"
+  },
+  {
+    "locale": "en",
+    "id": "minion-exploitation",
+    "text": "You revealed the Exploitation minion. The ecosystem falls back. We must start again…"
+  },
+  {
+    "locale": "en",
+    "id": "minion-ignorance",
+    "text": "You revealed the Ignorance minion. The ecosystem falls back. We must start again…"
+  },
+  {
+    "locale": "en",
+    "id": "minion-intentionalfire",
+    "text": "You revealed the Intentional Fire minion. The ecosystem falls back. We must start again…"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-PAKISTAN-1",
+    "text": "What country claims Jasmine as its national flower? A: India. B: Pakistan. C: Bangladesh. D: Afghanistan"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-PAKISTAN-1-correct",
+    "text": "🌟 Correct!. Pakistan declared Jasmine (Chambeli) its official national flower. It holds deep spiritual significance in Urdu poetry."
+  },
+  {
+    "locale": "en",
+    "id": "quiz-PAKISTAN-1-explanation",
+    "text": "💡 Did you know?. Pakistan declared Jasmine (Chambeli) its official national flower. It holds deep spiritual significance in Urdu poetry."
+  },
+  {
+    "locale": "en",
+    "id": "quiz-PAKISTAN-2",
+    "text": "Which fascinating creature is the primary pollinator of Jasmine? A: Honeybee. B: Butterfly. C: Hawk Moth. D: Hummingbird"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-PAKISTAN-2-correct",
+    "text": "🌟 Correct!. Sphinx/Hawk Moths (Sphingidae) are drawn to Jasmine's powerful nocturnal fragrance, making them its primary pollinator!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-PAKISTAN-2-explanation",
+    "text": "💡 Did you know?. Sphinx/Hawk Moths (Sphingidae) are drawn to Jasmine's powerful nocturnal fragrance, making them its primary pollinator!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-PAKISTAN-3",
+    "text": "What is the Urdu name for Jasmine in Pakistani culture? A: Gulshan. B: Chambeli. C: Champa. D: Gulnaar"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-PAKISTAN-3-correct",
+    "text": "🌟 Correct!. 'Chambeli' is the beloved Urdu name for Jasmine, featured in classical poetry by Ghalib and Allama Iqbal."
+  },
+  {
+    "locale": "en",
+    "id": "quiz-PAKISTAN-3-explanation",
+    "text": "💡 Did you know?. 'Chambeli' is the beloved Urdu name for Jasmine, featured in classical poetry by Ghalib and Allama Iqbal."
+  },
+  {
+    "locale": "en",
+    "id": "quiz-PAKISTAN-4",
+    "text": "What is Jasmine's conservation status? A: Endangered. B: Vulnerable. C: Least Concern. D: Critically Endangered"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-PAKISTAN-4-correct",
+    "text": "🌟 Correct!. Jasmine is classified as Least Concern (LC) by the IUCN — its wild populations in Himalayan foothills remain stable!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-PAKISTAN-4-explanation",
+    "text": "💡 Did you know?. Jasmine is classified as Least Concern (LC) by the IUCN — its wild populations in Himalayan foothills remain stable!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-PAKISTAN-5",
+    "text": "At what altitude does wild Jasmine grow in its native Himalayan habitat? A: 100–500 m. B: 500–1,000 m. C: 1,500–4,000 m. D: 4,500–6,000 m"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-PAKISTAN-5-correct",
+    "text": "🌟 Correct!. Wild Jasmine thrives at 1,500–4,000 m altitude in the Himalayas, the Caucasus, and western China."
+  },
+  {
+    "locale": "en",
+    "id": "quiz-PAKISTAN-5-explanation",
+    "text": "💡 Did you know?. Wild Jasmine thrives at 1,500–4,000 m altitude in the Himalayas, the Caucasus, and western China."
+  },
+  {
+    "locale": "en",
+    "id": "quiz-PAKISTAN-6",
+    "text": "What is the scientific name of Jasmine? A: Jasminum sambac. B: Jasminum officinale. C: Gardenia jasminoides. D: Rosa centifolia"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-PAKISTAN-6-correct",
+    "text": "🌟 Correct!. The scientific name is Jasminum officinale, meaning 'medicinal jasmine' — highlighting its traditional use in healing!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-PAKISTAN-6-explanation",
+    "text": "💡 Did you know?. The scientific name is Jasminum officinale, meaning 'medicinal jasmine' — highlighting its traditional use in healing!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-PAKISTAN-7",
+    "text": "Which famous Mughal gardens featured Jasmine extensively? A: Taj Mahal gardens. B: Shalimar Gardens. C: Both of these. D: None of these"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-PAKISTAN-7-correct",
+    "text": "🌟 Correct!. Jasmine adorned both the Taj Mahal and Shalimar Gardens during the Mughal era, symbolizing paradise on earth!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-PAKISTAN-7-explanation",
+    "text": "💡 Did you know?. Jasmine adorned both the Taj Mahal and Shalimar Gardens during the Mughal era, symbolizing paradise on earth!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-PAKISTAN-8",
+    "text": "What is the primary threat to wild Jasmine populations? A: Urban development. B: Over-collection for essential oil. C: Climate change. D: Invasive species"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-PAKISTAN-8-correct",
+    "text": "🌟 Correct!. Over-collection for essential oil (attar) production and agricultural expansion threaten wild Himalayan Jasmine populations."
+  },
+  {
+    "locale": "en",
+    "id": "quiz-PAKISTAN-8-explanation",
+    "text": "💡 Did you know?. Over-collection for essential oil (attar) production and agricultural expansion threaten wild Himalayan Jasmine populations."
+  },
+  {
+    "locale": "en",
+    "id": "quiz-PAKISTAN-9",
+    "text": "How many petals does a typical Jasmine flower have? A: 3 petals. B: 5 petals. C: 7 petals. D: 9 petals"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-PAKISTAN-9-correct",
+    "text": "🌟 Correct!. Jasmine flowers have 5 delicate white petals that open from a tubular base in a star-shaped formation!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-PAKISTAN-9-explanation",
+    "text": "💡 Did you know?. Jasmine flowers have 5 delicate white petals that open from a tubular base in a star-shaped formation!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-PAKISTAN-10",
+    "text": "What time of day does Jasmine release its strongest fragrance? A: Morning. B: Afternoon. C: Evening and night. D: Noon"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-PAKISTAN-10-correct",
+    "text": "🌟 Correct!. Jasmine releases its most powerful fragrance at night to attract nocturnal hawk-moth pollinators — a moonlit perfume!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-PAKISTAN-10-explanation",
+    "text": "💡 Did you know?. Jasmine releases its most powerful fragrance at night to attract nocturnal hawk-moth pollinators — a moonlit perfume!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-PAKISTAN-11",
+    "text": "What botanical family does Jasmine belong to? A: Rosaceae. B: Oleaceae. C: Solanaceae. D: Lamiaceae"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-PAKISTAN-11-correct",
+    "text": "🌟 Correct!. Jasmine belongs to the Oleaceae family, which also includes olives, lilacs, and forsythias!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-PAKISTAN-11-explanation",
+    "text": "💡 Did you know?. Jasmine belongs to the Oleaceae family, which also includes olives, lilacs, and forsythias!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-PAKISTAN-12",
+    "text": "What traditional bridal accessory is made from Jasmine in Pakistan? A: Nose ring. B: Gajra (flower garland). C: Crown. D: Veil"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-PAKISTAN-12-correct",
+    "text": "🌟 Correct!. Gajra — fragrant Jasmine flower garlands worn in the hair — are essential bridal adornments in Pakistani weddings!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-PAKISTAN-12-explanation",
+    "text": "💡 Did you know?. Gajra — fragrant Jasmine flower garlands worn in the hair — are essential bridal adornments in Pakistani weddings!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-PAKISTAN-13",
+    "text": "Which famous ancient trade route brought Jasmine to South Asia? A: Trans-Saharan Route. B: Silk Road. C: Spice Route. D: Amber Road"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-PAKISTAN-13-correct",
+    "text": "🌟 Correct!. Jasmine traveled along the ancient Silk Road from its Himalayan origins, spreading fragrance across continents!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-PAKISTAN-13-explanation",
+    "text": "💡 Did you know?. Jasmine traveled along the ancient Silk Road from its Himalayan origins, spreading fragrance across continents!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-PAKISTAN-14",
+    "text": "What is 'attar' made from Jasmine flowers? A: Dried petals. B: Essential oil perfume. C: Flower tea. D: Medicinal paste"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-PAKISTAN-14-correct",
+    "text": "🌟 Correct!. Attar is a precious essential oil perfume extracted from Jasmine flowers — one of the world's most valuable natural fragrances!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-PAKISTAN-14-explanation",
+    "text": "💡 Did you know?. Attar is a precious essential oil perfume extracted from Jasmine flowers — one of the world's most valuable natural fragrances!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-PAKISTAN-15",
+    "text": "How tall can a Jasmine climbing shrub grow? A: Up to 3 meters. B: Up to 6 meters. C: Up to 10 meters. D: Up to 15 meters"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-PAKISTAN-15-correct",
+    "text": "🌟 Correct!. Jasmine is a vigorous climbing shrub that can grow up to 10 meters tall, sprawling over fences and trellises!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-PAKISTAN-15-explanation",
+    "text": "💡 Did you know?. Jasmine is a vigorous climbing shrub that can grow up to 10 meters tall, sprawling over fences and trellises!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-PERU-1",
+    "text": "To which ancient civilization was the Cantuta the most sacred flower? A: Aztec Empire. B: Maya Civilization. C: Inca Empire. D: Olmec Civilization"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-PERU-1-correct",
+    "text": "🌟 Correct!. The Cantuta (Qantu) was the sacred flower of the Inca Empire, worn by royalty and used in Sun God ceremonies!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-PERU-1-explanation",
+    "text": "💡 Did you know?. The Cantuta (Qantu) was the sacred flower of the Inca Empire, worn by royalty and used in Sun God ceremonies!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-PERU-2",
+    "text": "Which remarkable creature pollinates the Cantuta in Peru's high-altitude Andes? A: Giant bee. B: Monarch butterfly. C: Black-breasted Hillstar Hummingbird. D: Hawks moth"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-PERU-2-correct",
+    "text": "🌟 Correct!. The Black-breasted Hillstar Hummingbird (Oreotrochilus melanogaster) is a specialist pollinator perfectly adapted to Cantuta's tubular flowers at high altitude."
+  },
+  {
+    "locale": "en",
+    "id": "quiz-PERU-2-explanation",
+    "text": "💡 Did you know?. The Black-breasted Hillstar Hummingbird (Oreotrochilus melanogaster) is a specialist pollinator perfectly adapted to Cantuta's tubular flowers at high altitude."
+  },
+  {
+    "locale": "en",
+    "id": "quiz-PERU-3",
+    "text": "At what altitude does the wild Cantuta grow? A: 200–800 m. B: 800–1,500 m. C: 2,000–3,500 m. D: 4,500–6,000 m"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-PERU-3-correct",
+    "text": "🌟 Correct!. Cantuta grows at 2,000–3,500 m in the Andean cloud forests — one of the world's most dramatic floral habitats!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-PERU-3-explanation",
+    "text": "💡 Did you know?. Cantuta grows at 2,000–3,500 m in the Andean cloud forests — one of the world's most dramatic floral habitats!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-PERU-4",
+    "text": "What do Cantuta's tricolor flowers (red, yellow, white) symbolize? A: The Peruvian flag. B: The Andean Wiphala flag. C: The Incan solar calendar. D: The three Andean seasons"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-PERU-4-correct",
+    "text": "🌟 Correct!. Cantuta's tricolor flowers mirror the Andean Wiphala flag, a symbol of indigenous Andean identity and freedom."
+  },
+  {
+    "locale": "en",
+    "id": "quiz-PERU-4-explanation",
+    "text": "💡 Did you know?. Cantuta's tricolor flowers mirror the Andean Wiphala flag, a symbol of indigenous Andean identity and freedom."
+  },
+  {
+    "locale": "en",
+    "id": "quiz-PERU-5",
+    "text": "Which country shares the Cantuta as a co-national flower with Peru? A: Chile. B: Colombia. C: Ecuador. D: Bolivia"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-PERU-5-correct",
+    "text": "🌟 Correct!. Bolivia is the co-national flower host! Both Peru and Bolivia legally protect this magnificent high-altitude plant."
+  },
+  {
+    "locale": "en",
+    "id": "quiz-PERU-5-explanation",
+    "text": "💡 Did you know?. Bolivia is the co-national flower host! Both Peru and Bolivia legally protect this magnificent high-altitude plant."
+  },
+  {
+    "locale": "en",
+    "id": "quiz-PERU-6",
+    "text": "What is the Quechua name for Cantuta? A: Qantu. B: Wayruru. C: Kiswara. D: Ayrampu"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-PERU-6-correct",
+    "text": "🌟 Correct!. 'Qantu' is the sacred Quechua name for Cantuta, predating the Spanish conquest by centuries!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-PERU-6-explanation",
+    "text": "💡 Did you know?. 'Qantu' is the sacred Quechua name for Cantuta, predating the Spanish conquest by centuries!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-PERU-7",
+    "text": "To which Incan deity was the Cantuta primarily offered? A: Pachamama (Earth Mother). B: Inti (Sun God). C: Mama Quilla (Moon Goddess). D: Viracocha (Creator)"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-PERU-7-correct",
+    "text": "🌟 Correct!. Cantuta was the sacred flower of Inti, the Incan Sun God — only royalty could wear it during solar ceremonies!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-PERU-7-explanation",
+    "text": "💡 Did you know?. Cantuta was the sacred flower of Inti, the Incan Sun God — only royalty could wear it during solar ceremonies!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-PERU-8",
+    "text": "What type of plant is Cantuta? A: Annual herb. B: Climbing vine. C: Evergreen shrub or small tree. D: Perennial grass"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-PERU-8-correct",
+    "text": "🌟 Correct!. Cantuta is an evergreen shrub or small tree growing 1–3 meters tall with pendulous tubular flowers!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-PERU-8-explanation",
+    "text": "💡 Did you know?. Cantuta is an evergreen shrub or small tree growing 1–3 meters tall with pendulous tubular flowers!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-PERU-9",
+    "text": "What ancient civilization's textiles (600–1000 CE) featured Cantuta designs? A: Nazca. B: Moche. C: Tiwanaku. D: Chavín"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-PERU-9-correct",
+    "text": "🌟 Correct!. Tiwanaku textiles from 600–1000 CE depicted Cantuta flowers — evidence of its ancient cultural importance!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-PERU-9-explanation",
+    "text": "💡 Did you know?. Tiwanaku textiles from 600–1000 CE depicted Cantuta flowers — evidence of its ancient cultural importance!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-PERU-10",
+    "text": "Which environmental threat puts high-altitude Cantuta populations at risk? A: Sea level rise. B: Frost lines moving upward from climate change. C: Volcanic eruptions. D: Earthquakes"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-PERU-10-correct",
+    "text": "🌟 Correct!. Climate change is pushing frost lines upward in the Andes, threatening Cantuta's high-altitude cloud forest habitat!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-PERU-10-explanation",
+    "text": "💡 Did you know?. Climate change is pushing frost lines upward in the Andes, threatening Cantuta's high-altitude cloud forest habitat!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-PERU-11",
+    "text": "What botanical family does Cantuta belong to? A: Rosaceae. B: Asteraceae. C: Polemoniaceae. D: Solanaceae"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-PERU-11-correct",
+    "text": "🌟 Correct!. Cantuta belongs to the Polemoniaceae (Phlox) family — a relatively small but beautiful flowering plant family!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-PERU-11-explanation",
+    "text": "💡 Did you know?. Cantuta belongs to the Polemoniaceae (Phlox) family — a relatively small but beautiful flowering plant family!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-PERU-12",
+    "text": "What is the flower shape of Cantuta perfectly adapted for? A: Wind pollination. B: Hummingbird pollination with tubular design. C: Self-pollination. D: Bee pollination"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-PERU-12-correct",
+    "text": "🌟 Correct!. Cantuta's pendulous tubular flowers are perfectly designed for hummingbird pollination at high altitudes!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-PERU-12-explanation",
+    "text": "💡 Did you know?. Cantuta's pendulous tubular flowers are perfectly designed for hummingbird pollination at high altitudes!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-PERU-13",
+    "text": "How did Peruvian independence heroes use the Cantuta? A: As camouflage. B: As a symbol of freedom. C: For medicinal purposes. D: As a weapon"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-PERU-13-correct",
+    "text": "🌟 Correct!. Peruvian independence heroes adopted the sacred Cantuta as a symbol of freedom from colonial rule!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-PERU-13-explanation",
+    "text": "💡 Did you know?. Peruvian independence heroes adopted the sacred Cantuta as a symbol of freedom from colonial rule!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-PERU-14",
+    "text": "What traditional use does Cantuta have in Andean communities? A: Food preservation. B: Textile dyeing with petal pigments. C: Water purification. D: Construction material"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-PERU-14-correct",
+    "text": "🌟 Correct!. Andean communities traditionally use Cantuta petal pigments to create vibrant dyes for textiles!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-PERU-14-explanation",
+    "text": "💡 Did you know?. Andean communities traditionally use Cantuta petal pigments to create vibrant dyes for textiles!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-PERU-15",
+    "text": "Besides Peru and Bolivia, in which other country does Cantuta grow? A: Argentina. B: Northern Chile. C: Venezuela. D: Uruguay"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-PERU-15-correct",
+    "text": "🌟 Correct!. Cantuta also grows in northern Chile, extending its range along the Andean highlands!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-PERU-15-explanation",
+    "text": "💡 Did you know?. Cantuta also grows in northern Chile, extending its range along the Andean highlands!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-TANZANIA-1",
+    "text": "Approximately what percentage of the world's cloves does Tanzania produce? A: 15%. B: 35%. C: 75%. D: 95%"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-TANZANIA-1-correct",
+    "text": "🌟 Correct!. Tanzania (primarily Zanzibar and Pemba) produces approximately 75% of the world's cloves — making it the true Spice Island!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-TANZANIA-1-explanation",
+    "text": "💡 Did you know?. Tanzania (primarily Zanzibar and Pemba) produces approximately 75% of the world's cloves — making it the true Spice Island!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-TANZANIA-2",
+    "text": "Which insect is essential for pollinating clove flowers in Zanzibar? A: Dragonfly. B: Honeybee. C: Hawk Moth. D: Monarch Butterfly"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-TANZANIA-2-correct",
+    "text": "🌟 Correct!. Apis mellifera (Honeybee) is essential for clove pollination. Managed bee colonies on Zanzibar also produce famous clove honey!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-TANZANIA-2-explanation",
+    "text": "💡 Did you know?. Apis mellifera (Honeybee) is essential for clove pollination. Managed bee colonies on Zanzibar also produce famous clove honey!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-TANZANIA-3",
+    "text": "Who introduced clove cultivation to Zanzibar in 1818? A: Portuguese explorer Vasco da Gama. B: British Governor Seward. C: Sultan Said of Oman. D: Arab merchant Ibn Battuta"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-TANZANIA-3-correct",
+    "text": "🌟 Correct!. Sultan Said of Oman introduced clove cultivation to Zanzibar in 1818, transforming the island's economy forever."
+  },
+  {
+    "locale": "en",
+    "id": "quiz-TANZANIA-3-explanation",
+    "text": "💡 Did you know?. Sultan Said of Oman introduced clove cultivation to Zanzibar in 1818, transforming the island's economy forever."
+  },
+  {
+    "locale": "en",
+    "id": "quiz-TANZANIA-4",
+    "text": "What remarkable use does clove's essential oil (eugenol) have in medicine? A: Heart surgery anesthetic. B: Natural dental anesthetic. C: Cancer treatment. D: Blood pressure control"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-TANZANIA-4-correct",
+    "text": "🌟 Correct!. Clove oil (eugenol) acts as a powerful natural dental anesthetic — dentists used it for centuries before modern anesthesia!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-TANZANIA-4-explanation",
+    "text": "💡 Did you know?. Clove oil (eugenol) acts as a powerful natural dental anesthetic — dentists used it for centuries before modern anesthesia!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-TANZANIA-5",
+    "text": "Which ancient civilizations fought wars over Zanzibar's clove monopoly? A: Greeks, Romans, Persians. B: Portuguese, Dutch, British. C: Spanish, French, Italians. D: Ottomans, Mughals, Chinese"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-TANZANIA-5-correct",
+    "text": "🌟 Correct!. The Portuguese, Dutch, and British all fought to control Zanzibar's clove monopoly — cloves were that valuable!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-TANZANIA-5-explanation",
+    "text": "💡 Did you know?. The Portuguese, Dutch, and British all fought to control Zanzibar's clove monopoly — cloves were that valuable!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-TANZANIA-6",
+    "text": "What is the Swahili name for clove? A: Pili pili. B: Karafuu. C: Tangawizi. D: Kungu"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-TANZANIA-6-correct",
+    "text": "🌟 Correct!. 'Karafuu' is the Swahili name for clove, deeply embedded in East African culture and trade!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-TANZANIA-6-explanation",
+    "text": "💡 Did you know?. 'Karafuu' is the Swahili name for clove, deeply embedded in East African culture and trade!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-TANZANIA-7",
+    "text": "What part of the clove plant is harvested as the spice? A: Dried leaves. B: Unopened flower buds. C: Ripe seeds. D: Tree bark"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-TANZANIA-7-correct",
+    "text": "🌟 Correct!. Cloves are actually unopened flower buds harvested just before blooming — timing is everything!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-TANZANIA-7-explanation",
+    "text": "💡 Did you know?. Cloves are actually unopened flower buds harvested just before blooming — timing is everything!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-TANZANIA-8",
+    "text": "From which region are cloves originally native? A: Caribbean Islands. B: Maluku Islands (Indonesia). C: Madagascar. D: Philippines"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-TANZANIA-8-correct",
+    "text": "🌟 Correct!. Cloves are native to the Maluku Islands (Spice Islands) in Indonesia before spreading to East Africa!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-TANZANIA-8-explanation",
+    "text": "💡 Did you know?. Cloves are native to the Maluku Islands (Spice Islands) in Indonesia before spreading to East Africa!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-TANZANIA-9",
+    "text": "How tall can a mature clove tree grow? A: 2–4 meters. B: 5–7 meters. C: 8–15 meters. D: 20–30 meters"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-TANZANIA-9-correct",
+    "text": "🌟 Correct!. Clove trees are evergreen beauties growing 8–15 meters tall with glossy aromatic leaves!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-TANZANIA-9-explanation",
+    "text": "💡 Did you know?. Clove trees are evergreen beauties growing 8–15 meters tall with glossy aromatic leaves!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-TANZANIA-10",
+    "text": "What botanical family does clove belong to? A: Lauraceae. B: Myrtaceae. C: Rutaceae. D: Zingiberaceae"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-TANZANIA-10-correct",
+    "text": "🌟 Correct!. Clove belongs to Myrtaceae (Myrtle family), which also includes eucalyptus and guava!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-TANZANIA-10-explanation",
+    "text": "💡 Did you know?. Clove belongs to Myrtaceae (Myrtle family), which also includes eucalyptus and guava!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-TANZANIA-11",
+    "text": "When did Arab traders first bring cloves to Europe? A: 1st century BCE. B: 4th century CE. C: 12th century CE. D: 16th century CE"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-TANZANIA-11-correct",
+    "text": "🌟 Correct!. Arab traders brought cloves toEurope from the 4th century CE, making them one of the world's oldest trade spices!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-TANZANIA-11-explanation",
+    "text": "💡 Did you know?. Arab traders brought cloves toEurope from the 4th century CE, making them one of the world's oldest trade spices!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-TANZANIA-12",
+    "text": "What type of soil do clove trees prefer? A: Sandy desert soil. B: Clay wetlands. C: Rich volcanic soil. D: Rocky limestone"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-TANZANIA-12-correct",
+    "text": "🌟 Correct!. Clove trees thrive in rich volcanic soil with high rainfall — perfect conditions found on Zanzibar and Pemba!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-TANZANIA-12-explanation",
+    "text": "💡 Did you know?. Clove trees thrive in rich volcanic soil with high rainfall — perfect conditions found on Zanzibar and Pemba!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-TANZANIA-13",
+    "text": "What traditional East African dish commonly uses cloves? A: Ugali. B: Biryani and Pilau. C: Sukuma wiki. D: Mandazi"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-TANZANIA-13-correct",
+    "text": "🌟 Correct!. Cloves are essential aromatics in East African Biryani and Pilau — distinctive flavors of Swahili cuisine!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-TANZANIA-13-explanation",
+    "text": "💡 Did you know?. Cloves are essential aromatics in East African Biryani and Pilau — distinctive flavors of Swahili cuisine!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-TANZANIA-14",
+    "text": "What color are clove flower petals? A: White. B: Crimson with cream center. C: Yellow. D: Purple"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-TANZANIA-14-correct",
+    "text": "🌟 Correct!. Clove flowers have beautiful crimson petals enclosing a cream-colored center — stunning contrast!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-TANZANIA-14-explanation",
+    "text": "💡 Did you know?. Clove flowers have beautiful crimson petals enclosing a cream-colored center — stunning contrast!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-TANZANIA-15",
+    "text": "Besides Zanzibar, which other Tanzanian island is famous for clove production? A: Mafia. B: Pemba. C: Chumbe. D: Mnemba"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-TANZANIA-15-correct",
+    "text": "🌟 Correct!. Pemba Island is Tanzania's second major clove producer, rivaling Zanzibar in production volume!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-TANZANIA-15-explanation",
+    "text": "💡 Did you know?. Pemba Island is Tanzania's second major clove producer, rivaling Zanzibar in production volume!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-NICARAGUA-1",
+    "text": "What makes Sacuanjoche's pollination strategy uniquely remarkable? A: It produces toxic nectar. B: It produces abundant scent but NO nectar, deceiving moths. C: It only blooms at night. D: It produces nectar only when visited by the right moth"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-NICARAGUA-1-correct",
+    "text": "🌟 Correct!. Sacuanjoche is a master of floral deception! It produces irresistible fragrance but NO nectar, tricking hawk-moths into pollination."
+  },
+  {
+    "locale": "en",
+    "id": "quiz-NICARAGUA-1-explanation",
+    "text": "💡 Did you know?. Sacuanjoche is a master of floral deception! It produces irresistible fragrance but NO nectar, tricking hawk-moths into pollination."
+  },
+  {
+    "locale": "en",
+    "id": "quiz-NICARAGUA-2",
+    "text": "Which famous Nicaraguan poet celebrated the Sacuanjoche? A: Pablo Neruda. B: García Márquez. C: Rubén Darío. D: Octavio Paz"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-NICARAGUA-2-correct",
+    "text": "🌟 Correct!. Rubén Darío, the founder of the Modernismo literary movement, celebrated the Sacuanjoche's fragrance in his poetry!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-NICARAGUA-2-explanation",
+    "text": "💡 Did you know?. Rubén Darío, the founder of the Modernismo literary movement, celebrated the Sacuanjoche's fragrance in his poetry!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-NICARAGUA-3",
+    "text": "Which moth is responsible for pollinating the Sacuanjoche? A: Luna Moth. B: Sphinx/Hawk Moth. C: Atlas Moth. D: Silk Moth"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-NICARAGUA-3-correct",
+    "text": "🌟 Correct!. Sphinx Moths (Manduca sexta) are deceived by Sacuanjoche's incredible fragrance into pollinating it — even though there's no nectar reward!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-NICARAGUA-3-explanation",
+    "text": "💡 Did you know?. Sphinx Moths (Manduca sexta) are deceived by Sacuanjoche's incredible fragrance into pollinating it — even though there's no nectar reward!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-NICARAGUA-4",
+    "text": "What devastating disease has affected Sacuanjoche populations since 2001? A: Rose Rosette Disease. B: Plumeria Rust (Coleosporium). C: Dutch Elm Disease. D: Fire Blight"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-NICARAGUA-4-correct",
+    "text": "🌟 Correct!. Plumeria rust caused by the fungus Coleosporium plumeriae has devastated ornamental Sacuanjoche populations globally since 2001."
+  },
+  {
+    "locale": "en",
+    "id": "quiz-NICARAGUA-4-explanation",
+    "text": "💡 Did you know?. Plumeria rust caused by the fungus Coleosporium plumeriae has devastated ornamental Sacuanjoche populations globally since 2001."
+  },
+  {
+    "locale": "en",
+    "id": "quiz-NICARAGUA-5",
+    "text": "In what year was Sacuanjoche declared Nicaragua's national flower? A: 1948. B: 1963. C: 1971. D: 1984"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-NICARAGUA-5-correct",
+    "text": "🌟 Correct!. The Sacuanjoche was officially declared Nicaragua's national flower in 1971, cementing its central role in the country's identity."
+  },
+  {
+    "locale": "en",
+    "id": "quiz-NICARAGUA-5-explanation",
+    "text": "💡 Did you know?. The Sacuanjoche was officially declared Nicaragua's national flower in 1971, cementing its central role in the country's identity."
+  },
+  {
+    "locale": "en",
+    "id": "quiz-NICARAGUA-6",
+    "text": "What is another common name for Sacuanjoche? A: Bougainvillea. B: Frangipani. C: Hibiscus. D: Gardenia"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-NICARAGUA-6-correct",
+    "text": "🌟 Correct!. Sacuanjoche is also known as Frangipani or Plumeria — the name 'Sacuanjoche' comes from the Nahuatl language!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-NICARAGUA-6-explanation",
+    "text": "💡 Did you know?. Sacuanjoche is also known as Frangipani or Plumeria — the name 'Sacuanjoche' comes from the Nahuatl language!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-NICARAGUA-7",
+    "text": "What traditional ceremony features Sacuanjoche in Nicaragua? A: Independence Day parades. B: Day of the Dead altar decorations. C: Agricultural festivals. D: New Year celebrations"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-NICARAGUA-7-correct",
+    "text": "🌟 Correct!. Sacuanjoche is used in Day of the Dead (Día de los Muertos) and Holy Week altar decorations — bridging life and death!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-NICARAGUA-7-explanation",
+    "text": "💡 Did you know?. Sacuanjoche is used in Day of the Dead (Día de los Muertos) and Holy Week altar decorations — bridging life and death!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-NICARAGUA-8",
+    "text": "What shape are Sacuanjoche flowers? A: Bell-shaped. B: Star-shaped. C: Pinwheel-shaped with twisted petals. D: Cup-shaped"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-NICARAGUA-8-correct",
+    "text": "🌟 Correct!. Sacuanjoche flowers have a distinctive pinwheel shape with slightly twisted waxy petals — incredibly elegant!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-NICARAGUA-8-explanation",
+    "text": "💡 Did you know?. Sacuanjoche flowers have a distinctive pinwheel shape with slightly twisted waxy petals — incredibly elegant!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-NICARAGUA-9",
+    "text": "What is the diameter of a typical Sacuanjoche flower? A: 2–4 cm. B: 6–10 cm. C: 12–15 cm. D: 18–20 cm"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-NICARAGUA-9-correct",
+    "text": "🌟 Correct!. Sacuanjoche flowers are impressively large at 6–10 cm in diameter — hard to miss!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-NICARAGUA-9-explanation",
+    "text": "💡 Did you know?. Sacuanjoche flowers are impressively large at 6–10 cm in diameter — hard to miss!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-NICARAGUA-10",
+    "text": "What type of plant is Sacuanjoche? A: Annual herb. B: Perennial vine. C: Deciduous tree. D: Evergreen shrub"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-NICARAGUA-10-correct",
+    "text": "🌟 Correct!. Sacuanjocheis a deciduous tree with thick, succulent branches growing 5–8 meters tall!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-NICARAGUA-10-explanation",
+    "text": "💡 Did you know?. Sacuanjocheis a deciduous tree with thick, succulent branches growing 5–8 meters tall!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-NICARAGUA-11",
+    "text": "What linguistic origin does the word 'Sacuanjoche' have? A: Spanish. B: Nahuatl (pre-Columbian). C: Mayan. D: Portuguese"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-NICARAGUA-11-correct",
+    "text": "🌟 Correct!. 'Sacuanjoche' is a Nahuatl word predating Spanish colonization — an ancient indigenous name!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-NICARAGUA-11-explanation",
+    "text": "💡 Did you know?. 'Sacuanjoche' is a Nahuatl word predating Spanish colonization — an ancient indigenous name!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-NICARAGUA-12",
+    "text": "Besides white, what other colors can Sacuanjoche flowers be? A: Blue and purple. B: Pink, yellow, and red. C: Orange and brown. D: Only white"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-NICARAGUA-12-correct",
+    "text": "🌟 Correct!. Sacuanjoche flowers come in white, pink, yellow, and red varieties — often with contrasting warm yellow centers!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-NICARAGUA-12-explanation",
+    "text": "💡 Did you know?. Sacuanjoche flowers come in white, pink, yellow, and red varieties — often with contrasting warm yellow centers!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-NICARAGUA-13",
+    "text": "What traditional medicine use does Sacuanjoche have? A: Treating diabetes. B: Wound healing and fever reduction. C: Digestive problems. D: Heart conditions"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-NICARAGUA-13-correct",
+    "text": "🌟 Correct!. Traditional Mesoamerican medicine uses Sacuanjoche for wound healing, skin conditions, and fever reduction!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-NICARAGUA-13-explanation",
+    "text": "💡 Did you know?. Traditional Mesoamerican medicine uses Sacuanjoche for wound healing, skin conditions, and fever reduction!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-NICARAGUA-14",
+    "text": "In which regions has Sacuanjoche naturalized beyond Central America? A: Africa and Australia. B: Tropical Asia and the Pacific. C: Northern Europe. D: Arctic regions"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-NICARAGUA-14-correct",
+    "text": "🌟 Correct!. Sacuanjoche has naturalized widely in tropical Asia and Pacific islands — its beauty travels far!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-NICARAGUA-14-explanation",
+    "text": "💡 Did you know?. Sacuanjoche has naturalized widely in tropical Asia and Pacific islands — its beauty travels far!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-NICARAGUA-15",
+    "text": "What botanical family does Sacuanjoche belong to? A: Apocynaceae (Dogbane). B: Malvaceae (Mallow). C: Fabaceae (Legume). D: Rubiaceae (Coffee)"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-NICARAGUA-15-correct",
+    "text": "🌟 Correct!. Sacuanjoche belongs to Apocynaceae (Dogbane family), which also includes oleander and periwinkle!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-NICARAGUA-15-explanation",
+    "text": "💡 Did you know?. Sacuanjoche belongs to Apocynaceae (Dogbane family), which also includes oleander and periwinkle!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-JAMAICA-1",
+    "text": "What is the English meaning of 'Lignum Vitae'? A: Flower of Life. B: Tree of Life. C: Wood of God. D: Caribbean Crown"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-JAMAICA-1-correct",
+    "text": "🌟 Correct!. 'Lignum Vitae' is Latin for 'Tree of Life' — named for its legendary medicinal properties that Renaissance Europeans believed could cure any disease!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-JAMAICA-1-explanation",
+    "text": "💡 Did you know?. 'Lignum Vitae' is Latin for 'Tree of Life' — named for its legendary medicinal properties that Renaissance Europeans believed could cure any disease!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-JAMAICA-2",
+    "text": "What extraordinary property makes Lignum Vitae wood unique? A: It floats on water. B: It is the densest and hardest wood in the world. C: It is naturally fireproof. D: It never decays"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-JAMAICA-2-correct",
+    "text": "🌟 Correct!. Lignum Vitae produces the world's densest and hardest natural wood. Its self-lubricating properties made it ideal for ship propeller shafts before synthetic materials existed!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-JAMAICA-2-explanation",
+    "text": "💡 Did you know?. Lignum Vitae produces the world's densest and hardest natural wood. Its self-lubricating properties made it ideal for ship propeller shafts before synthetic materials existed!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-JAMAICA-3",
+    "text": "What is Lignum Vitae's conservation status according to the IUCN? A: Least Concern. B: Vulnerable. C: Endangered. D: Critically Endangered"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-JAMAICA-3-correct",
+    "text": "🌟 Correct!. Lignum Vitae is classified as Endangered (EN) by the IUCN — centuries of over-harvesting for its valuable wood have pushed it toward the brink."
+  },
+  {
+    "locale": "en",
+    "id": "quiz-JAMAICA-3-explanation",
+    "text": "💡 Did you know?. Lignum Vitae is classified as Endangered (EN) by the IUCN — centuries of over-harvesting for its valuable wood have pushed it toward the brink."
+  },
+  {
+    "locale": "en",
+    "id": "quiz-JAMAICA-4",
+    "text": "Renaissance Europeans believed Lignum Vitae could cure which disease? A: Malaria. B: Plague. C: Syphilis. D: Tuberculosis"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-JAMAICA-4-correct",
+    "text": "🌟 Correct!. Renaissance Europeans, including Columbus's sailors, believed Lignum Vitae resin could cure syphilis — making it enormously valuable and heavily traded!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-JAMAICA-4-explanation",
+    "text": "💡 Did you know?. Renaissance Europeans, including Columbus's sailors, believed Lignum Vitae resin could cure syphilis — making it enormously valuable and heavily traded!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-JAMAICA-5",
+    "text": "In which year was Lignum Vitae adopted as Jamaica's national flower? A: 1944. B: 1962. C: 1971. D: 1985"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-JAMAICA-5-correct",
+    "text": "🌟 Correct!. Lignum Vitae was adopted as Jamaica's national flower at independence in 1962. It now holds protected status due to historical over-exploitation."
+  },
+  {
+    "locale": "en",
+    "id": "quiz-JAMAICA-5-explanation",
+    "text": "💡 Did you know?. Lignum Vitae was adopted as Jamaica's national flower at independence in 1962. It now holds protected status due to historical over-exploitation."
+  },
+  {
+    "locale": "en",
+    "id": "quiz-JAMAICA-6",
+    "text": "What color are Lignum Vitae flowers? A: Red. B: White. C: Vibrant blue to purple. D: Yellow"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-JAMAICA-6-correct",
+    "text": "🌟 Correct!. Lignum Vitae produces stunning vibrant blue to purple blossoms that fade to pale silvery-white — absolutely beautiful!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-JAMAICA-6-explanation",
+    "text": "💡 Did you know?. Lignum Vitae produces stunning vibrant blue to purple blossoms that fade to pale silvery-white — absolutely beautiful!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-JAMAICA-7",
+    "text": "Which pollinators are attracted to Lignum Vitae flowers? A: Hummingbirds only. B: Moths only. C: Native Caribbean solitary bees and butterflies. D: Wasps only"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-JAMAICA-7-correct",
+    "text": "🌟 Correct!. Native Caribbean solitary bees and butterflies are specialist pollinators of Lignum Vitae's blue-purple flowers!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-JAMAICA-7-explanation",
+    "text": "💡 Did you know?. Native Caribbean solitary bees and butterflies are specialist pollinators of Lignum Vitae's blue-purple flowers!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-JAMAICA-8",
+    "text": "What made Lignum Vitae wood perfect for ship propeller shafts? A: It's lightweight. B: It's self-lubricating and extremely dense. C: It repels saltwater. D: It's flexible"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-JAMAICA-8-correct",
+    "text": "🌟 Correct!. Lignum Vitae's self-lubricating resin-rich wood and extreme density made it perfect for underwater ship propeller shafts!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-JAMAICA-8-explanation",
+    "text": "💡 Did you know?. Lignum Vitae's self-lubricating resin-rich wood and extreme density made it perfect for underwater ship propeller shafts!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-JAMAICA-9",
+    "text": "What type of habitat does Lignum Vitae prefer? A: Rainforests. B: Dry coastal forests and limestone scrubland. C: Mountain meadows. D: Wetlands"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-JAMAICA-9-correct",
+    "text": "🌟 Correct!. Lignum Vitae thrives in dry coastal forests and limestone karst scrubland — a true survivor of harsh Caribbean conditions!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-JAMAICA-9-explanation",
+    "text": "💡 Did you know?. Lignum Vitae thrives in dry coastal forests and limestone karst scrubland — a true survivor of harsh Caribbean conditions!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-JAMAICA-10",
+    "text": "How many petals do Lignum Vitae flowers have? A: 3 petals. B: 5 petals with a star formation. C: 7 petals. D: 10 petals"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-JAMAICA-10-correct",
+    "text": "🌟 Correct!. Lignum Vitae flowers have 5 slightly twisted petals forming a distinctive star-like cluster!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-JAMAICA-10-explanation",
+    "text": "💡 Did you know?. Lignum Vitae flowers have 5 slightly twisted petals forming a distinctive star-like cluster!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-JAMAICA-11",
+    "text": "What is the medicinal resin from Lignum Vitae called? A: Myrrh. B: Guaiac resin. C: Copal. D: Frankincense"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-JAMAICA-11-correct",
+    "text": "🌟 Correct!. The medicinal resin is called guaiac, historically used for arthritis and respiratory conditions!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-JAMAICA-11-explanation",
+    "text": "💡 Did you know?. The medicinal resin is called guaiac, historically used for arthritis and respiratory conditions!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-JAMAICA-12",
+    "text": "What famous explorer is credited with 'discovering' Lignum Vitae? A: Amerigo Vespucci. B: Christopher Columbus. C: Ferdinand Magellan. D: Vasco da Gama"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-JAMAICA-12-correct",
+    "text": "🌟 Correct!. Christopher Columbus encountered Lignum Vitae during his Caribbean voyages, bringing knowledge of it back to Europe!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-JAMAICA-12-explanation",
+    "text": "💡 Did you know?. Christopher Columbus encountered Lignum Vitae during his Caribbean voyages, bringing knowledge of it back to Europe!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-JAMAICA-13",
+    "text": "Why is Lignum Vitae's population recovery so slow? A: It needs rare pollinators. B: It has extremely slow growth rate. C: It only flowers once every 10 years. D: It requires specific soil"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-JAMAICA-13-correct",
+    "text": "🌟 Correct!. Lignum Vitae grows extremely slowly, severely hindering population recovery from centuries of over-harvesting!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-JAMAICA-13-explanation",
+    "text": "💡 Did you know?. Lignum Vitae grows extremely slowly, severely hindering population recovery from centuries of over-harvesting!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-JAMAICA-14",
+    "text": "What industrial product traditionally used Lignum Vitae wood? A: Paper production. B: Bowling balls and police batons. C: Musical instruments. D: Furniture"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-JAMAICA-14-correct",
+    "text": "🌟 Correct!. The world's densest wood was used for bowling balls, police batons, and machinery parts requiring extreme durability!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-JAMAICA-14-explanation",
+    "text": "💡 Did you know?. The world's densest wood was used for bowling balls, police batons, and machinery parts requiring extreme durability!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-JAMAICA-15",
+    "text": "What botanical family does Lignum Vitae belong to? A: Fabaceae. B: Zygophyllaceae. C: Malvaceae. D: Rosaceae"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-JAMAICA-15-correct",
+    "text": "🌟 Correct!. Lignum Vitae belongs to Zygophyllaceae — a family of mostly arid-adapted flowering plants!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-JAMAICA-15-explanation",
+    "text": "💡 Did you know?. Lignum Vitae belongs to Zygophyllaceae — a family of mostly arid-adapted flowering plants!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-SPAIN-1",
+    "text": "What does the Latin name 'Dianthus' mean? A: Venus's flower. B: Flower of the Gods. C: Red jewel. D: Garden king"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-SPAIN-1-correct",
+    "text": "🌟 Correct!. Dianthus comes from Greek 'dios' (god) + 'anthos' (flower) — literally 'Flower of the Gods'! The ancient Greeks considered it divinely beautiful."
+  },
+  {
+    "locale": "en",
+    "id": "quiz-SPAIN-1-explanation",
+    "text": "💡 Did you know?. Dianthus comes from Greek 'dios' (god) + 'anthos' (flower) — literally 'Flower of the Gods'! The ancient Greeks considered it divinely beautiful."
+  },
+  {
+    "locale": "en",
+    "id": "quiz-SPAIN-2",
+    "text": "Which animal spectacle traditionally features carnations in Spanish culture? A: Horse racing. B: Flamenco dancing and bullfighting. C: Football matches. D: Running of the bulls"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-SPAIN-2-correct",
+    "text": "🌟 Correct!. Carnations are deeply associated with flamenco dancing and bullfighting in Spain — a vibrant symbol of passion and the Spanish spirit!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-SPAIN-2-explanation",
+    "text": "💡 Did you know?. Carnations are deeply associated with flamenco dancing and bullfighting in Spain — a vibrant symbol of passion and the Spanish spirit!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-SPAIN-3",
+    "text": "Which creature is the primary pollinator of Carnation flowers? A: Bees. B: Butterflies and Moths. C: Beetles. D: Hummingbirds"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-SPAIN-3-correct",
+    "text": "🌟 Correct!. Lepidoptera (Butterflies and Moths) are carnation's primary pollinators — their deep tubular flowers require long tongues to access the nectar!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-SPAIN-3-explanation",
+    "text": "💡 Did you know?. Lepidoptera (Butterflies and Moths) are carnation's primary pollinators — their deep tubular flowers require long tongues to access the nectar!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-SPAIN-4",
+    "text": "During which famous Spanish festival are carnations prominently displayed? A: La Tomatina. B: Semana Santa (Holy Week). C: San Fermín. D: Feria de Agosto"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-SPAIN-4-correct",
+    "text": "🌟 Correct!. Carnations feature prominently in Semana Santa (Holy Week) processions — carried by participants as a symbol of devotion and beauty."
+  },
+  {
+    "locale": "en",
+    "id": "quiz-SPAIN-4-explanation",
+    "text": "💡 Did you know?. Carnations feature prominently in Semana Santa (Holy Week) processions — carried by participants as a symbol of devotion and beauty."
+  },
+  {
+    "locale": "en",
+    "id": "quiz-SPAIN-5",
+    "text": "What environmental threat most impacts carnation cultivation in Spain? A: Flooding. B: Mediterranean droughts from climate change. C: Volcanic activity. D: Frost damage"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-SPAIN-5-correct",
+    "text": "🌟 Correct!. Intensifying Mediterranean droughts from climate change threaten traditional un-irrigated carnation cultivation in Spain."
+  },
+  {
+    "locale": "en",
+    "id": "quiz-SPAIN-5-explanation",
+    "text": "💡 Did you know?. Intensifying Mediterranean droughts from climate change threaten traditional un-irrigated carnation cultivation in Spain."
+  },
+  {
+    "locale": "en",
+    "id": "quiz-SPAIN-6",
+    "text": "What is the Spanish name for carnation? A: Rosa. B: Clavel. C: Margarita. D: Azucena"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-SPAIN-6-correct",
+    "text": "🌟 Correct!. 'Clavel' is the Spanish name for carnation — deeply embedded in Spanish culture and folklore!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-SPAIN-6-explanation",
+    "text": "💡 Did you know?. 'Clavel' is the Spanish name for carnation — deeply embedded in Spanish culture and folklore!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-SPAIN-7",
+    "text": "What characteristic feature gives carnation petals their name? A: Smooth edges. B: Fringed or deeply toothed edges. C: Spotted patterns. D: Waxy coating"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-SPAIN-7-correct",
+    "text": "🌟 Correct!. Carnation petals have fringed or deeply toothed edges creating their distinctive ruffled appearance!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-SPAIN-7-explanation",
+    "text": "💡 Did you know?. Carnation petals have fringed or deeply toothed edges creating their distinctive ruffled appearance!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-SPAIN-8",
+    "text": "Which ancient civilizations cultivated carnations for garlands? A: Egyptians and Babylonians. B: Greeks and Romans. C: Celts and Vikings. D: Persians and Mongols"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-SPAIN-8-correct",
+    "text": "🌟 Correct!. Ancient Greeks and Romans cultivated carnations for ceremonial garlands — recognizing their divine beauty!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-SPAIN-8-explanation",
+    "text": "💡 Did you know?. Ancient Greeks and Romans cultivated carnations for ceremonial garlands — recognizing their divine beauty!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-SPAIN-9",
+    "text": "What is the diameter of a typical carnation bloom? A: 1–2 cm. B: 3–5 cm. C: 7–10 cm. D: 12–15 cm"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-SPAIN-9-correct",
+    "text": "🌟 Correct!. Carnation blooms are 3–5 cm in diameter — perfect for bouquets and hair adornments!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-SPAIN-9-explanation",
+    "text": "💡 Did you know?. Carnation blooms are 3–5 cm in diameter — perfect for bouquets and hair adornments!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-SPAIN-10",
+    "text": "How tall do carnation stems typically grow? A: 10–20 cm. B: 40–80 cm. C: 100–150 cm. D: 200–250 cm"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-SPAIN-10-correct",
+    "text": "🌟 Correct!. Carnation stems grow 40–80 cm tall — ideal height for cut flowers and ornamental gardens!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-SPAIN-10-explanation",
+    "text": "💡 Did you know?. Carnation stems grow 40–80 cm tall — ideal height for cut flowers and ornamental gardens!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-SPAIN-11",
+    "text": "What botanical family does carnation belong to? A: Rosaceae. B: Caryophyllaceae (Pink family). C: Asteraceae. D: Liliaceae"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-SPAIN-11-correct",
+    "text": "🌟 Correct!. Carnation belongs to Caryophyllaceae, commonly called the Pink family — named after the flower's distinctive shape!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-SPAIN-11-explanation",
+    "text": "💡 Did you know?. Carnation belongs to Caryophyllaceae, commonly called the Pink family — named after the flower's distinctive shape!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-SPAIN-12",
+    "text": "Carnations are native to which geographical region? A: Northern Europe. B: Mediterranean basin. C: South America. D: Southeast Asia"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-SPAIN-12-correct",
+    "text": "🌟 Correct!. Carnations are native to the Mediterranean basin from southern Europe to western Asia — thriving in sunny climates!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-SPAIN-12-explanation",
+    "text": "💡 Did you know?. Carnations are native to the Mediterranean basin from southern Europe to western Asia — thriving in sunny climates!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-SPAIN-13",
+    "text": "What traditional use do carnations have in Spanish cuisine? A: Flavoring meat dishes. B: Edible flowers in salads and pastries. C: Making wine. D: Brewing tea"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-SPAIN-13-correct",
+    "text": "🌟 Correct!. Carnation flowers are edible and traditionally used in Mediterranean salads, pastries, and dessert decorations!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-SPAIN-13-explanation",
+    "text": "💡 Did you know?. Carnation flowers are edible and traditionally used in Mediterranean salads, pastries, and dessert decorations!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-SPAIN-14",
+    "text": "Where do flamenco dancers traditionally wear carnations? A: Around the wrist. B: In their hair. C: On their shoes. D: Around the waist"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-SPAIN-14-correct",
+    "text": "🌟 Correct!. Flamenco dancers traditionally wear red carnations in their hair — a passionate symbol of Spanish artistic soul!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-SPAIN-14-explanation",
+    "text": "💡 Did you know?. Flamenco dancers traditionally wear red carnations in their hair — a passionate symbol of Spanish artistic soul!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-SPAIN-15",
+    "text": "What is carnation's life cycle classification? A: Annual. B: Herbaceous perennial. C: Deciduous tree. D: Evergreen shrub"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-SPAIN-15-correct",
+    "text": "🌟 Correct!. Carnations are herbaceous perennials, returning year after year with proper care!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-SPAIN-15-explanation",
+    "text": "💡 Did you know?. Carnations are herbaceous perennials, returning year after year with proper care!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-SCOTLAND-1",
+    "text": "According to legend, how did the Thistle become Scotland's emblem? A: A king chose it for its beauty. B: A Norse invader stepped on one in the dark, alerting sleeping Scots. C: It was gifted by a French queen. D: Robert Burns wrote a famous poem about it"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-SCOTLAND-1-correct",
+    "text": "🌟 Correct!. Legend: At the Battle of Largs (1263), a barefoot Norse invader stepped on a thistle and cried out in pain, alerting the Scottish clans — the accidental thistle hero!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-SCOTLAND-1-explanation",
+    "text": "💡 Did you know?. Legend: At the Battle of Largs (1263), a barefoot Norse invader stepped on a thistle and cried out in pain, alerting the Scottish clans — the accidental thistle hero!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-SCOTLAND-2",
+    "text": "Which butterfly species especially relies on the Scottish Thistle during its migration? A: Monarch Butterfly. B: Painted Lady Butterfly. C: Swallowtail Butterfly. D: Red Admiral Butterfly"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-SCOTLAND-2-correct",
+    "text": "🌟 Correct!. The Painted Lady butterfly depends on Thistle nectar to fuel its remarkable long-distance migrations across Europe and Africa!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-SCOTLAND-2-explanation",
+    "text": "💡 Did you know?. The Painted Lady butterfly depends on Thistle nectar to fuel its remarkable long-distance migrations across Europe and Africa!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-SCOTLAND-3",
+    "text": "What is the famous Latin motto associated with the Thistle? A: Veni Vidi Vici. B: Nemo me impune lacessit. C: Per ardua ad astra. D: Semper fidelis"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-SCOTLAND-3-correct",
+    "text": "🌟 Correct!. 'Nemo me impune lacessit' means 'No one provokes me with impunity' — perfectly capturing the fiercely independent Scottish spirit!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-SCOTLAND-3-explanation",
+    "text": "💡 Did you know?. 'Nemo me impune lacessit' means 'No one provokes me with impunity' — perfectly capturing the fiercely independent Scottish spirit!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-SCOTLAND-4",
+    "text": "What is the Thistle's conservation status, despite agricultural campaigns against it? A: Endangered. B: Vulnerable. C: Near Threatened. D: Least Concern"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-SCOTLAND-4-correct",
+    "text": "🌟 Correct!. The Thistle is Least Concern (LC) — remarkably resilient! Despite being targeted as a 'noxious weed' by farmers, it thrives across Scotland."
+  },
+  {
+    "locale": "en",
+    "id": "quiz-SCOTLAND-4-explanation",
+    "text": "💡 Did you know?. The Thistle is Least Concern (LC) — remarkably resilient! Despite being targeted as a 'noxious weed' by farmers, it thrives across Scotland."
+  },
+  {
+    "locale": "en",
+    "id": "quiz-SCOTLAND-5",
+    "text": "Which insect is the Thistle's primary pollinator and benefits most from its nectar? A: Honeybee. B: Wasp. C: Bumblebee. D: Horsefly"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-SCOTLAND-5-correct",
+    "text": "🌟 Correct!. Bumblebees (Bombus) are the primary pollinators — the Thistle is one of Scotland's richest nectar sources, vital for bumblebee colonies!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-SCOTLAND-5-explanation",
+    "text": "💡 Did you know?. Bumblebees (Bombus) are the primary pollinators — the Thistle is one of Scotland's richest nectar sources, vital for bumblebee colonies!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-SCOTLAND-6",
+    "text": "What color are Thistle flowers? A: White. B: Yellow. C: Vivid magenta to purple. D: Blue"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-SCOTLAND-6-correct",
+    "text": "🌟 Correct!. Scottish Thistle flowers are vivid magenta to purple — a stunning royal color emerging from spiny silver-green bases!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-SCOTLAND-6-explanation",
+    "text": "💡 Did you know?. Scottish Thistle flowers are vivid magenta to purple — a stunning royal color emerging from spiny silver-green bases!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-SCOTLAND-7",
+    "text": "Which Scottish royal order features the Thistle prominently? A: Order of the Garter. B: Order of the Bath. C: Order of the Thistle. D: Order of St. Michael"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-SCOTLAND-7-correct",
+    "text": "🌟 Correct!. The Order of the Thistle is Scotland's highest honour, established by King James VII — membership is extremely rare and prestigious!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-SCOTLAND-7-explanation",
+    "text": "💡 Did you know?. The Order of the Thistle is Scotland's highest honour, established by King James VII — membership is extremely rare and prestigious!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-SCOTLAND-8",
+    "text": "How tall can Thistle stems grow? A: 10–30 cm. B: 50–80 cm. C: 1–2.5 meters. D: 3–5 meters"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-SCOTLAND-8-correct",
+    "text": "🌟 Correct!. Thistle stems can grow an impressive 1–2.5 meters tall — towering and impossible to ignore!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-SCOTLAND-8-explanation",
+    "text": "💡 Did you know?. Thistle stems can grow an impressive 1–2.5 meters tall — towering and impossible to ignore!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-SCOTLAND-9",
+    "text": "What is the scientific name of Scotland's national thistle? A: Cirsium vulgare. B: Onopordum acanthium. C: Carduus nutans. D: Silybum marianum"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-SCOTLAND-9-correct",
+    "text": "🌟 Correct!. The scientific name is Onopordum acanthium, commonly known as Cotton Thistle or Scotch Thistle!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-SCOTLAND-9-explanation",
+    "text": "💡 Did you know?. The scientific name is Onopordum acanthium, commonly known as Cotton Thistle or Scotch Thistle!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-SCOTLAND-10",
+    "text": "What botanical family does Thistle belong to? A: Rosaceae. B: Asteraceae (Daisy family). C: Fabaceae. D: Lamiaceae"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-SCOTLAND-10-correct",
+    "text": "🌟 Correct!. Thistle belongs to Asteraceae, the massive Daisy family — one of the largest flowering plant families in the world!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-SCOTLAND-10-explanation",
+    "text": "💡 Did you know?. Thistle belongs to Asteraceae, the massive Daisy family — one of the largest flowering plant families in the world!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-SCOTLAND-11",
+    "text": "Since which Scottish king's reign has the Thistle been Scotland's emblem? A: Robert the Bruce. B: King Alexander III (13th century). C: William Wallace. D: James VI"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-SCOTLAND-11-correct",
+    "text": "🌟 Correct!. The Thistle has been Scotland's emblem since the reign of King Alexander III in the 13th century!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-SCOTLAND-11-explanation",
+    "text": "💡 Did you know?. The Thistle has been Scotland's emblem since the reign of King Alexander III in the 13th century!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-SCOTLAND-12",
+    "text": "What traditional material was made from Thistle down (fluffy seeds)? A: Paper. B: Rope. C: Pillow stuffing. D: Cloth dye"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-SCOTLAND-12-correct",
+    "text": "🌟 Correct!. Thistle down was historically used to stuff pillows — a soft, natural filling material!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-SCOTLAND-12-explanation",
+    "text": "💡 Did you know?. Thistle down was historically used to stuff pillows — a soft, natural filling material!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-SCOTLAND-13",
+    "text": "What is the Thistle's flower head structure? A: Single large petal. B: Composite flower with many tiny florets. C: Bell-shaped bloom. D: Tubular flower"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-SCOTLAND-13-correct",
+    "text": "🌟 Correct!. Thistle has a composite flower head with many tiny florets — characteristic of the Asteraceae family!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-SCOTLAND-13-explanation",
+    "text": "💡 Did you know?. Thistle has a composite flower head with many tiny florets — characteristic of the Asteraceae family!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-SCOTLAND-14",
+    "text": "Which famous battle (year 1263) is associated with the Thistle legend? A: Battle of Stirling Bridge. B: Battle of Bannockburn. C: Battle ofLargs. D: Battle of Culloden"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-SCOTLAND-14-correct",
+    "text": "🌟 Correct!. The Battle of Largs (1263) is when the legendary Norse invader stepped on the thistle, alerting the Scots!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-SCOTLAND-14-explanation",
+    "text": "💡 Did you know?. The Battle of Largs (1263) is when the legendary Norse invader stepped on the thistle, alerting the Scots!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-SCOTLAND-15",
+    "text": "What ironic situation faces the Thistle in modern Scotland? A: It's protected but endangered. B: It's the national emblem but targeted as a noxious weed. C: It's native but rarely seen. D: It's popular but illegal to grow"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-SCOTLAND-15-correct",
+    "text": "🌟 Correct!. The Thistle is Scotland's cherished emblem yet farmers actively spray it as a 'noxious weed' — a paradox of national identity!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-SCOTLAND-15-explanation",
+    "text": "💡 Did you know?. The Thistle is Scotland's cherished emblem yet farmers actively spray it as a 'noxious weed' — a paradox of national identity!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-GERMANY-1",
+    "text": "By approximately how much have Cornflower populations declined in German farmland since 1950? A: 25%. B: 50%. C: 75%. D: Over 95%"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-GERMANY-1-correct",
+    "text": "🌟 Correct!. Herbicide-intensive cereal farming has reduced Cornflower populations by over 95% in German agricultural landscapes — nearly extinct in its original home!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-GERMANY-1-explanation",
+    "text": "💡 Did you know?. Herbicide-intensive cereal farming has reduced Cornflower populations by over 95% in German agricultural landscapes — nearly extinct in its original home!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-GERMANY-2",
+    "text": "Which Prussian queen is famous for weaving cornflower wreaths during Napoleon's advance? A: Queen Victoria. B: Queen Louise of Prussia. C: Empress Maria Theresa. D: Queen Sophie Charlotte"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-GERMANY-2-correct",
+    "text": "🌟 Correct!. Queen Louise hid her children in a cornfield and wove cornflower wreaths to calm them. Her son Kaiser Wilhelm I made it his personal symbol for life!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-GERMANY-2-explanation",
+    "text": "💡 Did you know?. Queen Louise hid her children in a cornfield and wove cornflower wreaths to calm them. Her son Kaiser Wilhelm I made it his personal symbol for life!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-GERMANY-3",
+    "text": "What remarkable traditional use does Cornflower have for eye health? A: Eye drops from petals. B: Cornflower tea treats conjunctivitis. C: Pollen reduces cataracts. D: Leaves soothe tired eyes"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-GERMANY-3-correct",
+    "text": "🌟 Correct!. Cornflower tea (Blütentee) has been used in traditional German medicine for centuries to treat eye inflammation and conjunctivitis!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-GERMANY-3-explanation",
+    "text": "💡 Did you know?. Cornflower tea (Blütentee) has been used in traditional German medicine for centuries to treat eye inflammation and conjunctivitis!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-GERMANY-4",
+    "text": "Which bee type is the Cornflower's primary specialist pollinator? A: Honeybee. B: Carpenter Bee. C: Mining Bee (Andrena). D: Leafcutter Bee"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-GERMANY-4-correct",
+    "text": "🌟 Correct!. Andrena mining bees are highly specialized Cornflower pollinators, along with the Red-tailed Bumblebee (Bombus lapidarius)."
+  },
+  {
+    "locale": "en",
+    "id": "quiz-GERMANY-4-explanation",
+    "text": "💡 Did you know?. Andrena mining bees are highly specialized Cornflower pollinators, along with the Red-tailed Bumblebee (Bombus lapidarius)."
+  },
+  {
+    "locale": "en",
+    "id": "quiz-GERMANY-5",
+    "text": "What makes the Cornflower's conservation story paradoxical? A: It's protected by law but still eaten by livestock. B: It's Germany's symbol but practically extinct in its original farmland habitat. C: It grows abundantly in the wild but dies in gardens. D: It's blue in nature but pink in cultivation"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-GERMANY-5-correct",
+    "text": "🌟 Correct!. The Cornflower is everywhere in German culture and gardens, yet practically extinct in the agricultural fields where it originally grew — a symbol without a home!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-GERMANY-5-explanation",
+    "text": "💡 Did you know?. The Cornflower is everywhere in German culture and gardens, yet practically extinct in the agricultural fields where it originally grew — a symbol without a home!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-GERMANY-6",
+    "text": "What is the German name for Cornflower? A: Rote Rose. B: Blaue Kornblume. C: Gelbe Narzisse. D: Weißer Klee"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-GERMANY-6-correct",
+    "text": "🌟 Correct!. 'Blaue Kornblume' translates to 'Blue Cornflower' — a beloved name in German culture and poetry!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-GERMANY-6-explanation",
+    "text": "💡 Did you know?. 'Blaue Kornblume' translates to 'Blue Cornflower' — a beloved name in German culture and poetry!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-GERMANY-7",
+    "text": "What color are Cornflower petals? A: Red. B: Yellow. C: Brilliant electric-blue. D: White"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-GERMANY-7-correct",
+    "text": "🌟 Correct!. Cornflowers have brilliant electric-blue petals with purple disc florets — one of nature's purest blue flowers!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-GERMANY-7-explanation",
+    "text": "💡 Did you know?. Cornflowers have brilliant electric-blue petals with purple disc florets — one of nature's purest blue flowers!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-GERMANY-8",
+    "text": "Which German Kaiser adopted the Cornflower as his personal symbol? A: Frederick the Great. B: Kaiser Wilhelm I. C: Otto von Bismarck. D: Kaiser Wilhelm II"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-GERMANY-8-correct",
+    "text": "🌟 Correct!. Kaiser Wilhelm I adopted the Cornflower as his personal symbol after his mother Queen Louise used it to comfort him in hiding!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-GERMANY-8-explanation",
+    "text": "💡 Did you know?. Kaiser Wilhelm I adopted the Cornflower as his personal symbol after his mother Queen Louise used it to comfort him in hiding!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-GERMANY-9",
+    "text": "What traditional German product uses Cornflowers? A: Sauerkraut. B: Blütentee (flower tea). C: Schnitzel breading. D: Pumpernickel bread"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-GERMANY-9-correct",
+    "text": "🌟 Correct!. Cornflower Blütentee (flower tea) is a traditional German beverage valued for eye health and its delicate flavor!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-GERMANY-9-explanation",
+    "text": "💡 Did you know?. Cornflower Blütentee (flower tea) is a traditional German beverage valued for eye health and its delicate flavor!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-GERMANY-10",
+    "text": "In which type of agricultural fields did Cornflowers traditionally grow? A: Rice paddies. B: Cereal grain fields (rye, wheat, barley). C: Vineyards. D: Potato fields"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-GERMANY-10-correct",
+    "text": "🌟 Correct!. Cornflowers were traditional 'weeds' of cereal grain fields — rye, wheat, and barley — before intensive herbicide use!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-GERMANY-10-explanation",
+    "text": "💡 Did you know?. Cornflowers were traditional 'weeds' of cereal grain fields — rye, wheat, and barley — before intensive herbicide use!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-GERMANY-11",
+    "text": "What natural use does Cornflower have in food preparation? A: Meat tenderizer. B: Natural blue food dye. C: Bread preservative. D: Cheese flavoring"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-GERMANY-11-correct",
+    "text": "🌟 Correct!. Cornflower petals produce a natural blue food dye used in pastry decoration and salads!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-GERMANY-11-explanation",
+    "text": "💡 Did you know?. Cornflower petals produce a natural blue food dye used in pastry decoration and salads!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-GERMANY-12",
+    "text": "What botanical family does Cornflower belong to? A: Rosaceae. B: Asteraceae (Daisy family). C: Brassicaceae. D: Poaceae"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-GERMANY-12-correct",
+    "text": "🌟 Correct!. Cornflower belongs to Asteraceae, the Daisy family — one of the largest and most successful plant families!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-GERMANY-12-explanation",
+    "text": "💡 Did you know?. Cornflower belongs to Asteraceae, the Daisy family — one of the largest and most successful plant families!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-GERMANY-13",
+    "text": "With which German artistic movement is the Cornflower associated? A: Expressionism. B: Romanticism. C: Bauhaus. D: Dadaism"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-GERMANY-13-correct",
+    "text": "🌟 Correct!. Cornflower is strongly associated with German Romanticism — symbolizing the beauty of rural landscapes and folk traditions!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-GERMANY-13-explanation",
+    "text": "💡 Did you know?. Cornflower is strongly associated with German Romanticism — symbolizing the beauty of rural landscapes and folk traditions!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-GERMANY-14",
+    "text": "How tall do Cornflower plants typically grow? A: 5–10 cm. B: 20–90 cm. C: 120–150 cm. D: 200–250 cm"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-GERMANY-14-correct",
+    "text": "🌟 Correct!. Cornflowers are delicate herbs growing 20–90 cm tall with wiry stems and lanceolate leaves!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-GERMANY-14-explanation",
+    "text": "💡 Did you know?. Cornflowers are delicate herbs growing 20–90 cm tall with wiry stems and lanceolate leaves!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-GERMANY-15",
+    "text": "What is Cornflower's life cycle classification? A: Perennial. B: Annual or biennial. C: Evergreen shrub. D: Deciduous tree"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-GERMANY-15-correct",
+    "text": "🌟 Correct!. Cornflowers are annual or biennial herbs — completing their life cycle in one or two years!"
+  },
+  {
+    "locale": "en",
+    "id": "quiz-GERMANY-15-explanation",
+    "text": "💡 Did you know?. Cornflowers are annual or biennial herbs — completing their life cycle in one or two years!"
+  },
+  {
+    "locale": "fr",
+    "id": "welcome",
+    "text": "Bonjour ! Je suis Araihan, le fidèle écuyer de Nahiara. Je suis à tes côtés. Trouve six pétales pour rendre sa fleur au jardin."
+  },
+  {
+    "locale": "fr",
+    "id": "rules",
+    "text": "Touche une carte pour la découvrir. Il faut les six pétales, dans n’importe quel ordre. Un gardien te protège une fois. Si un sbire apparaît sans protection, nous recommençons."
+  },
+  {
+    "locale": "fr",
+    "id": "complete",
+    "text": "Tu as maintenant les six pétales ! Ta fleur est complète. Découvrons comment en prendre soin et qui la pollinise."
+  },
+  {
+    "locale": "fr",
+    "id": "details",
+    "text": "Voici l’histoire de ta fleur. Ouvre les fiches pour découvrir son habitat, sa culture et son pollinisateur. Ensuite, nous essaierons ce que tu as appris."
+  },
+  {
+    "locale": "fr",
+    "id": "quiz",
+    "text": "Découvrons ce que tu as appris. Lis la question et choisis une réponse. Chaque réponse est une occasion d’apprendre."
+  },
+  {
+    "locale": "fr",
+    "id": "result",
+    "text": "Regarde tes réponses et ce que tu as découvert. Chaque nouvelle idée nous aide à protéger les fleurs et leurs pollinisateurs."
+  },
+  {
+    "locale": "fr",
+    "id": "garden",
+    "text": "Ta fleur retrouve le jardin. Les fleurs et les pollinisateurs ont besoin les uns des autres. Toi aussi, tu es un gardien !"
+  },
+  {
+    "locale": "fr",
+    "id": "victory",
+    "text": "Bravo ! Tu as terminé cette aventure. Rejoue pour découvrir une autre fleur, ou partage ta réussite."
+  },
+  {
+    "locale": "fr",
+    "id": "correctAnswer",
+    "text": "C’est juste ! Chaque découverte nous aide à protéger les fleurs et leurs pollinisateurs."
+  },
+  {
+    "locale": "fr",
+    "id": "tryAgain",
+    "text": "Pas tout à fait. Lis l’explication et continuons à apprendre ensemble."
+  },
+  {
+    "locale": "fr",
+    "id": "petal-1-PAKISTAN",
+    "text": "Nous avons 1 pétales sur six. Le jasmin a des fleurs blanches en forme d’étoile. Continue à explorer !"
+  },
+  {
+    "locale": "fr",
+    "id": "petal-1-PERU",
+    "text": "Nous avons 1 pétales sur six. Les fleurs de cantuta pendent comme de petits tubes. Continue à explorer !"
+  },
+  {
+    "locale": "fr",
+    "id": "petal-1-TANZANIA",
+    "text": "Nous avons 1 pétales sur six. Le giroflier est un arbre à feuilles persistantes. Continue à explorer !"
+  },
+  {
+    "locale": "fr",
+    "id": "petal-1-NICARAGUA",
+    "text": "Nous avons 1 pétales sur six. Les fleurs de sacuanjoche ressemblent à un moulinet. Continue à explorer !"
+  },
+  {
+    "locale": "fr",
+    "id": "petal-1-JAMAICA",
+    "text": "Nous avons 1 pétales sur six. Le gaïac est un arbre à croissance lente. Continue à explorer !"
+  },
+  {
+    "locale": "fr",
+    "id": "petal-1-SPAIN",
+    "text": "Nous avons 1 pétales sur six. Les œillets peuvent être rouges, roses ou bicolores. Continue à explorer !"
+  },
+  {
+    "locale": "fr",
+    "id": "petal-1-SCOTLAND",
+    "text": "Nous avons 1 pétales sur six. La tête du chardon rassemble de nombreuses petites fleurs. Continue à explorer !"
+  },
+  {
+    "locale": "fr",
+    "id": "petal-1-GERMANY",
+    "text": "Nous avons 1 pétales sur six. Les capitules du bleuet contiennent de nombreuses petites fleurs. Continue à explorer !"
+  },
+  {
+    "locale": "fr",
+    "id": "petal-2-PAKISTAN",
+    "text": "Nous avons 2 pétales sur six. Le parfum du jasmin peut attirer les papillons de nuit. Continue à explorer !"
+  },
+  {
+    "locale": "fr",
+    "id": "petal-2-PERU",
+    "text": "Nous avons 2 pétales sur six. Les colibris visitent les longues fleurs tubulaires de la cantuta. Continue à explorer !"
+  },
+  {
+    "locale": "fr",
+    "id": "petal-2-TANZANIA",
+    "text": "Nous avons 2 pétales sur six. Les clous de girofle sont des boutons floraux séchés avant leur ouverture. Continue à explorer !"
+  },
+  {
+    "locale": "fr",
+    "id": "petal-2-NICARAGUA",
+    "text": "Nous avons 2 pétales sur six. Le sacuanjoche porte des fleurs parfumées au cœur jaune chaleureux. Continue à explorer !"
+  },
+  {
+    "locale": "fr",
+    "id": "petal-2-JAMAICA",
+    "text": "Nous avons 2 pétales sur six. Les fleurs bleu-violet du gaïac peuvent pâlir jusqu’à devenir blanc argenté. Continue à explorer !"
+  },
+  {
+    "locale": "fr",
+    "id": "petal-2-SPAIN",
+    "text": "Nous avons 2 pétales sur six. Les œillets ont des pétales plissés aux bords frangés ou dentés. Continue à explorer !"
+  },
+  {
+    "locale": "fr",
+    "id": "petal-2-SCOTLAND",
+    "text": "Nous avons 2 pétales sur six. Le chardon protège ses fleurs violettes avec des épines pointues. Continue à explorer !"
+  },
+  {
+    "locale": "fr",
+    "id": "petal-2-GERMANY",
+    "text": "Nous avons 2 pétales sur six. Les fleurs bleu vif du bleuet attirent les abeilles et les papillons. Continue à explorer !"
+  },
+  {
+    "locale": "fr",
+    "id": "petal-3-PAKISTAN",
+    "text": "Nous avons 3 pétales sur six. Le jasmin est un arbuste grimpant. Continue à explorer !"
+  },
+  {
+    "locale": "fr",
+    "id": "petal-3-PERU",
+    "text": "Nous avons 3 pétales sur six. La cantuta pousse sur les pentes rocheuses des Andes. Continue à explorer !"
+  },
+  {
+    "locale": "fr",
+    "id": "petal-3-TANZANIA",
+    "text": "Nous avons 3 pétales sur six. Il pousse dans des régions tropicales chaudes et humides. Continue à explorer !"
+  },
+  {
+    "locale": "fr",
+    "id": "petal-3-NICARAGUA",
+    "text": "Nous avons 3 pétales sur six. Le sacuanjoche pousse dans les forêts tropicales sèches. Continue à explorer !"
+  },
+  {
+    "locale": "fr",
+    "id": "petal-3-JAMAICA",
+    "text": "Nous avons 3 pétales sur six. Il pousse dans les forêts côtières sèches des Caraïbes. Continue à explorer !"
+  },
+  {
+    "locale": "fr",
+    "id": "petal-3-SPAIN",
+    "text": "Nous avons 3 pétales sur six. Les œillets aiment les jardins méditerranéens ensoleillés. Continue à explorer !"
+  },
+  {
+    "locale": "fr",
+    "id": "petal-3-SCOTLAND",
+    "text": "Nous avons 3 pétales sur six. Les chardons peuvent pousser dans des sols pauvres et rocheux. Continue à explorer !"
+  },
+  {
+    "locale": "fr",
+    "id": "petal-3-GERMANY",
+    "text": "Nous avons 3 pétales sur six. Les bleuets poussaient traditionnellement parmi les céréales. Continue à explorer !"
+  },
+  {
+    "locale": "fr",
+    "id": "petal-4-PAKISTAN",
+    "text": "Nous avons 4 pétales sur six. Ses fleurs servent à confectionner des guirlandes parfumées. Continue à explorer !"
+  },
+  {
+    "locale": "fr",
+    "id": "petal-4-PERU",
+    "text": "Nous avons 4 pétales sur six. Ses fleurs peuvent être rouges, roses, jaunes ou blanches. Continue à explorer !"
+  },
+  {
+    "locale": "fr",
+    "id": "petal-4-TANZANIA",
+    "text": "Nous avons 4 pétales sur six. Les clous de girofle parfument des plats comme le pilau. Continue à explorer !"
+  },
+  {
+    "locale": "fr",
+    "id": "petal-4-NICARAGUA",
+    "text": "Nous avons 4 pétales sur six. Ses fleurs composent des guirlandes de bienvenue. Continue à explorer !"
+  },
+  {
+    "locale": "fr",
+    "id": "petal-4-JAMAICA",
+    "text": "Nous avons 4 pétales sur six. Ses fleurs ont cinq pétales distincts. Continue à explorer !"
+  },
+  {
+    "locale": "fr",
+    "id": "petal-4-SPAIN",
+    "text": "Nous avons 4 pétales sur six. Les œillets décorent les fêtes espagnoles. Continue à explorer !"
+  },
+  {
+    "locale": "fr",
+    "id": "petal-4-SCOTLAND",
+    "text": "Nous avons 4 pétales sur six. Ils offrent du nectar aux bourdons et aux papillons. Continue à explorer !"
+  },
+  {
+    "locale": "fr",
+    "id": "petal-4-GERMANY",
+    "text": "Nous avons 4 pétales sur six. Ils poussent aussi dans les prairies de fleurs sauvages. Continue à explorer !"
+  },
+  {
+    "locale": "fr",
+    "id": "petal-5-PAKISTAN",
+    "text": "Nous avons 5 pétales sur six. Son nom scientifique est Jasminum officinale. Continue à explorer !"
+  },
+  {
+    "locale": "fr",
+    "id": "petal-5-PERU",
+    "text": "Nous avons 5 pétales sur six. Son nom scientifique est Cantua buxifolia. Continue à explorer !"
+  },
+  {
+    "locale": "fr",
+    "id": "petal-5-TANZANIA",
+    "text": "Nous avons 5 pétales sur six. Son nom scientifique est Syzygium aromaticum. Continue à explorer !"
+  },
+  {
+    "locale": "fr",
+    "id": "petal-5-NICARAGUA",
+    "text": "Nous avons 5 pétales sur six. Son nom scientifique est Plumeria rubra. Continue à explorer !"
+  },
+  {
+    "locale": "fr",
+    "id": "petal-5-JAMAICA",
+    "text": "Nous avons 5 pétales sur six. Son nom scientifique est Guaiacum officinale. Continue à explorer !"
+  },
+  {
+    "locale": "fr",
+    "id": "petal-5-SPAIN",
+    "text": "Nous avons 5 pétales sur six. Son nom scientifique est Dianthus caryophyllus. Continue à explorer !"
+  },
+  {
+    "locale": "fr",
+    "id": "petal-5-SCOTLAND",
+    "text": "Nous avons 5 pétales sur six. Son nom scientifique est Onopordum acanthium. Continue à explorer !"
+  },
+  {
+    "locale": "fr",
+    "id": "petal-5-GERMANY",
+    "text": "Nous avons 5 pétales sur six. Son nom scientifique est Centaurea cyanus. Continue à explorer !"
+  },
+  {
+    "locale": "fr",
+    "id": "petal-6-PAKISTAN",
+    "text": "Tu as maintenant les six pétales ! Ta fleur est complète. Découvrons comment en prendre soin et qui la pollinise. Cette plante appartient à la famille botanique des Oleaceae."
+  },
+  {
+    "locale": "fr",
+    "id": "petal-6-PERU",
+    "text": "Tu as maintenant les six pétales ! Ta fleur est complète. Découvrons comment en prendre soin et qui la pollinise. Cette plante appartient à la famille botanique des Polemoniaceae."
+  },
+  {
+    "locale": "fr",
+    "id": "petal-6-TANZANIA",
+    "text": "Tu as maintenant les six pétales ! Ta fleur est complète. Découvrons comment en prendre soin et qui la pollinise. Cette plante appartient à la famille botanique des Myrtaceae."
+  },
+  {
+    "locale": "fr",
+    "id": "petal-6-NICARAGUA",
+    "text": "Tu as maintenant les six pétales ! Ta fleur est complète. Découvrons comment en prendre soin et qui la pollinise. Cette plante appartient à la famille botanique des Apocynaceae."
+  },
+  {
+    "locale": "fr",
+    "id": "petal-6-JAMAICA",
+    "text": "Tu as maintenant les six pétales ! Ta fleur est complète. Découvrons comment en prendre soin et qui la pollinise. Cette plante appartient à la famille botanique des Zygophyllaceae."
+  },
+  {
+    "locale": "fr",
+    "id": "petal-6-SPAIN",
+    "text": "Tu as maintenant les six pétales ! Ta fleur est complète. Découvrons comment en prendre soin et qui la pollinise. Cette plante appartient à la famille botanique des Caryophyllaceae."
+  },
+  {
+    "locale": "fr",
+    "id": "petal-6-SCOTLAND",
+    "text": "Tu as maintenant les six pétales ! Ta fleur est complète. Découvrons comment en prendre soin et qui la pollinise. Cette plante appartient à la famille botanique des Asteraceae."
+  },
+  {
+    "locale": "fr",
+    "id": "petal-6-GERMANY",
+    "text": "Tu as maintenant les six pétales ! Ta fleur est complète. Découvrons comment en prendre soin et qui la pollinise. Cette plante appartient à la famille botanique des Asteraceae."
+  },
+  {
+    "locale": "fr",
+    "id": "guardianContinue",
+    "text": "Tu as activé un gardien. Il te protégera une fois. Continue ton exploration !"
+  },
+  {
+    "locale": "fr",
+    "id": "guardianSavedFull",
+    "text": "Le gardien t’a protégé du sbire ! Continue ta recherche."
+  },
+  {
+    "locale": "fr",
+    "id": "minion-climatechange",
+    "text": "Tu as découvert le sbire Changement climatique. L’écosystème recule. Nous devons recommencer."
+  },
+  {
+    "locale": "fr",
+    "id": "minion-deforestation",
+    "text": "Tu as découvert le sbire Déforestation. L’écosystème recule. Nous devons recommencer."
+  },
+  {
+    "locale": "fr",
+    "id": "minion-exploitation",
+    "text": "Tu as découvert le sbire Exploitation. L’écosystème recule. Nous devons recommencer."
+  },
+  {
+    "locale": "fr",
+    "id": "minion-ignorance",
+    "text": "Tu as découvert le sbire Ignorance. L’écosystème recule. Nous devons recommencer."
+  },
+  {
+    "locale": "fr",
+    "id": "minion-intentionalfire",
+    "text": "Tu as découvert le sbire Incendie volontaire. L’écosystème recule. Nous devons recommencer."
+  },
+  {
+    "locale": "de",
+    "id": "welcome",
+    "text": "Hallo! Ich bin Araihan, Nahiaras treuer Knappe. Ich begleite dich. Finde sechs Blütenblätter, um deine Blume in den Garten zurückzubringen."
+  },
+  {
+    "locale": "de",
+    "id": "rules",
+    "text": "Tippe auf eine Karte, um sie aufzudecken. Sammle alle sechs Blütenblätter in beliebiger Reihenfolge. Ein Wächter schützt dich einmal. Erscheint ein Scherge ohne Schutz, beginnen wir von vorn."
+  },
+  {
+    "locale": "de",
+    "id": "complete",
+    "text": "Jetzt hast du alle sechs Blütenblätter! Deine Blume ist vollständig. Entdecken wir, wie wir sie schützen und wer sie bestäubt."
+  },
+  {
+    "locale": "de",
+    "id": "details",
+    "text": "Hier ist die Geschichte deiner Blume. Öffne die Wissenskarten und entdecke ihren Lebensraum, ihre Kultur und ihren Bestäuber. Danach probieren wir dein neues Wissen aus."
+  },
+  {
+    "locale": "de",
+    "id": "quiz",
+    "text": "Entdecken wir, was du gelernt hast. Lies die Frage und wähle eine Antwort. Jede Antwort ist eine Gelegenheit zum Lernen."
+  },
+  {
+    "locale": "de",
+    "id": "result",
+    "text": "Sieh dir deine Antworten und Entdeckungen an. Jede neue Erkenntnis hilft uns, Blumen und ihre Bestäuber zu schützen."
+  },
+  {
+    "locale": "de",
+    "id": "garden",
+    "text": "Deine Blume ist zurück im Garten. Blumen und Bestäuber brauchen einander. Auch du bist ein Wächter!"
+  },
+  {
+    "locale": "de",
+    "id": "victory",
+    "text": "Gut gemacht! Du hast dieses Abenteuer abgeschlossen. Spiele erneut, um eine andere Blume zu entdecken, oder teile deinen Erfolg."
+  },
+  {
+    "locale": "de",
+    "id": "correctAnswer",
+    "text": "Richtig! Jede Entdeckung hilft uns, Blumen und ihre Bestäuber zu schützen."
+  },
+  {
+    "locale": "de",
+    "id": "tryAgain",
+    "text": "Noch nicht ganz. Lies die Erklärung und lerne mit mir weiter."
+  },
+  {
+    "locale": "de",
+    "id": "petal-1-PAKISTAN",
+    "text": "Wir haben 1 von sechs Blütenblättern. Jasmin hat weiße, sternförmige Blüten. Suche weiter!"
+  },
+  {
+    "locale": "de",
+    "id": "petal-1-PERU",
+    "text": "Wir haben 1 von sechs Blütenblättern. Cantuta-Blüten hängen wie kleine Röhren herab. Suche weiter!"
+  },
+  {
+    "locale": "de",
+    "id": "petal-1-TANZANIA",
+    "text": "Wir haben 1 von sechs Blütenblättern. Der Gewürznelkenbaum ist immergrün. Suche weiter!"
+  },
+  {
+    "locale": "de",
+    "id": "petal-1-NICARAGUA",
+    "text": "Wir haben 1 von sechs Blütenblättern. Sacuanjoche-Blüten sehen wie kleine Windräder aus. Suche weiter!"
+  },
+  {
+    "locale": "de",
+    "id": "petal-1-JAMAICA",
+    "text": "Wir haben 1 von sechs Blütenblättern. Der Pockholzbaum wächst langsam. Suche weiter!"
+  },
+  {
+    "locale": "de",
+    "id": "petal-1-SPAIN",
+    "text": "Wir haben 1 von sechs Blütenblättern. Nelken können rote, rosa oder zweifarbige Blüten haben. Suche weiter!"
+  },
+  {
+    "locale": "de",
+    "id": "petal-1-SCOTLAND",
+    "text": "Wir haben 1 von sechs Blütenblättern. Ein Distelkopf besteht aus vielen winzigen Blüten. Suche weiter!"
+  },
+  {
+    "locale": "de",
+    "id": "petal-1-GERMANY",
+    "text": "Wir haben 1 von sechs Blütenblättern. Kornblumenköpfe enthalten viele kleine Blüten. Suche weiter!"
+  },
+  {
+    "locale": "de",
+    "id": "petal-2-PAKISTAN",
+    "text": "Wir haben 2 von sechs Blütenblättern. Der Duft des Jasmins kann nachtaktive Falter anlocken. Suche weiter!"
+  },
+  {
+    "locale": "de",
+    "id": "petal-2-PERU",
+    "text": "Wir haben 2 von sechs Blütenblättern. Kolibris besuchen die langen, röhrenförmigen Blüten der Cantuta. Suche weiter!"
+  },
+  {
+    "locale": "de",
+    "id": "petal-2-TANZANIA",
+    "text": "Wir haben 2 von sechs Blütenblättern. Gewürznelken sind getrocknete, noch ungeöffnete Blütenknospen. Suche weiter!"
+  },
+  {
+    "locale": "de",
+    "id": "petal-2-NICARAGUA",
+    "text": "Wir haben 2 von sechs Blütenblättern. Die Sacuanjoche hat duftende Blüten mit einer warmgelben Mitte. Suche weiter!"
+  },
+  {
+    "locale": "de",
+    "id": "petal-2-JAMAICA",
+    "text": "Wir haben 2 von sechs Blütenblättern. Die blauvioletten Blüten des Guajakbaums können zu einem blassen Silberweiß verblassen. Suche weiter!"
+  },
+  {
+    "locale": "de",
+    "id": "petal-2-SPAIN",
+    "text": "Wir haben 2 von sechs Blütenblättern. Nelken haben gewellte Blütenblätter mit gefransten oder gezähnten Rändern. Suche weiter!"
+  },
+  {
+    "locale": "de",
+    "id": "petal-2-SCOTLAND",
+    "text": "Wir haben 2 von sechs Blütenblättern. Die Distel schützt ihre violetten Blütenköpfe mit scharfen Stacheln. Suche weiter!"
+  },
+  {
+    "locale": "de",
+    "id": "petal-2-GERMANY",
+    "text": "Wir haben 2 von sechs Blütenblättern. Die leuchtend blauen Blüten der Kornblume locken Bienen und Schmetterlinge an. Suche weiter!"
+  },
+  {
+    "locale": "de",
+    "id": "petal-3-PAKISTAN",
+    "text": "Wir haben 3 von sechs Blütenblättern. Jasmin wächst als Kletterstrauch. Suche weiter!"
+  },
+  {
+    "locale": "de",
+    "id": "petal-3-PERU",
+    "text": "Wir haben 3 von sechs Blütenblättern. Cantuta wächst an felsigen Hängen der Anden. Suche weiter!"
+  },
+  {
+    "locale": "de",
+    "id": "petal-3-TANZANIA",
+    "text": "Wir haben 3 von sechs Blütenblättern. Er wächst in warmen, feuchten Tropengebieten. Suche weiter!"
+  },
+  {
+    "locale": "de",
+    "id": "petal-3-NICARAGUA",
+    "text": "Wir haben 3 von sechs Blütenblättern. Sacuanjoche wächst in tropischen Trockenwäldern. Suche weiter!"
+  },
+  {
+    "locale": "de",
+    "id": "petal-3-JAMAICA",
+    "text": "Wir haben 3 von sechs Blütenblättern. Er wächst in trockenen Küstenwäldern der Karibik. Suche weiter!"
+  },
+  {
+    "locale": "de",
+    "id": "petal-3-SPAIN",
+    "text": "Wir haben 3 von sechs Blütenblättern. Nelken gedeihen in sonnigen mediterranen Gärten. Suche weiter!"
+  },
+  {
+    "locale": "de",
+    "id": "petal-3-SCOTLAND",
+    "text": "Wir haben 3 von sechs Blütenblättern. Disteln können auf kargen, felsigen Böden wachsen. Suche weiter!"
+  },
+  {
+    "locale": "de",
+    "id": "petal-3-GERMANY",
+    "text": "Wir haben 3 von sechs Blütenblättern. Kornblumen wuchsen traditionell zwischen Getreide. Suche weiter!"
+  },
+  {
+    "locale": "de",
+    "id": "petal-4-PAKISTAN",
+    "text": "Wir haben 4 von sechs Blütenblättern. Seine Blüten werden für duftende Girlanden verwendet. Suche weiter!"
+  },
+  {
+    "locale": "de",
+    "id": "petal-4-PERU",
+    "text": "Wir haben 4 von sechs Blütenblättern. Ihre Blüten können rot, rosa, gelb oder weiß sein. Suche weiter!"
+  },
+  {
+    "locale": "de",
+    "id": "petal-4-TANZANIA",
+    "text": "Wir haben 4 von sechs Blütenblättern. Gewürznelken würzen Gerichte wie Pilau. Suche weiter!"
+  },
+  {
+    "locale": "de",
+    "id": "petal-4-NICARAGUA",
+    "text": "Wir haben 4 von sechs Blütenblättern. Ihre Blüten werden zu Willkommensgirlanden gebunden. Suche weiter!"
+  },
+  {
+    "locale": "de",
+    "id": "petal-4-JAMAICA",
+    "text": "Wir haben 4 von sechs Blütenblättern. Seine Blüten haben fünf einzelne Blütenblätter. Suche weiter!"
+  },
+  {
+    "locale": "de",
+    "id": "petal-4-SPAIN",
+    "text": "Wir haben 4 von sechs Blütenblättern. Nelken schmücken spanische Feste. Suche weiter!"
+  },
+  {
+    "locale": "de",
+    "id": "petal-4-SCOTLAND",
+    "text": "Wir haben 4 von sechs Blütenblättern. Disteln liefern Nektar für Hummeln und Schmetterlinge. Suche weiter!"
+  },
+  {
+    "locale": "de",
+    "id": "petal-4-GERMANY",
+    "text": "Wir haben 4 von sechs Blütenblättern. Sie wachsen auch auf Wildblumenwiesen. Suche weiter!"
+  },
+  {
+    "locale": "de",
+    "id": "petal-5-PAKISTAN",
+    "text": "Wir haben 5 von sechs Blütenblättern. Ihr wissenschaftlicher Name ist Jasminum officinale. Suche weiter!"
+  },
+  {
+    "locale": "de",
+    "id": "petal-5-PERU",
+    "text": "Wir haben 5 von sechs Blütenblättern. Ihr wissenschaftlicher Name ist Cantua buxifolia. Suche weiter!"
+  },
+  {
+    "locale": "de",
+    "id": "petal-5-TANZANIA",
+    "text": "Wir haben 5 von sechs Blütenblättern. Ihr wissenschaftlicher Name ist Syzygium aromaticum. Suche weiter!"
+  },
+  {
+    "locale": "de",
+    "id": "petal-5-NICARAGUA",
+    "text": "Wir haben 5 von sechs Blütenblättern. Ihr wissenschaftlicher Name ist Plumeria rubra. Suche weiter!"
+  },
+  {
+    "locale": "de",
+    "id": "petal-5-JAMAICA",
+    "text": "Wir haben 5 von sechs Blütenblättern. Ihr wissenschaftlicher Name ist Guaiacum officinale. Suche weiter!"
+  },
+  {
+    "locale": "de",
+    "id": "petal-5-SPAIN",
+    "text": "Wir haben 5 von sechs Blütenblättern. Ihr wissenschaftlicher Name ist Dianthus caryophyllus. Suche weiter!"
+  },
+  {
+    "locale": "de",
+    "id": "petal-5-SCOTLAND",
+    "text": "Wir haben 5 von sechs Blütenblättern. Ihr wissenschaftlicher Name ist Onopordum acanthium. Suche weiter!"
+  },
+  {
+    "locale": "de",
+    "id": "petal-5-GERMANY",
+    "text": "Wir haben 5 von sechs Blütenblättern. Ihr wissenschaftlicher Name ist Centaurea cyanus. Suche weiter!"
+  },
+  {
+    "locale": "de",
+    "id": "petal-6-PAKISTAN",
+    "text": "Jetzt hast du alle sechs Blütenblätter! Deine Blume ist vollständig. Entdecken wir, wie wir sie schützen und wer sie bestäubt. Sie gehört zur Pflanzenfamilie Oleaceae."
+  },
+  {
+    "locale": "de",
+    "id": "petal-6-PERU",
+    "text": "Jetzt hast du alle sechs Blütenblätter! Deine Blume ist vollständig. Entdecken wir, wie wir sie schützen und wer sie bestäubt. Sie gehört zur Pflanzenfamilie Polemoniaceae."
+  },
+  {
+    "locale": "de",
+    "id": "petal-6-TANZANIA",
+    "text": "Jetzt hast du alle sechs Blütenblätter! Deine Blume ist vollständig. Entdecken wir, wie wir sie schützen und wer sie bestäubt. Sie gehört zur Pflanzenfamilie Myrtaceae."
+  },
+  {
+    "locale": "de",
+    "id": "petal-6-NICARAGUA",
+    "text": "Jetzt hast du alle sechs Blütenblätter! Deine Blume ist vollständig. Entdecken wir, wie wir sie schützen und wer sie bestäubt. Sie gehört zur Pflanzenfamilie Apocynaceae."
+  },
+  {
+    "locale": "de",
+    "id": "petal-6-JAMAICA",
+    "text": "Jetzt hast du alle sechs Blütenblätter! Deine Blume ist vollständig. Entdecken wir, wie wir sie schützen und wer sie bestäubt. Sie gehört zur Pflanzenfamilie Zygophyllaceae."
+  },
+  {
+    "locale": "de",
+    "id": "petal-6-SPAIN",
+    "text": "Jetzt hast du alle sechs Blütenblätter! Deine Blume ist vollständig. Entdecken wir, wie wir sie schützen und wer sie bestäubt. Sie gehört zur Pflanzenfamilie Caryophyllaceae."
+  },
+  {
+    "locale": "de",
+    "id": "petal-6-SCOTLAND",
+    "text": "Jetzt hast du alle sechs Blütenblätter! Deine Blume ist vollständig. Entdecken wir, wie wir sie schützen und wer sie bestäubt. Sie gehört zur Pflanzenfamilie Asteraceae."
+  },
+  {
+    "locale": "de",
+    "id": "petal-6-GERMANY",
+    "text": "Jetzt hast du alle sechs Blütenblätter! Deine Blume ist vollständig. Entdecken wir, wie wir sie schützen und wer sie bestäubt. Sie gehört zur Pflanzenfamilie Asteraceae."
+  },
+  {
+    "locale": "de",
+    "id": "guardianContinue",
+    "text": "Du hast einen Wächter aktiviert. Er schützt dich einmal. Suche weiter!"
+  },
+  {
+    "locale": "de",
+    "id": "guardianSavedFull",
+    "text": "Der Wächter hat dich vor dem Schergen geschützt! Suche weiter."
+  },
+  {
+    "locale": "de",
+    "id": "minion-climatechange",
+    "text": "Du hast den Schergen Klimawandel aufgedeckt. Das Ökosystem erleidet einen Rückschlag. Wir beginnen von vorn."
+  },
+  {
+    "locale": "de",
+    "id": "minion-deforestation",
+    "text": "Du hast den Schergen Abholzung aufgedeckt. Das Ökosystem erleidet einen Rückschlag. Wir beginnen von vorn."
+  },
+  {
+    "locale": "de",
+    "id": "minion-exploitation",
+    "text": "Du hast den Schergen Ausbeutung aufgedeckt. Das Ökosystem erleidet einen Rückschlag. Wir beginnen von vorn."
+  },
+  {
+    "locale": "de",
+    "id": "minion-ignorance",
+    "text": "Du hast den Schergen Unwissenheit aufgedeckt. Das Ökosystem erleidet einen Rückschlag. Wir beginnen von vorn."
+  },
+  {
+    "locale": "de",
+    "id": "minion-intentionalfire",
+    "text": "Du hast den Schergen Brandstiftung aufgedeckt. Das Ökosystem erleidet einen Rückschlag. Wir beginnen von vorn."
+  },
+  {
+    "locale": "it",
+    "id": "welcome",
+    "text": "Ciao! Sono Araihan, il fedele scudiero di Nahiara. Sono al tuo fianco. Trova sei petali per riportare il tuo fiore nel giardino."
+  },
+  {
+    "locale": "it",
+    "id": "rules",
+    "text": "Tocca una carta per scoprirla. Servono tutti e sei i petali, in qualsiasi ordine. Un guardiano ti protegge una volta. Se compare un seguace senza protezione, ricominciamo."
+  },
+  {
+    "locale": "it",
+    "id": "complete",
+    "text": "Ora hai tutti e sei i petali! Il tuo fiore è completo. Scopriamo come proteggerlo e chi lo impollina."
+  },
+  {
+    "locale": "it",
+    "id": "details",
+    "text": "Ecco la storia del tuo fiore. Apri ogni scheda per conoscerne l’habitat, la cultura e l’impollinatore. Poi metteremo alla prova ciò che hai imparato."
+  },
+  {
+    "locale": "it",
+    "id": "quiz",
+    "text": "Scopriamo cosa hai imparato. Leggi la domanda e scegli una risposta. Ogni risposta è un’occasione per imparare."
+  },
+  {
+    "locale": "it",
+    "id": "result",
+    "text": "Rivedi le tue risposte e ciò che hai scoperto. Ogni nuova idea ci aiuta a proteggere i fiori e i loro impollinatori."
+  },
+  {
+    "locale": "it",
+    "id": "garden",
+    "text": "Il tuo fiore torna nel giardino. I fiori e gli impollinatori hanno bisogno gli uni degli altri. Anche tu sei un guardiano!"
+  },
+  {
+    "locale": "it",
+    "id": "victory",
+    "text": "Ben fatto! Hai completato questa avventura. Gioca ancora per scoprire un altro fiore oppure condividi il tuo risultato."
+  },
+  {
+    "locale": "it",
+    "id": "correctAnswer",
+    "text": "Esatto! Ogni scoperta ci aiuta a proteggere i fiori e i loro impollinatori."
+  },
+  {
+    "locale": "it",
+    "id": "tryAgain",
+    "text": "Non proprio. Leggi la spiegazione e continua a imparare con me."
+  },
+  {
+    "locale": "it",
+    "id": "petal-1-PAKISTAN",
+    "text": "Abbiamo 1 petali su sei. Il gelsomino ha fiori bianchi a forma di stella. Continua a esplorare!"
+  },
+  {
+    "locale": "it",
+    "id": "petal-1-PERU",
+    "text": "Abbiamo 1 petali su sei. I fiori di cantuta pendono come piccoli tubi. Continua a esplorare!"
+  },
+  {
+    "locale": "it",
+    "id": "petal-1-TANZANIA",
+    "text": "Abbiamo 1 petali su sei. Il chiodo di garofano cresce su un albero sempreverde. Continua a esplorare!"
+  },
+  {
+    "locale": "it",
+    "id": "petal-1-NICARAGUA",
+    "text": "Abbiamo 1 petali su sei. I fiori di sacuanjoche hanno la forma di una girandola. Continua a esplorare!"
+  },
+  {
+    "locale": "it",
+    "id": "petal-1-JAMAICA",
+    "text": "Abbiamo 1 petali su sei. Il guaiaco è un albero a crescita lenta. Continua a esplorare!"
+  },
+  {
+    "locale": "it",
+    "id": "petal-1-SPAIN",
+    "text": "Abbiamo 1 petali su sei. I garofani possono avere fiori rossi, rosa o bicolori. Continua a esplorare!"
+  },
+  {
+    "locale": "it",
+    "id": "petal-1-SCOTLAND",
+    "text": "Abbiamo 1 petali su sei. Il capolino del cardo racchiude tanti piccoli fiori. Continua a esplorare!"
+  },
+  {
+    "locale": "it",
+    "id": "petal-1-GERMANY",
+    "text": "Abbiamo 1 petali su sei. I capolini del fiordaliso contengono tanti piccoli fiori. Continua a esplorare!"
+  },
+  {
+    "locale": "it",
+    "id": "petal-2-PAKISTAN",
+    "text": "Abbiamo 2 petali su sei. Il profumo del gelsomino può attirare le falene notturne. Continua a esplorare!"
+  },
+  {
+    "locale": "it",
+    "id": "petal-2-PERU",
+    "text": "Abbiamo 2 petali su sei. I colibrì visitano i lunghi fiori tubolari della cantuta. Continua a esplorare!"
+  },
+  {
+    "locale": "it",
+    "id": "petal-2-TANZANIA",
+    "text": "Abbiamo 2 petali su sei. I chiodi di garofano sono boccioli floreali essiccati prima di aprirsi. Continua a esplorare!"
+  },
+  {
+    "locale": "it",
+    "id": "petal-2-NICARAGUA",
+    "text": "Abbiamo 2 petali su sei. Il sacuanjoche ha fiori profumati con un centro giallo caldo. Continua a esplorare!"
+  },
+  {
+    "locale": "it",
+    "id": "petal-2-JAMAICA",
+    "text": "Abbiamo 2 petali su sei. I fiori blu violacei del guaiaco possono schiarirsi fino a diventare bianco argentato. Continua a esplorare!"
+  },
+  {
+    "locale": "it",
+    "id": "petal-2-SPAIN",
+    "text": "Abbiamo 2 petali su sei. I garofani hanno petali arricciati con bordi sfrangiati o dentati. Continua a esplorare!"
+  },
+  {
+    "locale": "it",
+    "id": "petal-2-SCOTLAND",
+    "text": "Abbiamo 2 petali su sei. Il cardo protegge i suoi capolini viola con spine appuntite. Continua a esplorare!"
+  },
+  {
+    "locale": "it",
+    "id": "petal-2-GERMANY",
+    "text": "Abbiamo 2 petali su sei. I fiori blu intenso del fiordaliso attirano api e farfalle. Continua a esplorare!"
+  },
+  {
+    "locale": "it",
+    "id": "petal-3-PAKISTAN",
+    "text": "Abbiamo 3 petali su sei. Il gelsomino cresce come arbusto rampicante. Continua a esplorare!"
+  },
+  {
+    "locale": "it",
+    "id": "petal-3-PERU",
+    "text": "Abbiamo 3 petali su sei. La cantuta cresce sui pendii rocciosi delle Ande. Continua a esplorare!"
+  },
+  {
+    "locale": "it",
+    "id": "petal-3-TANZANIA",
+    "text": "Abbiamo 3 petali su sei. Questo albero cresce nei tropici caldi e umidi. Continua a esplorare!"
+  },
+  {
+    "locale": "it",
+    "id": "petal-3-NICARAGUA",
+    "text": "Abbiamo 3 petali su sei. Il sacuanjoche cresce nelle foreste tropicali secche. Continua a esplorare!"
+  },
+  {
+    "locale": "it",
+    "id": "petal-3-JAMAICA",
+    "text": "Abbiamo 3 petali su sei. Cresce nelle foreste costiere secche dei Caraibi. Continua a esplorare!"
+  },
+  {
+    "locale": "it",
+    "id": "petal-3-SPAIN",
+    "text": "Abbiamo 3 petali su sei. I garofani crescono bene nei giardini mediterranei soleggiati. Continua a esplorare!"
+  },
+  {
+    "locale": "it",
+    "id": "petal-3-SCOTLAND",
+    "text": "Abbiamo 3 petali su sei. I cardi possono crescere in terreni poveri e rocciosi. Continua a esplorare!"
+  },
+  {
+    "locale": "it",
+    "id": "petal-3-GERMANY",
+    "text": "Abbiamo 3 petali su sei. I fiordalisi crescevano tradizionalmente tra i cereali. Continua a esplorare!"
+  },
+  {
+    "locale": "it",
+    "id": "petal-4-PAKISTAN",
+    "text": "Abbiamo 4 petali su sei. I suoi fiori si usano per ghirlande profumate. Continua a esplorare!"
+  },
+  {
+    "locale": "it",
+    "id": "petal-4-PERU",
+    "text": "Abbiamo 4 petali su sei. I suoi fiori possono essere rossi, rosa, gialli o bianchi. Continua a esplorare!"
+  },
+  {
+    "locale": "it",
+    "id": "petal-4-TANZANIA",
+    "text": "Abbiamo 4 petali su sei. I chiodi di garofano insaporiscono piatti come il pilau. Continua a esplorare!"
+  },
+  {
+    "locale": "it",
+    "id": "petal-4-NICARAGUA",
+    "text": "Abbiamo 4 petali su sei. I suoi fiori si usano nelle ghirlande di benvenuto. Continua a esplorare!"
+  },
+  {
+    "locale": "it",
+    "id": "petal-4-JAMAICA",
+    "text": "Abbiamo 4 petali su sei. I suoi fiori hanno cinque petali distinti. Continua a esplorare!"
+  },
+  {
+    "locale": "it",
+    "id": "petal-4-SPAIN",
+    "text": "Abbiamo 4 petali su sei. I garofani decorano le feste spagnole. Continua a esplorare!"
+  },
+  {
+    "locale": "it",
+    "id": "petal-4-SCOTLAND",
+    "text": "Abbiamo 4 petali su sei. I cardi offrono nettare a bombi e farfalle. Continua a esplorare!"
+  },
+  {
+    "locale": "it",
+    "id": "petal-4-GERMANY",
+    "text": "Abbiamo 4 petali su sei. Crescono anche nei prati di fiori selvatici. Continua a esplorare!"
+  },
+  {
+    "locale": "it",
+    "id": "petal-5-PAKISTAN",
+    "text": "Abbiamo 5 petali su sei. Il suo nome scientifico è Jasminum officinale. Continua a esplorare!"
+  },
+  {
+    "locale": "it",
+    "id": "petal-5-PERU",
+    "text": "Abbiamo 5 petali su sei. Il suo nome scientifico è Cantua buxifolia. Continua a esplorare!"
+  },
+  {
+    "locale": "it",
+    "id": "petal-5-TANZANIA",
+    "text": "Abbiamo 5 petali su sei. Il suo nome scientifico è Syzygium aromaticum. Continua a esplorare!"
+  },
+  {
+    "locale": "it",
+    "id": "petal-5-NICARAGUA",
+    "text": "Abbiamo 5 petali su sei. Il suo nome scientifico è Plumeria rubra. Continua a esplorare!"
+  },
+  {
+    "locale": "it",
+    "id": "petal-5-JAMAICA",
+    "text": "Abbiamo 5 petali su sei. Il suo nome scientifico è Guaiacum officinale. Continua a esplorare!"
+  },
+  {
+    "locale": "it",
+    "id": "petal-5-SPAIN",
+    "text": "Abbiamo 5 petali su sei. Il suo nome scientifico è Dianthus caryophyllus. Continua a esplorare!"
+  },
+  {
+    "locale": "it",
+    "id": "petal-5-SCOTLAND",
+    "text": "Abbiamo 5 petali su sei. Il suo nome scientifico è Onopordum acanthium. Continua a esplorare!"
+  },
+  {
+    "locale": "it",
+    "id": "petal-5-GERMANY",
+    "text": "Abbiamo 5 petali su sei. Il suo nome scientifico è Centaurea cyanus. Continua a esplorare!"
+  },
+  {
+    "locale": "it",
+    "id": "petal-6-PAKISTAN",
+    "text": "Ora hai tutti e sei i petali! Il tuo fiore è completo. Scopriamo come proteggerlo e chi lo impollina. Appartiene alla famiglia botanica Oleaceae."
+  },
+  {
+    "locale": "it",
+    "id": "petal-6-PERU",
+    "text": "Ora hai tutti e sei i petali! Il tuo fiore è completo. Scopriamo come proteggerlo e chi lo impollina. Appartiene alla famiglia botanica Polemoniaceae."
+  },
+  {
+    "locale": "it",
+    "id": "petal-6-TANZANIA",
+    "text": "Ora hai tutti e sei i petali! Il tuo fiore è completo. Scopriamo come proteggerlo e chi lo impollina. Appartiene alla famiglia botanica Myrtaceae."
+  },
+  {
+    "locale": "it",
+    "id": "petal-6-NICARAGUA",
+    "text": "Ora hai tutti e sei i petali! Il tuo fiore è completo. Scopriamo come proteggerlo e chi lo impollina. Appartiene alla famiglia botanica Apocynaceae."
+  },
+  {
+    "locale": "it",
+    "id": "petal-6-JAMAICA",
+    "text": "Ora hai tutti e sei i petali! Il tuo fiore è completo. Scopriamo come proteggerlo e chi lo impollina. Appartiene alla famiglia botanica Zygophyllaceae."
+  },
+  {
+    "locale": "it",
+    "id": "petal-6-SPAIN",
+    "text": "Ora hai tutti e sei i petali! Il tuo fiore è completo. Scopriamo come proteggerlo e chi lo impollina. Appartiene alla famiglia botanica Caryophyllaceae."
+  },
+  {
+    "locale": "it",
+    "id": "petal-6-SCOTLAND",
+    "text": "Ora hai tutti e sei i petali! Il tuo fiore è completo. Scopriamo come proteggerlo e chi lo impollina. Appartiene alla famiglia botanica Asteraceae."
+  },
+  {
+    "locale": "it",
+    "id": "petal-6-GERMANY",
+    "text": "Ora hai tutti e sei i petali! Il tuo fiore è completo. Scopriamo come proteggerlo e chi lo impollina. Appartiene alla famiglia botanica Asteraceae."
+  },
+  {
+    "locale": "it",
+    "id": "guardianContinue",
+    "text": "Hai attivato un guardiano. Ti proteggerà una volta. Continua a esplorare!"
+  },
+  {
+    "locale": "it",
+    "id": "guardianSavedFull",
+    "text": "Il guardiano ti ha protetto dal seguace! Continua la ricerca."
+  },
+  {
+    "locale": "it",
+    "id": "minion-climatechange",
+    "text": "Hai scoperto il seguace Cambiamento climatico. L’ecosistema subisce un danno. Dobbiamo ricominciare."
+  },
+  {
+    "locale": "it",
+    "id": "minion-deforestation",
+    "text": "Hai scoperto il seguace Deforestazione. L’ecosistema subisce un danno. Dobbiamo ricominciare."
+  },
+  {
+    "locale": "it",
+    "id": "minion-exploitation",
+    "text": "Hai scoperto il seguace Sfruttamento. L’ecosistema subisce un danno. Dobbiamo ricominciare."
+  },
+  {
+    "locale": "it",
+    "id": "minion-ignorance",
+    "text": "Hai scoperto il seguace Ignoranza. L’ecosistema subisce un danno. Dobbiamo ricominciare."
+  },
+  {
+    "locale": "it",
+    "id": "minion-intentionalfire",
+    "text": "Hai scoperto il seguace Incendio doloso. L’ecosistema subisce un danno. Dobbiamo ricominciare."
+  },
+  {
+    "locale": "zh",
+    "id": "welcome",
+    "text": "你好！我是阿莱汉，娜希雅拉忠实的侍从。我会一直陪伴你。找到六片花瓣，让你的花朵重返花园。"
+  },
+  {
+    "locale": "zh",
+    "id": "rules",
+    "text": "点击卡牌将其翻开。你需要集齐六片花瓣，顺序不限。守护者可以保护你一次。如果没有保护时遇到爪牙，我们就要重新开始。"
+  },
+  {
+    "locale": "zh",
+    "id": "complete",
+    "text": "现在六片花瓣已经全部集齐了！你的花朵完整了。让我们一起了解如何保护它，以及谁为它传粉。"
+  },
+  {
+    "locale": "zh",
+    "id": "details",
+    "text": "这是你的花朵的故事。打开每张知识卡，了解它的栖息地、文化和传粉者。然后，我们来试试你学到了什么。"
+  },
+  {
+    "locale": "zh",
+    "id": "quiz",
+    "text": "让我们看看你学到了什么。阅读题目并选择答案。每次作答都是一次学习的机会。"
+  },
+  {
+    "locale": "zh",
+    "id": "result",
+    "text": "回顾你的答案和发现。每一个新知识都能帮助我们保护花朵和它们的传粉者。"
+  },
+  {
+    "locale": "zh",
+    "id": "garden",
+    "text": "你的花朵回到花园了。花朵与传粉者相互依存。你也是一名守护者！"
+  },
+  {
+    "locale": "zh",
+    "id": "victory",
+    "text": "做得好！你完成了这次冒险。再次游戏，认识另一种花，或者分享你的成果。"
+  },
+  {
+    "locale": "zh",
+    "id": "correctAnswer",
+    "text": "答对了！每个新发现都能帮助我们保护花朵和传粉者。"
+  },
+  {
+    "locale": "zh",
+    "id": "tryAgain",
+    "text": "这次还不对。读一读解释，和我一起继续学习吧。"
+  },
+  {
+    "locale": "zh",
+    "id": "petal-1-PAKISTAN",
+    "text": "我们已经收集了六片花瓣中的1片。茉莉开着白色的星形花朵。 继续探索吧！"
+  },
+  {
+    "locale": "zh",
+    "id": "petal-1-PERU",
+    "text": "我们已经收集了六片花瓣中的1片。坎图花像小管子一样垂下来。 继续探索吧！"
+  },
+  {
+    "locale": "zh",
+    "id": "petal-1-TANZANIA",
+    "text": "我们已经收集了六片花瓣中的1片。丁香生长在常绿树上。 继续探索吧！"
+  },
+  {
+    "locale": "zh",
+    "id": "petal-1-NICARAGUA",
+    "text": "我们已经收集了六片花瓣中的1片。鸡蛋花的花朵像小风车。 继续探索吧！"
+  },
+  {
+    "locale": "zh",
+    "id": "petal-1-JAMAICA",
+    "text": "我们已经收集了六片花瓣中的1片。愈创木是一种生长缓慢的树。 继续探索吧！"
+  },
+  {
+    "locale": "zh",
+    "id": "petal-1-SPAIN",
+    "text": "我们已经收集了六片花瓣中的1片。康乃馨的花可以是红色、粉色或双色。 继续探索吧！"
+  },
+  {
+    "locale": "zh",
+    "id": "petal-1-SCOTLAND",
+    "text": "我们已经收集了六片花瓣中的1片。蓟的花头由许多小花组成。 继续探索吧！"
+  },
+  {
+    "locale": "zh",
+    "id": "petal-1-GERMANY",
+    "text": "我们已经收集了六片花瓣中的1片。矢车菊的花头包含许多小花。 继续探索吧！"
+  },
+  {
+    "locale": "zh",
+    "id": "petal-2-PAKISTAN",
+    "text": "我们已经收集了六片花瓣中的2片。茉莉花的香气可以吸引夜间飞行的蛾类。 继续探索吧！"
+  },
+  {
+    "locale": "zh",
+    "id": "petal-2-PERU",
+    "text": "我们已经收集了六片花瓣中的2片。蜂鸟会探访坎图塔细长的管状花朵。 继续探索吧！"
+  },
+  {
+    "locale": "zh",
+    "id": "petal-2-TANZANIA",
+    "text": "我们已经收集了六片花瓣中的2片。丁香香料来自尚未开放就被干燥的花蕾。 继续探索吧！"
+  },
+  {
+    "locale": "zh",
+    "id": "petal-2-NICARAGUA",
+    "text": "我们已经收集了六片花瓣中的2片。鸡蛋花带有芬芳的香气，花心呈温暖的黄色。 继续探索吧！"
+  },
+  {
+    "locale": "zh",
+    "id": "petal-2-JAMAICA",
+    "text": "我们已经收集了六片花瓣中的2片。愈创木蓝紫色的花朵可以逐渐变成淡淡的银白色。 继续探索吧！"
+  },
+  {
+    "locale": "zh",
+    "id": "petal-2-SPAIN",
+    "text": "我们已经收集了六片花瓣中的2片。康乃馨的花瓣层层卷曲，边缘带有流苏状或锯齿状的花边。 继续探索吧！"
+  },
+  {
+    "locale": "zh",
+    "id": "petal-2-SCOTLAND",
+    "text": "我们已经收集了六片花瓣中的2片。蓟用尖锐的刺保护紫色的花头。 继续探索吧！"
+  },
+  {
+    "locale": "zh",
+    "id": "petal-2-GERMANY",
+    "text": "我们已经收集了六片花瓣中的2片。矢车菊鲜艳的蓝色花朵能吸引蜜蜂和蝴蝶。 继续探索吧！"
+  },
+  {
+    "locale": "zh",
+    "id": "petal-3-PAKISTAN",
+    "text": "我们已经收集了六片花瓣中的3片。茉莉是一种攀援灌木。 继续探索吧！"
+  },
+  {
+    "locale": "zh",
+    "id": "petal-3-PERU",
+    "text": "我们已经收集了六片花瓣中的3片。坎图花生长在安第斯山脉的岩石坡地上。 继续探索吧！"
+  },
+  {
+    "locale": "zh",
+    "id": "petal-3-TANZANIA",
+    "text": "我们已经收集了六片花瓣中的3片。丁香树生长在温暖潮湿的热带地区。 继续探索吧！"
+  },
+  {
+    "locale": "zh",
+    "id": "petal-3-NICARAGUA",
+    "text": "我们已经收集了六片花瓣中的3片。鸡蛋花生长在热带干燥森林中。 继续探索吧！"
+  },
+  {
+    "locale": "zh",
+    "id": "petal-3-JAMAICA",
+    "text": "我们已经收集了六片花瓣中的3片。它生长在加勒比海沿岸的干燥森林里。 继续探索吧！"
+  },
+  {
+    "locale": "zh",
+    "id": "petal-3-SPAIN",
+    "text": "我们已经收集了六片花瓣中的3片。康乃馨适合生长在阳光充足的地中海花园中。 继续探索吧！"
+  },
+  {
+    "locale": "zh",
+    "id": "petal-3-SCOTLAND",
+    "text": "我们已经收集了六片花瓣中的3片。蓟能在贫瘠多石的土壤中生长。 继续探索吧！"
+  },
+  {
+    "locale": "zh",
+    "id": "petal-3-GERMANY",
+    "text": "我们已经收集了六片花瓣中的3片。矢车菊过去常常生长在谷物田间。 继续探索吧！"
+  },
+  {
+    "locale": "zh",
+    "id": "petal-4-PAKISTAN",
+    "text": "我们已经收集了六片花瓣中的4片。茉莉花可以编成芳香的花环。 继续探索吧！"
+  },
+  {
+    "locale": "zh",
+    "id": "petal-4-PERU",
+    "text": "我们已经收集了六片花瓣中的4片。它的花可以是红色、粉色、黄色或白色。 继续探索吧！"
+  },
+  {
+    "locale": "zh",
+    "id": "petal-4-TANZANIA",
+    "text": "我们已经收集了六片花瓣中的4片。丁香可以为香饭等菜肴调味。 继续探索吧！"
+  },
+  {
+    "locale": "zh",
+    "id": "petal-4-NICARAGUA",
+    "text": "我们已经收集了六片花瓣中的4片。它的花可以编成迎宾花环。 继续探索吧！"
+  },
+  {
+    "locale": "zh",
+    "id": "petal-4-JAMAICA",
+    "text": "我们已经收集了六片花瓣中的4片。它的花有五片清晰分开的花瓣。 继续探索吧！"
+  },
+  {
+    "locale": "zh",
+    "id": "petal-4-SPAIN",
+    "text": "我们已经收集了六片花瓣中的4片。康乃馨用于装饰西班牙的节日。 继续探索吧！"
+  },
+  {
+    "locale": "zh",
+    "id": "petal-4-SCOTLAND",
+    "text": "我们已经收集了六片花瓣中的4片。蓟为熊蜂和蝴蝶提供花蜜。 继续探索吧！"
+  },
+  {
+    "locale": "zh",
+    "id": "petal-4-GERMANY",
+    "text": "我们已经收集了六片花瓣中的4片。它们也可以生长在野花草地上。 继续探索吧！"
+  },
+  {
+    "locale": "zh",
+    "id": "petal-5-PAKISTAN",
+    "text": "我们已经收集了六片花瓣中的5片。它的学名是Jasminum officinale。 继续探索吧！"
+  },
+  {
+    "locale": "zh",
+    "id": "petal-5-PERU",
+    "text": "我们已经收集了六片花瓣中的5片。它的学名是Cantua buxifolia。 继续探索吧！"
+  },
+  {
+    "locale": "zh",
+    "id": "petal-5-TANZANIA",
+    "text": "我们已经收集了六片花瓣中的5片。它的学名是Syzygium aromaticum。 继续探索吧！"
+  },
+  {
+    "locale": "zh",
+    "id": "petal-5-NICARAGUA",
+    "text": "我们已经收集了六片花瓣中的5片。它的学名是Plumeria rubra。 继续探索吧！"
+  },
+  {
+    "locale": "zh",
+    "id": "petal-5-JAMAICA",
+    "text": "我们已经收集了六片花瓣中的5片。它的学名是Guaiacum officinale。 继续探索吧！"
+  },
+  {
+    "locale": "zh",
+    "id": "petal-5-SPAIN",
+    "text": "我们已经收集了六片花瓣中的5片。它的学名是Dianthus caryophyllus。 继续探索吧！"
+  },
+  {
+    "locale": "zh",
+    "id": "petal-5-SCOTLAND",
+    "text": "我们已经收集了六片花瓣中的5片。它的学名是Onopordum acanthium。 继续探索吧！"
+  },
+  {
+    "locale": "zh",
+    "id": "petal-5-GERMANY",
+    "text": "我们已经收集了六片花瓣中的5片。它的学名是Centaurea cyanus。 继续探索吧！"
+  },
+  {
+    "locale": "zh",
+    "id": "petal-6-PAKISTAN",
+    "text": "现在六片花瓣已经全部集齐了！你的花朵完整了。让我们一起了解如何保护它，以及谁为它传粉。 它属于Oleaceae科。"
+  },
+  {
+    "locale": "zh",
+    "id": "petal-6-PERU",
+    "text": "现在六片花瓣已经全部集齐了！你的花朵完整了。让我们一起了解如何保护它，以及谁为它传粉。 它属于Polemoniaceae科。"
+  },
+  {
+    "locale": "zh",
+    "id": "petal-6-TANZANIA",
+    "text": "现在六片花瓣已经全部集齐了！你的花朵完整了。让我们一起了解如何保护它，以及谁为它传粉。 它属于Myrtaceae科。"
+  },
+  {
+    "locale": "zh",
+    "id": "petal-6-NICARAGUA",
+    "text": "现在六片花瓣已经全部集齐了！你的花朵完整了。让我们一起了解如何保护它，以及谁为它传粉。 它属于Apocynaceae科。"
+  },
+  {
+    "locale": "zh",
+    "id": "petal-6-JAMAICA",
+    "text": "现在六片花瓣已经全部集齐了！你的花朵完整了。让我们一起了解如何保护它，以及谁为它传粉。 它属于Zygophyllaceae科。"
+  },
+  {
+    "locale": "zh",
+    "id": "petal-6-SPAIN",
+    "text": "现在六片花瓣已经全部集齐了！你的花朵完整了。让我们一起了解如何保护它，以及谁为它传粉。 它属于Caryophyllaceae科。"
+  },
+  {
+    "locale": "zh",
+    "id": "petal-6-SCOTLAND",
+    "text": "现在六片花瓣已经全部集齐了！你的花朵完整了。让我们一起了解如何保护它，以及谁为它传粉。 它属于Asteraceae科。"
+  },
+  {
+    "locale": "zh",
+    "id": "petal-6-GERMANY",
+    "text": "现在六片花瓣已经全部集齐了！你的花朵完整了。让我们一起了解如何保护它，以及谁为它传粉。 它属于Asteraceae科。"
+  },
+  {
+    "locale": "zh",
+    "id": "guardianContinue",
+    "text": "你激活了守护者。它会保护你一次。继续探索吧！"
+  },
+  {
+    "locale": "zh",
+    "id": "guardianSavedFull",
+    "text": "守护者保护你免受爪牙的伤害！继续寻找吧。"
+  },
+  {
+    "locale": "zh",
+    "id": "minion-climatechange",
+    "text": "你翻出了爪牙：气候变化。生态系统受到了损害。我们需要重新开始。"
+  },
+  {
+    "locale": "zh",
+    "id": "minion-deforestation",
+    "text": "你翻出了爪牙：森林砍伐。生态系统受到了损害。我们需要重新开始。"
+  },
+  {
+    "locale": "zh",
+    "id": "minion-exploitation",
+    "text": "你翻出了爪牙：资源过度开发。生态系统受到了损害。我们需要重新开始。"
+  },
+  {
+    "locale": "zh",
+    "id": "minion-ignorance",
+    "text": "你翻出了爪牙：无知。生态系统受到了损害。我们需要重新开始。"
+  },
+  {
+    "locale": "zh",
+    "id": "minion-intentionalfire",
+    "text": "你翻出了爪牙：人为纵火。生态系统受到了损害。我们需要重新开始。"
+  }
+]

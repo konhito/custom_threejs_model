@@ -20,7 +20,7 @@ const ConfettiParticle = memo(function ConfettiParticle({ style, emoji }) {
   );
 });
 
-export default function PollinatorQuiz({ country, onComplete }) {
+export default function PollinatorQuiz({ country, onComplete, onGuideMessage }) {
   const { locale, messages, t } = useTranslation();
   const pilot = messages?.gamePilot?.spain;
   const detail = useMemo(() => locale === "es" && country.id === "SPAIN" && pilot ? localizeSpanishSpain(getFlowerDetail(country.id), pilot) : getFlowerDetail(country.id), [country.id, locale, pilot]);
@@ -51,6 +51,17 @@ export default function PollinatorQuiz({ country, onComplete }) {
   const currentTheme = theme[currentQ % theme.length];
   const totalQ = questions.length;
   const isLastQ = currentQ === totalQ - 1;
+
+  useEffect(() => {
+    if (!onGuideMessage) return;
+    const copy = messages.gameGuide;
+    if (phase === "intro") onGuideMessage(copy.quiz);
+    else if (phase === "result") onGuideMessage(copy.result);
+    else if (locale !== "en" && locale !== "es") onGuideMessage(revealed ? (selectedOption === q.answer ? copy.correctAnswer : copy.tryAgain) : copy.quiz);
+    else if (q) onGuideMessage(revealed
+      ? `${t(`gamePilot.ui.${selectedOption === q.answer ? "correct" : "didYouKnow"}`)}. ${q.explanation}`
+      : `${q.q} ${q.options.map((option, index) => `${String.fromCharCode(65 + index)}: ${option}`).join(". ")}`);
+  }, [phase, q, revealed, selectedOption, locale, messages, t, onGuideMessage]);
 
   const ensureSoundUtils = useCallback(async () => {
     if (soundUtilsRef.current) return soundUtilsRef.current;

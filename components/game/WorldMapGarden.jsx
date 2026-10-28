@@ -24,17 +24,18 @@ const FLAGS = {
 const toPercent = (sx, sy) => ({ x: sx / 20, y: sy / 10 });
 
 export default function WorldMapGarden({ completedFlowers = [], currentFlower }) {
-  const { t, locale } = useTranslation();
+  const { t, locale, messages } = useTranslation();
   const router = useRouter();
   const [hovered, setHovered] = useState(null);
+  const [selected, setSelected] = useState(currentFlower?.id || null);
   const [mounted, setMounted] = useState(false);
   useEffect(() => { setMounted(true); }, []);
 
   const allCompleted = [...new Set([...completedFlowers, currentFlower?.id])].filter(Boolean);
 
-  const handleFlowerClick = (countryId) => {
+  const handleFlowerClick = (countryId, view) => {
     if (locale === "es" && countryId !== "SPAIN") return;
-    router.push(`/game?country=${countryId}`);
+    router.push(`/game?country=${countryId}&view=${view}`);
   };
 
   const journeyIds = allCompleted.filter(id => COORDS[id]);
@@ -43,11 +44,16 @@ export default function WorldMapGarden({ completedFlowers = [], currentFlower })
     x2: COORDS[id].sx,            y2: COORDS[id].sy,
   }));
 
-  return (
-    <div className="relative w-full rounded-2xl select-none" style={{ aspectRatio: "2/1" }}>
+  const selectedCountry = countriesData.find(country => country.id === selected);
+  const selectedUnlocked = allCompleted.includes(selected) && (locale !== 'es' || selected === 'SPAIN');
+  return <>
+    <h2 className="mb-2 text-2xl font-bold">{t('gameExperience.journal')}</h2>
+    <p className="mb-5 text-sm leading-relaxed">{t('gameExperience.gardenHint')}</p>
+    {(
+    <div className="relative isolate w-full rounded-2xl select-none" style={{ aspectRatio: "2/1" }}>
 
       <iframe
-        src="/cartoon-world-map.html"
+        src={`/cartoon-world-map.html?lang=${locale}`}
         className="absolute inset-0 w-full h-full border-0 rounded-2xl"
         title={t("gamePilot.ui.worldMap")}
         scrolling="no"
@@ -93,18 +99,27 @@ export default function WorldMapGarden({ completedFlowers = [], currentFlower })
             style={{
               left: `${pct.x}%`, top: `${pct.y}%`,
               transform: "translate(-50%, -100%)",
-              zIndex: isHovered ? 50 : isCurrent ? 40 : isCompleted ? 30 : 10,
+              zIndex: isHovered ? 70 : isCurrent ? 40 : isCompleted ? 30 : 10,
             }}
             onMouseEnter={() => setHovered(country.id)}
             onMouseLeave={() => setHovered(null)}
+            onFocus={() => setHovered(country.id)}
+            onBlur={() => setHovered(null)}
           >
             <div 
+              role="button"
+              tabIndex={0}
+              aria-pressed={selected === country.id}
+              aria-label={t("gamePilot.ui.gardenExplore", { flowerName: locale === "es" ? t(`countries.${country.id.toLowerCase()}.flowerName`) : country.flowerName })}
               className="relative transition-all duration-200"
               style={{ 
                 transform: isHovered ? "scale(1.3) translateY(-4px)" : "scale(1)",
-                cursor: isCompleted ? "pointer" : "not-allowed"
+                cursor: "pointer",
+                outline: selected === country.id ? '3px solid #194638' : undefined,
+                outlineOffset: 5,
               }}
-              onClick={() => isCompleted && handleFlowerClick(country.id)}
+              onClick={() => setSelected(country.id)}
+              onKeyDown={event => { if (event.key === "Enter" || event.key === " ") { event.preventDefault(); setSelected(country.id); } }}
             >
 
               {isCompleted && (
@@ -231,5 +246,19 @@ export default function WorldMapGarden({ completedFlowers = [], currentFlower })
         }
       `}</style>
     </div>
-  );
+    )}
+    <div className="mt-5 flex flex-wrap gap-2" role="group" aria-label={t('gamePilot.ui.restored')}>
+      {countriesData.filter(country => allCompleted.includes(country.id)).map(country => <button key={country.id} type="button" aria-pressed={selected === country.id} onClick={() => { setSelected(country.id); setHovered(null); }} className={`min-h-11 rounded-lg border-2 border-[#194638] px-4 py-2 font-semibold focus-visible:outline focus-visible:outline-4 focus-visible:outline-[#b48224] ${selected === country.id ? 'bg-[#194638] text-white' : 'text-[#194638]'}`}>{t(`countries.${country.id.toLowerCase()}.flowerName`)}</button>)}
+    </div>
+    {selectedCountry && <section aria-live="polite" className="relative mt-5 rounded-xl bg-[#e4edd9] p-5 text-[#194638]">
+      <h3 className="text-xl font-bold">{t(`countries.${selectedCountry.id.toLowerCase()}.flowerName`)} · {t(`countries.${selectedCountry.id.toLowerCase()}.name`)}</h3>
+      {selectedUnlocked ? <>
+        <ul className="mt-3 grid list-disc gap-2 pl-5 sm:grid-cols-2">{messages.gameGuide.flowerFacts[selected].map(fact => <li key={fact}>{fact}</li>)}</ul>
+        <div className="mt-5 flex flex-wrap gap-3">
+          <button onClick={() => handleFlowerClick(selected,'details')} className="min-h-12 rounded-lg bg-[#194638] px-5 py-3 font-bold text-white focus-visible:outline focus-visible:outline-4 focus-visible:outline-[#b48224]">{t('gamePilot.ui.exploreFlower')}</button>
+          <button onClick={() => handleFlowerClick(selected,'quiz')} className="min-h-12 rounded-lg border-2 border-[#194638] px-5 py-3 font-bold focus-visible:outline focus-visible:outline-4 focus-visible:outline-[#b48224]">{t('gamePilot.ui.startQuiz')}</button>
+        </div>
+      </> : <p className="mt-3">{t('gameExperience.locked')}</p>}
+    </section>}
+  </>;
 }
