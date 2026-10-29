@@ -10,7 +10,7 @@ const spanishSpain = es.gamePilot.spain;
 test("Spanish pilot has a complete flower profile and playable quiz", () => {
   const keys = ["morphology", "habitat", "historicalOrigin", "nationalStatus", "conservationStatus", "relevantPollinator", "culturalSignificance", "traditionalUses"];
   assert.deepEqual(spanishSpain.parameters.map(item => item.key), keys);
-  assert.equal(spanishSpain.quiz.length, 5);
+  assert.equal(spanishSpain.quiz.length, 10);
   for (const question of spanishSpain.quiz) {
     assert.ok(question.q && question.explanation);
     assert.equal(question.options.length, 4);

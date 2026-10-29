@@ -3,6 +3,7 @@
 import { useState, useEffect, useCallback } from "react";
 import Card from "./Card";
 import { minionTypes, guardianTypes, getPetalPath } from "@/lib/gameData";
+import { getHookedDeckChoices } from "@/lib/gameDeckOrder";
 import { useTranslation } from "@/lib/useTranslation";
 import styles from "./GameBoard.module.css";
 import MuteButton from "./MuteButton";
@@ -10,60 +11,6 @@ import MuteButton from "./MuteButton";
 // Grid layout: exactly 8 cards (6 petals, 1 minion, 1 guardian)
 const CARD_COUNT = 8; // Total cards in deck
 const PETAL_COUNT = 6; // Number of petal cards needed
-
-// CARD PATTERNS - Simplified and balanced
-// Each pattern is an array of 8 positions: 'P' = Petal, 'G' = Guardian, 'M' = Minion
-// Logic: Guardian appears before Minion to allow protection. Early petals hook players.
-const CARD_PATTERNS = [
-  // Pattern 1: Early petals, guardian early, minion late
-  ['P', 'P', 'P', 'G', 'P', 'P', 'M', 'P'],
-
-  // Pattern 2: Strong start, guardian mid, minion before last petal
-  ['P', 'P', 'G', 'P', 'P', 'M', 'P', 'P'],
-
-  // Pattern 3: Guardian very early, minion late
-  ['P', 'G', 'P', 'P', 'P', 'M', 'P', 'P'],
-
-  // Pattern 4: Four petals first, then guardian, then minion
-  ['P', 'P', 'P', 'P', 'G', 'P', 'M', 'P'],
-
-  // Pattern 5: Five petals, guardian late, minion very late
-  ['P', 'P', 'P', 'P', 'P', 'G', 'M', 'P'],
-
-  // Pattern 6: Balanced - petals, guardian, petals, minion, petals
-  ['P', 'P', 'P', 'G', 'P', 'M', 'P', 'P'],
-
-  // Pattern 7: Early guardian protection setup
-  ['P', 'P', 'G', 'P', 'P', 'P', 'M', 'P'],
-
-  // Pattern 8: Guardian in middle, minion near end
-  ['P', 'P', 'P', 'P', 'G', 'M', 'P', 'P'],
-
-  // Pattern 9: Fast start with early protection
-  ['P', 'G', 'P', 'P', 'P', 'P', 'M', 'P'],
-
-  // Pattern 10: Guardian early, minion mid-game
-  ['P', 'P', 'G', 'P', 'M', 'P', 'P', 'P'],
-
-  // Pattern 11: Three petals, guardian, two petals, minion, last petal
-  ['P', 'P', 'P', 'G', 'P', 'P', 'M', 'P'],
-
-  // Pattern 12: Guardian second, minion sixth
-  ['P', 'G', 'P', 'P', 'P', 'M', 'P', 'P'],
-
-  // Pattern 13: Four petals, guardian, minion, two petals
-  ['P', 'P', 'P', 'P', 'G', 'M', 'P', 'P'],
-
-  // Pattern 14: Early momentum with protection
-  ['P', 'P', 'P', 'G', 'P', 'M', 'P', 'P'],
-
-  // Pattern 15: Guardian first, then petals, minion late
-  ['G', 'P', 'P', 'P', 'P', 'M', 'P', 'P'],
-];
-
-// Track used patterns to avoid repeats
-let usedPatterns = new Set();
-let availablePatterns = [...Array(15).keys()]; // [0, 1, 2, ..., 14]
 
 export default function GameBoard({ country, petalsCollected, hasGuardian, isMuted, onToggleMute, onPetalCollected, onMinionRevealed, onGuardianActivated, onCardTypeChange, onPetalsCollectedUpdate }) {
   const [cards, setCards] = useState([]);
@@ -88,23 +35,12 @@ export default function GameBoard({ country, petalsCollected, hasGuardian, isMut
   }, [country]);
 
   const initializeDeck = () => {
-    // CASINO-STYLE DECK ARRANGEMENT
-    // Selects from 20 pre-determined patterns that hook players with early wins
-
-    // Reset if all patterns have been used
-    if (availablePatterns.length === 0) {
-      availablePatterns = [...Array(15).keys()];
-      usedPatterns.clear();
-    }
-
-    // Randomly select a pattern from available ones
-    const randomIndex = Math.floor(Math.random() * availablePatterns.length);
-    const patternIndex = availablePatterns[randomIndex];
-    const selectedPattern = CARD_PATTERNS[patternIndex];
-
-    // Remove selected pattern from available list
-    availablePatterns.splice(randomIndex, 1);
-    usedPatterns.add(patternIndex);
+    // Each country gets a repeatable arc: discoveries, protection, challenge, finish.
+    const { pattern: selectedPattern, minionIndex, guardianIndex } = getHookedDeckChoices(
+      country.id,
+      minionTypes.length,
+      guardianTypes.length,
+    );
 
     // Create all card objects first
     const petalCards = [];
@@ -120,7 +56,7 @@ export default function GameBoard({ country, petalsCollected, hasGuardian, isMut
 
     // Only create 1 minion and 1 guardian (simplified game)
     const minionCards = [];
-    const minion = minionTypes[Math.floor(Math.random() * minionTypes.length)];
+    const minion = minionTypes[minionIndex];
     minionCards.push({
       id: `minion-0`,
       type: "minion",
@@ -129,7 +65,7 @@ export default function GameBoard({ country, petalsCollected, hasGuardian, isMut
     });
 
     const guardianCards = [];
-    const guardian = guardianTypes[Math.floor(Math.random() * guardianTypes.length)];
+    const guardian = guardianTypes[guardianIndex];
     guardianCards.push({
       id: `guardian-0`,
       type: "guardian",
@@ -139,24 +75,6 @@ export default function GameBoard({ country, petalsCollected, hasGuardian, isMut
 
     // Build deck based on selected pattern
     const deck = [];
-    const availablePetals = [...petalCards];
-    const availableMinions = [...minionCards];
-    const availableGuardians = [...guardianCards];
-
-    // Shuffle each type's array to randomize which specific card is used
-    const shuffle = (array) => {
-      const shuffled = [...array];
-      for (let i = shuffled.length - 1; i > 0; i--) {
-        const j = Math.floor(Math.random() * (i + 1));
-        [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
-      }
-      return shuffled;
-    };
-
-    const shuffledPetals = shuffle(availablePetals);
-    const shuffledMinions = shuffle(availableMinions);
-    const shuffledGuardians = shuffle(availableGuardians);
-
     let petalIndex = 0;
     let minionUsed = false;
     let guardianUsed = false;
@@ -166,19 +84,19 @@ export default function GameBoard({ country, petalsCollected, hasGuardian, isMut
 
       if (cardType === 'P') {
         // Add petal card (cycle through all 6 petals)
-        deck.push(shuffledPetals[petalIndex % PETAL_COUNT]);
+        deck.push(petalCards[petalIndex % PETAL_COUNT]);
         petalIndex++;
       } else if (cardType === 'G' && !guardianUsed) {
         // Add guardian card (only 1 guardian)
-        deck.push(shuffledGuardians[0]);
+        deck.push(guardianCards[0]);
         guardianUsed = true;
       } else if (cardType === 'M' && !minionUsed) {
         // Add minion card (only 1 minion)
-        deck.push(shuffledMinions[0]);
+        deck.push(minionCards[0]);
         minionUsed = true;
       } else {
         // If guardian/minion already used but pattern calls for it, add a petal instead
-        deck.push(shuffledPetals[petalIndex % PETAL_COUNT]);
+        deck.push(petalCards[petalIndex % PETAL_COUNT]);
         petalIndex++;
       }
     }

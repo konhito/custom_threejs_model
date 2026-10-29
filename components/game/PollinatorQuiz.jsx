@@ -4,6 +4,7 @@ import { memo, useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { getFlowerDetail, getFlowerQuiz } from "@/lib/flowerDetailsData";
 import { getCompleteFlowerPath } from "@/lib/gameData";
 import { localizeSpanishSpain } from "@/lib/spanishGamePilot";
+import { buildSpanishFlowerQuiz } from "@/lib/spanishFlowerQuiz";
 import { useTranslation } from "@/lib/useTranslation";
 
 const QUESTION_THEMES = Array.from({ length: 5 }, () => ({ bg: "#fff8e8", accent: "#194638", ring: "rgba(25,70,56,0.12)", border: "#bfd9bd" }));
@@ -24,10 +25,14 @@ export default function PollinatorQuiz({ country, onComplete, onGuideMessage }) 
   const { locale, messages, t } = useTranslation();
   const pilot = messages?.gamePilot?.spain;
   const detail = useMemo(() => locale === "es" && country.id === "SPAIN" && pilot ? localizeSpanishSpain(getFlowerDetail(country.id), pilot) : getFlowerDetail(country.id), [country.id, locale, pilot]);
-  const allQuestions = useMemo(() => locale === "es" && country.id === "SPAIN" && pilot ? pilot.quiz : getFlowerQuiz(country.id), [country.id, locale, pilot]);
+  const allQuestions = useMemo(() => {
+    if (locale !== "es") return getFlowerQuiz(country.id);
+    const spanishQuestions = buildSpanishFlowerQuiz(country.id, messages?.gameGuide?.flowerFacts);
+    return country.id === "SPAIN" && pilot ? [...pilot.quiz, ...spanishQuestions.slice(0, 5)] : spanishQuestions;
+  }, [country.id, locale, messages, pilot]);
   const theme = QUESTION_THEMES;
 
-  const [currentDeck, setCurrentDeck] = useState(0); // 0, 1, or 2
+  const [currentDeck, setCurrentDeck] = useState(0);
   const [currentQ, setCurrentQ] = useState(0);
   const [selectedOption, setSelectedOption] = useState(null);
   const [revealed, setRevealed] = useState(false);
@@ -42,7 +47,7 @@ export default function PollinatorQuiz({ country, onComplete, onGuideMessage }) 
   const soundUtilsRef = useRef(null);
   const soundImportRef = useRef(null);
 
-  // Get questions for current deck (5 questions)
+  // Keep each round approachable; retries continue with the next five facts.
   const startIdx = currentDeck * QUESTIONS_PER_DECK;
   const endIdx = startIdx + QUESTIONS_PER_DECK;
   const questions = useMemo(() => allQuestions.slice(startIdx, endIdx), [allQuestions, startIdx, endIdx]);

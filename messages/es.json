@@ -1736,6 +1736,61 @@
           ],
           "answer": 1,
           "explanation": "Las sequías y la pérdida de hábitat pueden afectar a sus poblaciones silvestres."
+        },
+        {
+          "q": "¿Cuánto suelen medir los tallos del clavel?",
+          "options": [
+            "5 a 10 cm",
+            "40 a 80 cm",
+            "2 a 3 m",
+            "10 a 15 m"
+          ],
+          "answer": 1,
+          "explanation": "Los tallos del clavel suelen medir entre 40 y 80 cm."
+        },
+        {
+          "q": "¿Cómo son a menudo los pétalos del clavel?",
+          "options": [
+            "Doblados como un abanico",
+            "Dentados o festoneados",
+            "Cubiertos de espinas",
+            "Redondos y lisos"
+          ],
+          "answer": 1,
+          "explanation": "Los pétalos del clavel suelen tener un borde dentado o festoneado."
+        },
+        {
+          "q": "¿De qué región es originario el clavel?",
+          "options": [
+            "La cuenca mediterránea",
+            "La selva amazónica",
+            "El Ártico",
+            "El desierto del Sáhara"
+          ],
+          "answer": 0,
+          "explanation": "El clavel es originario de la cuenca mediterránea y prospera en climas cálidos y soleados."
+        },
+        {
+          "q": "¿Cuál es un uso tradicional de los pétalos de clavel?",
+          "options": [
+            "Fabricar vidrio",
+            "Decorar alimentos e infusiones",
+            "Tejer redes de pesca",
+            "Producir tinta"
+          ],
+          "answer": 1,
+          "explanation": "Además de ser una flor ornamental y de corte, los pétalos se han usado en infusiones y como decoración comestible."
+        },
+        {
+          "q": "¿Qué representa con frecuencia el clavel en España?",
+          "options": [
+            "El amor y la pasión",
+            "La navegación",
+            "El invierno",
+            "La minería"
+          ],
+          "answer": 0,
+          "explanation": "En España, el clavel suele representar el amor y la pasión."
         }
       ]
     },
