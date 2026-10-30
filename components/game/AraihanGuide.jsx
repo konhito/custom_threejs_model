@@ -8,9 +8,11 @@ import { getGuideMessage } from '@/lib/gameGuide.mjs';
 import { useGameVoice } from '@/hooks/useGameVoice';
 import styles from './AraihanGuide.module.css';
 
-const AraihanCharacter = dynamic(() => import('./AraihanCharacter'), { ssr: false });
+const loadAraihanCharacter = () => import('./AraihanCharacter');
+const AraihanCharacter = dynamic(loadAraihanCharacter, { ssr: false });
 
-export const preloadAraihanCharacter = () => AraihanCharacter.preload?.();
+// Start the same module request used by the dynamic component as soon as /game mounts.
+export const preloadAraihanCharacter = () => loadAraihanCharacter();
 
 export default function GameCompanion({ gameState, petalsCollected, cardType, cardData, cardEvent, quizMessage, isMuted, onToggleMute, skipInitialNarration, stopInitialNarration }) {
   const { locale, messages } = useTranslation();

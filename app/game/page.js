@@ -29,11 +29,11 @@ import guideAudio from "@/lib/gameGuideAudio.json";
 export default function GamePage() {
   const [mounted, setMounted] = useState(false);
   useEffect(() => { setMounted(true); }, []);
-  useEffect(() => { preloadAraihanCharacter(); }, []);
   const { locale, isLoading: translationsLoading } = useTranslation();
   useEffect(() => {
-    // Keep narration responsive: once the game route is open, preload every
-    // line for the selected language concurrently without delaying gameplay.
+    // Start Araihan's 3D bundle and every narration clip together as soon as
+    // /game mounts, without delaying the playable intro.
+    preloadAraihanCharacter();
     preloadGuideAudio(locale, guideAudio);
   }, [locale]);
   const searchParams = useSearchParams();
