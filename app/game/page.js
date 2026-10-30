@@ -23,13 +23,19 @@ import GlobeAnimation from "@/components/game/GlobeAnimation";
 import VictoryScreen from "@/components/game/VictoryScreen";
 import FlowerDetailsReveal from "@/components/game/FlowerDetailsReveal";
 import PollinatorQuiz from "@/components/game/PollinatorQuiz";
-import { playGuideAudio } from "@/lib/gameSpeech.mjs";
+import { playGuideAudio, preloadGuideAudio } from "@/lib/gameSpeech.mjs";
+import guideAudio from "@/lib/gameGuideAudio.json";
 
 export default function GamePage() {
   const [mounted, setMounted] = useState(false);
   useEffect(() => { setMounted(true); }, []);
   useEffect(() => { preloadAraihanCharacter(); }, []);
   const { locale, isLoading: translationsLoading } = useTranslation();
+  useEffect(() => {
+    // Keep narration responsive: once the game route is open, preload every
+    // line for the selected language concurrently without delaying gameplay.
+    preloadGuideAudio(locale, guideAudio);
+  }, [locale]);
   const searchParams = useSearchParams();
   useEffect(() => {
     const requestedLocale = searchParams?.get("lang");
