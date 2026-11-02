@@ -34,7 +34,25 @@ export default function GameBoard({ country, petalsCollected, hasGuardian, isMut
     initializeDeck();
   }, [country]);
 
-  const initializeDeck = () => {
+  const shuffleDeck = (deck, previousCards = []) => {
+    const previousOrder = previousCards.map((card) => card.id).join("|");
+    let shuffled = [...deck];
+
+    // Keep the learning arc deterministic on first load, but give a reset a
+    // genuinely new visual layout so players cannot rely on remembered slots.
+    for (let attempt = 0; attempt < 8; attempt += 1) {
+      shuffled = [...deck];
+      for (let index = shuffled.length - 1; index > 0; index -= 1) {
+        const swapIndex = Math.floor(Math.random() * (index + 1));
+        [shuffled[index], shuffled[swapIndex]] = [shuffled[swapIndex], shuffled[index]];
+      }
+      if (shuffled.map((card) => card.id).join("|") !== previousOrder) break;
+    }
+
+    return shuffled;
+  };
+
+  const initializeDeck = ({ shuffle = false } = {}) => {
     // Each country gets a repeatable arc: discoveries, protection, challenge, finish.
     const { pattern: selectedPattern, minionIndex, guardianIndex } = getHookedDeckChoices(
       country.id,
@@ -112,7 +130,7 @@ export default function GameBoard({ country, petalsCollected, hasGuardian, isMut
       }
     }
 
-    setCards(deck);
+    setCards(shuffle ? shuffleDeck(deck, cards) : deck);
     setFlippedCards(new Set());
     setActiveGuardian(null);
     setCollectedPetals([]);
@@ -171,7 +189,7 @@ export default function GameBoard({ country, petalsCollected, hasGuardian, isMut
 
         // Wait for message to finish typing + 2 seconds
         await new Promise((resolve) => setTimeout(resolve, totalWait));
-        initializeDeck();
+        initializeDeck({ shuffle: true });
         setLastCardType(null);
         setLastRevealedCard(null);
       } else {
