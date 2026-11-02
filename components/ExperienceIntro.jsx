@@ -4,6 +4,7 @@ import dynamic from "next/dynamic";
 import { useCallback, useEffect, useRef, useState } from "react";
 import Snowfall from "react-snowfall";
 import Navigation from "./Navigation";
+import PollinatorConference from "./PollinatorConference";
 import ImageGallery from "./ImageGallery";
 import { BentoDemo } from "./BentoDemo";
 import CurvedLoop from "./CurvedLoop";
@@ -93,6 +94,7 @@ export default function ExperienceIntro() {
 
       <div className="relative min-h-screen bg-white">
         <main role="main" aria-label={translationsLoading ? undefined : t("home.experienceAriaLabel")} className="home-experience relative">
+          <PollinatorConference />
           <section ref={globeSectionRef} id="globe-section" className="home-archive-section relative w-full py-20 md:py-28">
             <div className="min-h-[70vh] flex items-center justify-center">
               <div className="relative w-[92%] max-w-[1320px] h-[78vh] max-h-[820px] overflow-hidden rounded-[14px] bg-[#eaf0e9]">

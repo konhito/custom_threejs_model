@@ -1,0 +1,50 @@
+{
+  "en": {
+    "date": "5–6 November 2026 · FAO, Rome",
+    "title": "FAO Global Pollinator Conference",
+    "description": "Follow the conference online: direct links to all four webcast sessions.",
+    "timezone": "Start times are in Rome time (CET, UTC+1).",
+    "sessions": ["5 Nov · Morning", "5 Nov · Afternoon", "6 Nov · Morning", "6 Nov · Afternoon"],
+    "more": "Official conference information"
+  },
+  "es": {
+    "date": "5–6 de noviembre de 2026 · FAO, Roma",
+    "title": "Conferencia Mundial sobre los Polinizadores de la FAO",
+    "description": "Sigue la conferencia por internet: enlaces directos a las cuatro sesiones en directo.",
+    "timezone": "Las horas de inicio corresponden a Roma (CET, UTC+1).",
+    "sessions": ["5 nov · Mañana", "5 nov · Tarde", "6 nov · Mañana", "6 nov · Tarde"],
+    "more": "Información oficial de la conferencia"
+  },
+  "fr": {
+    "date": "5–6 novembre 2026 · FAO, Rome",
+    "title": "Conférence mondiale de la FAO sur les pollinisateurs",
+    "description": "Suivez la conférence en ligne : liens directs vers les quatre sessions diffusées en direct.",
+    "timezone": "Les horaires de début sont indiqués à l’heure de Rome (CET, UTC+1).",
+    "sessions": ["5 nov. · Matin", "5 nov. · Après-midi", "6 nov. · Matin", "6 nov. · Après-midi"],
+    "more": "Informations officielles sur la conférence"
+  },
+  "de": {
+    "date": "5.–6. November 2026 · FAO, Rom",
+    "title": "Globale Bestäuberkonferenz der FAO",
+    "description": "Verfolgen Sie die Konferenz online: direkte Links zu allen vier Liveübertragungen.",
+    "timezone": "Die Startzeiten gelten für Rom (MEZ, UTC+1).",
+    "sessions": ["5. Nov. · Vormittag", "5. Nov. · Nachmittag", "6. Nov. · Vormittag", "6. Nov. · Nachmittag"],
+    "more": "Offizielle Informationen zur Konferenz"
+  },
+  "it": {
+    "date": "5–6 novembre 2026 · FAO, Roma",
+    "title": "Conferenza mondiale della FAO sugli impollinatori",
+    "description": "Segui la conferenza online: collegamenti diretti alle quattro sessioni in diretta.",
+    "timezone": "Gli orari di inizio sono espressi nell’ora di Roma (CET, UTC+1).",
+    "sessions": ["5 nov · Mattina", "5 nov · Pomeriggio", "6 nov · Mattina", "6 nov · Pomeriggio"],
+    "more": "Informazioni ufficiali sulla conferenza"
+  },
+  "zh": {
+    "date": "2026年11月5–6日 · 粮农组织，罗马",
+    "title": "粮农组织全球传粉者大会",
+    "description": "在线观看大会：直接访问全部四场会议的网络直播。",
+    "timezone": "开始时间均为罗马时间（CET，UTC+1）。",
+    "sessions": ["11月5日 · 上午", "11月5日 · 下午", "11月6日 · 上午", "11月6日 · 下午"],
+    "more": "大会官方信息"
+  }
+}
