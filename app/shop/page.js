@@ -14,7 +14,7 @@ import {
   Zap,
   Shield,
 } from "lucide-react";
-import { productsAPI, cartStorage, formatCurrency } from "../../lib/api";
+import { chaptersAPI, productsAPI, cartStorage, formatCurrency } from "../../lib/api";
 import {
   autoDetectCurrency,
   getCurrencySymbol,
@@ -31,6 +31,7 @@ import { useTranslation } from "../../lib/useTranslation";
 export default function ShopPage() {
   const { t, isLoading: translationsLoading } = useTranslation();
   const [products, setProducts] = useState([]);
+  const [readingLanguages, setReadingLanguages] = useState(["es"]);
   const [loading, setLoading] = useState(true);
   const [currency, setCurrency] = useState("eur");
   const [cart, setCart] = useState([]);
@@ -44,6 +45,7 @@ export default function ShopPage() {
   useEffect(() => {
     initializeCurrency();
     loadProducts();
+    chaptersAPI.getLanguages().then(({ data }) => setReadingLanguages(data)).catch(() => {});
     setCart(cartStorage.get());
   }, []);
 
@@ -303,6 +305,7 @@ export default function ShopPage() {
                     currency={currency}
                     formatCurrency={formatCurrency}
                     onAddToCart={handleAddToCart}
+                    readingLanguages={product.sku === "NAH_BOOK_1" ? readingLanguages : undefined}
                   />
                 );
               }

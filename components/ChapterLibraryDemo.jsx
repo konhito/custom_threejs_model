@@ -74,10 +74,19 @@ function ChapterPayment({ chapter, onPaid, onCancel }) {
 }
 
 export default function ChapterLibraryDemo() {
+  const [language, setLanguage] = useState("es");
+  const [languages, setLanguages] = useState(["es"]);
   const [user, setUser] = useState(null); const [chapters, setChapters] = useState([]); const [active, setActive] = useState(null); const [pdfUrl, setPdfUrl] = useState("");
   const [mode, setMode] = useState("login"); const [busy, setBusy] = useState(true); const [error, setError] = useState(""); const [checkout, setCheckout] = useState(null);
   async function load() { setBusy(true); try { const me = await customerAuthAPI.me(); setUser(me.customer || me.user || me.data?.user || me.data || me); setChapters(chapterList(await chaptersAPI.getLibrary())); } catch { setUser(null); setChapters(chapterList(await chaptersAPI.getAll())); } finally { setBusy(false); } }
   useEffect(() => { load().catch((requestError) => setError(requestError.message)); }, []);
+  useEffect(() => {
+    const requested = new URLSearchParams(window.location.search).get("lang");
+    chaptersAPI.getLanguages().then(({ data }) => {
+      setLanguages(data);
+      if (data.includes(requested)) setLanguage(requested);
+    }).catch(() => {});
+  }, []);
   useEffect(() => () => { if (pdfUrl) URL.revokeObjectURL(pdfUrl); }, [pdfUrl]);
   const chapterFor = (number) => chapters.find((chapter) => chapterNumber(chapter) === number);
   const nextChapter = chapters.find((chapter) => chapterNumber(chapter) > 3 && !isPurchased(chapter));
@@ -87,7 +96,16 @@ export default function ChapterLibraryDemo() {
     const chapter = chapterFor(cell.chapter); const allowed = cell.chapter <= 3 || (user && isPurchased(chapter || {}));
     if (!allowed) { if (!user) { setError("Sign in first to purchase and keep your chapters unlocked."); return; } if (chapter?.available_to_purchase || chapters.filter((item) => chapterNumber(item) > 3 && !isPurchased(item))[0] === chapter) { purchase(chapter); return; } setError("Read the previous chapter before unlocking this petal."); return; }
     setBusy(true); setError("");
-    try { const result = cell.chapter <= 3 ? await chaptersAPI.getFreeByNumber(cell.chapter) : await chaptersAPI.getByNumber(cell.chapter); const detail = result.chapter || result.data || result; setActive(detail); if (detail.has_pdf) setPdfUrl(URL.createObjectURL(await (cell.chapter <= 3 ? chaptersAPI.getFreeFile(cell.chapter) : chaptersAPI.getFile(cell.chapter)))); } catch (requestError) { setError(requestError.message); } finally { setBusy(false); }
+    try {
+      const free = cell.chapter <= 3;
+      const result = await (free ? chaptersAPI.getFreeByNumber(cell.chapter) : chaptersAPI.getByNumber(cell.chapter));
+      const detail = result.chapter || result.data || result;
+      if (detail.has_pdf) {
+        const file = await (free ? chaptersAPI.getFreeFile(cell.chapter, language) : chaptersAPI.getFile(cell.chapter, language));
+        setPdfUrl(URL.createObjectURL(file));
+      }
+      setActive(detail);
+    } catch (requestError) { setError(requestError.message); } finally { setBusy(false); }
   }
   async function authenticate(event) { event.preventDefault(); const form = new FormData(event.currentTarget); setBusy(true); setError(""); try { if (mode === "register") await customerAuthAPI.register({ name: form.get("name"), email: form.get("email"), password: form.get("password") }); else await customerAuthAPI.login(form.get("email"), form.get("password")); await load(); } catch (requestError) { setError(requestError.message); setBusy(false); } }
   async function logout() { await customerAuthAPI.logout(); setUser(null); await load(); }
@@ -96,6 +114,16 @@ export default function ChapterLibraryDemo() {
   const unlocked = (number) => number <= 3 || Boolean(user && isPurchased(chapterFor(number) || {}));
   if (active) return <Reader active={active} pdfUrl={pdfUrl} onClose={() => { setActive(null); setPdfUrl(""); }}/>
   return <main className={`${styles.library} ${user ? styles.signedIn : ""} min-h-screen px-4 py-10 text-stone-900 sm:px-8`}>
+    {languages.length > 1 && (
+      <div className="mx-auto mb-5 flex max-w-6xl justify-end">
+        <label className="flex items-center gap-3 text-sm font-semibold">
+          Reading language
+          <select value={language} disabled={busy} onChange={(event) => setLanguage(event.target.value)} className="rounded-lg border border-stone-300 bg-white px-3 py-2">
+            {languages.map((code) => <option key={code} value={code} lang={code}>{{ es: "Español", en: "English", de: "Deutsch" }[code]}</option>)}
+          </select>
+        </label>
+      </div>
+    )}
     <div className={`mx-auto w-full ${user ? "max-w-[78rem]" : "max-w-6xl"}`}><header className="border-b border-stone-200 pb-10"><div className="flex flex-wrap items-start justify-between gap-5"><div><Link href="/shop" className="text-sm font-semibold text-amber-700 hover:text-amber-800">← Return to shop</Link><p className="mt-8 text-xs font-semibold uppercase tracking-[.25em] text-stone-400">AquaMundi · Universo Nahiara</p><h1 className="mt-3 text-5xl font-bold leading-[.95] tracking-tight text-stone-900 sm:text-7xl" style={{ fontFamily: '"Cormorant Garamond", serif' }}>Stories that<br/><span className="font-normal italic">keep blooming</span></h1><p className="mt-5 max-w-2xl text-base leading-relaxed text-stone-500">Tomo I · Read chapters 1 to 3 free, then unlock one chapter at a time. The printed book is purchased separately.</p></div>{user ? <div className="rounded-xl border border-stone-200 bg-stone-50 px-4 py-3 text-right text-sm"><p>{user.name || user.email}</p><button onClick={logout} className="mt-2 inline-flex items-center gap-2 font-semibold text-amber-700"><LogOut size={15}/> Sign out</button></div> : <Link href="#library-login" className="rounded-full bg-stone-900 px-5 py-3 text-sm font-bold text-white hover:bg-stone-800">Sign in to unlock chapters</Link>}</div><p className="mt-8 text-sm text-stone-500">Digital ISBN: <span className="font-semibold text-stone-700">978-84-09-79252-8</span></p></header>
       {(!user || nextChapter) && <section className="flex flex-wrap items-center justify-between gap-4 rounded-2xl border border-amber-200 bg-amber-50 px-5 py-4 text-stone-900"><div><p className="font-semibold">{user ? `Next to unlock: Chapter ${chapterNumber(nextChapter)}` : "Your reading path starts free"}</p><p className="mt-1 text-sm text-stone-600">{user ? `${nextChapter.title || "Continue the story"}${chapterPrice ? ` · ${chapterPrice}` : ""}` : "Read chapters 1 to 3, then sign in to unlock the next chapter."}</p></div>{user ? <button onClick={() => purchase(nextChapter)} disabled={busy || !nextChapter.available_to_purchase} className="rounded-xl bg-stone-900 px-4 py-3 text-sm font-bold text-white hover:bg-stone-800 disabled:cursor-not-allowed disabled:opacity-50">{nextChapter.available_to_purchase ? `Unlock Chapter ${chapterNumber(nextChapter)}${chapterPrice ? ` · ${chapterPrice}` : ""}` : "Read the previous chapter first"}</button> : <Link href="#library-login" className="rounded-xl bg-stone-900 px-4 py-3 text-sm font-bold text-white hover:bg-stone-800">Create reader account</Link>}</section>}
       {!user && <a href={customerGoogleAuthUrl} className="mt-6 inline-flex items-center gap-3 rounded-xl border border-stone-300 bg-white px-4 py-3 text-sm font-semibold text-stone-800 transition hover:bg-stone-50"><span className="grid h-5 w-5 place-items-center rounded-full bg-white text-xs font-bold text-[#4285f4]">G</span>Continue with Google</a>}

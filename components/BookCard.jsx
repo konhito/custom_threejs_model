@@ -12,7 +12,8 @@ export default function BookCard({
   price,
   currency,
   formatCurrency,
-  onAddToCart
+  onAddToCart,
+  readingLanguages = [],
 }) {
   const { t, isLoading } = useTranslation();
   const [isHovered, setIsHovered] = useState(false);
@@ -155,6 +156,15 @@ export default function BookCard({
             )}
 
             {isBook && <Link href="/library" className="flex w-full items-center justify-between rounded-xl border border-amber-300 bg-amber-50 px-4 py-3 text-sm font-semibold text-amber-950 transition hover:bg-amber-100"><span className="flex items-center gap-2"><BookOpen className="w-4 h-4"/>{isLoading ? "" : t("shopPage.readDigitally")}</span><span className="text-right text-xs leading-4">{isLoading ? "" : t("shopPage.firstThreeFree")}<br/>{isLoading ? "" : t("shopPage.unlockChapters")}</span></Link>}
+            {readingLanguages.length > 1 && (
+              <div className="flex flex-wrap gap-2" aria-label="Reading language">
+                {readingLanguages.map((code) => (
+                  <Link key={code} href={`/library?lang=${code}`} lang={code} className="rounded-lg border border-stone-300 px-3 py-2 text-sm font-medium text-stone-800 hover:bg-amber-50">
+                    {{ es: "Español", en: "English", de: "Deutsch" }[code]}
+                  </Link>
+                ))}
+              </div>
+            )}
           </div>
         </div>
       </div>
