@@ -1,7 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useRef, useState } from 'react';
-import { playGuideAudio, speakGuide } from '@/lib/gameSpeech.mjs';
+import { GUIDE_SPEECH_EVENT, speakGuide } from '@/lib/gameSpeech.mjs';
 
 export function useGameVoice({ message, locale, enabled, isMuted, repeat, skipInitialNarration = false, stopInitialNarration }) {
   const [status, setStatus] = useState('ready');
@@ -21,9 +21,10 @@ export function useGameVoice({ message, locale, enabled, isMuted, repeat, skipIn
       shouldSkipInitialNarration.current = false;
       return;
     }
-    if (directMessage.current === message) {
+    if (directMessage.current) {
+      const alreadySpoken = directMessage.current === message;
       directMessage.current = null;
-      return;
+      if (alreadySpoken) return;
     }
     narrationStop.current?.();
     stopInitialNarration?.();
@@ -36,6 +37,29 @@ export function useGameVoice({ message, locale, enabled, isMuted, repeat, skipIn
     });
     return () => { active = false; stop(); };
   }, [message, locale, enabled, isMuted, repeat, voiceVersion, stopInitialNarration]);
+  const speakImmediately = useCallback((text, audioSrc, requestedLocale = locale) => {
+    narrationStop.current?.();
+    stopInitialNarration?.();
+    directMessage.current = text;
+    narrationStop.current = speakGuide({
+      synthesis: window.speechSynthesis,
+      Utterance: window.SpeechSynthesisUtterance,
+      Audio: window.Audio,
+      audioSrc,
+      text,
+      locale: requestedLocale,
+      onStatus: setStatus,
+    });
+  }, [locale, stopInitialNarration]);
+  useEffect(() => {
+    const onRequestedSpeech = event => {
+      const { text, audioSrc, locale: requestedLocale } = event.detail || {};
+      if (!enabled || isMuted || typeof text !== 'string' || !text.trim()) return;
+      speakImmediately(text, audioSrc, requestedLocale || locale);
+    };
+    window.addEventListener(GUIDE_SPEECH_EVENT, onRequestedSpeech);
+    return () => window.removeEventListener(GUIDE_SPEECH_EVENT, onRequestedSpeech);
+  }, [enabled, isMuted, locale, speakImmediately]);
   useEffect(() => {
     let active = true;
     import('@/lib/soundUtils').then(({ default: sound }) => {
@@ -45,12 +69,5 @@ export function useGameVoice({ message, locale, enabled, isMuted, repeat, skipIn
     });
     return () => { active = false; };
   }, [enabled, status, isMuted]);
-  const speakImmediately = useCallback((text, audioSrc) => {
-    narrationStop.current?.();
-    stopInitialNarration?.();
-    directMessage.current = text;
-    const narration = playGuideAudio({ Audio: window.Audio, audioSrc, onStatus: setStatus });
-    narrationStop.current = narration.stop;
-  }, [stopInitialNarration]);
   return { status: enabled && !isMuted ? status : 'ready', speakImmediately };
 }

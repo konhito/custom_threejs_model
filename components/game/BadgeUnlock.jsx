@@ -1,41 +1,41 @@
 "use client";
 
 import React, { useEffect, useId, useRef, useState } from "react";
-import { Trophy, Star, Zap, Target, X } from "lucide-react";
+import { Star, X } from "lucide-react";
 import { useTranslation } from "@/lib/useTranslation";
 
 const BADGE_TYPES = {
   firstFlip: {
     id: "firstFlip",
     name: "First Discovery",
-    icon: Star,
+    imagePosition: "0% 0%",
     color: "#3b82f6",
     description: "Flipped your first card"
   },
   explorer: {
     id: "explorer",
     name: "Explorer",
-    icon: Target,
+    imagePosition: "100% 0%",
     color: "#8b5cf6",
     description: "Revealed 4 parameters"
   },
   botanist: {
     id: "botanist",
     name: "Master Botanist",
-    icon: Trophy,
+    imagePosition: "0% 100%",
     color: "#fbbf24",
     description: "Unlocked all 8 parameters"
   },
   speedReader: {
     id: "speedReader",
     name: "Speed Reader",
-    icon: Zap,
+    imagePosition: "100% 100%",
     color: "#10b981",
     description: "Revealed all cards in under 30 seconds"
   }
 };
 
-export default function BadgeUnlock({ badge, onClose, onGuideMessage }) {
+export default function BadgeUnlock({ badge, onClose }) {
   const { t } = useTranslation();
   const titleId = useId();
   const dialogRef = useRef(null);
@@ -48,11 +48,6 @@ export default function BadgeUnlock({ badge, onClose, onGuideMessage }) {
   const localized = t(`gamePilot.badges.${badge}`);
   const [name, description] = Array.isArray(localized) ? localized : [badgeData?.name, badgeData?.description];
   const unlockLabel = t("gamePilot.ui.badgeUnlocked");
-
-  useEffect(() => {
-    if (badgeData) onGuideMessage(`${unlockLabel} ${name}. ${description}.`);
-  }, [badgeData, unlockLabel, name, description, onGuideMessage]);
-
   useEffect(() => {
     if (badge && dialogRef.current) {
       const dialog = dialogRef.current;
@@ -78,8 +73,6 @@ export default function BadgeUnlock({ badge, onClose, onGuideMessage }) {
 
   if (!badge || !BADGE_TYPES[badge]) return null;
 
-  const IconComponent = badgeData.icon;
-  
   const handleClose = () => {
     if (closeTimer.current !== null) return;
     setIsVisible(false);
@@ -155,21 +148,18 @@ export default function BadgeUnlock({ badge, onClose, onGuideMessage }) {
         <div className="text-center">
           {/* Badge icon */}
           <div className="mb-4 relative inline-block">
-            <div
-              className="w-24 h-24 rounded-full flex items-center justify-center"
+            <span
+              aria-hidden="true"
+              className="block h-32 w-32"
               style={{
-                background: `linear-gradient(135deg, ${badgeData.color}30, ${badgeData.color}10)`,
-                border: `3px solid ${badgeData.color}`,
-                boxShadow: `0 0 30px ${badgeData.color}60, inset 0 0 20px ${badgeData.color}20`,
-                animation: "float-badge 3s ease-in-out infinite"
+                backgroundImage: "url('/game/achievement-badges.png')",
+                backgroundSize: "200% 200%",
+                backgroundPosition: badgeData.imagePosition,
+                backgroundRepeat: "no-repeat",
+                filter: `drop-shadow(0 8px 12px ${badgeData.color}70)`,
+                animation: "float-badge 3s ease-in-out infinite",
               }}
-            >
-              <IconComponent 
-                className="w-12 h-12" 
-                style={{ color: badgeData.color }}
-                strokeWidth={2}
-              />
-            </div>
+            />
             
             {/* Sparkle effects */}
             <div className="absolute -top-2 -right-2">

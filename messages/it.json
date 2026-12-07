@@ -1654,7 +1654,12 @@
       "notRestored": "Not yet restored",
       "gardenProgress": "Garden Progress",
       "locked": "Locked",
-      "badgeUnlocked": "Distintivo sbloccato!"
+      "badgeUnlocked": "Distintivo sbloccato!",
+      "achievementsTitle": "I successi del tuo giardino",
+      "achievementsIntro": "Ogni scoperta segna il tuo cammino come custode dei fiori.",
+      "achievementsCount": "{count} distintivi ottenuti su 4",
+      "badgeEarned": "Ottenuto",
+      "badgeLocked": "Non ancora ottenuto"
     }
   },
   "cookieConsent": {

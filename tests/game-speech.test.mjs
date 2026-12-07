@@ -24,7 +24,15 @@ test('narration uses the requested language and responds to playback', () => {
   assert.equal(statuses.at(-1),'ready');
 });
 
-test('missing Spanish voice never silently falls back to English', () => {
+test('a late-loading voice list still speaks with the requested language', () => {
+  const {synthesis,statuses,options}=fixture([]);
+  speakGuide(options);
+  assert.equal(synthesis.utterance.lang,'es');
+  assert.equal(synthesis.utterance.voice,undefined);
+  assert.equal(statuses.at(-1),'ready');
+});
+
+test('a populated voice list without the requested language never falls back to English', () => {
   const {synthesis,statuses,options}=fixture([{lang:'en-US'}]);
   speakGuide(options);
   assert.equal(statuses.at(-1),'unavailable');

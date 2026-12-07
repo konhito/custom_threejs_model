@@ -1425,7 +1425,12 @@
       "notRestored": "Not yet restored",
       "gardenProgress": "Garden Progress",
       "locked": "Locked",
-      "badgeUnlocked": "徽章已解锁！"
+      "badgeUnlocked": "徽章已解锁！",
+      "achievementsTitle": "花园成就",
+      "achievementsIntro": "每一次发现，都是你守护花朵旅程中的印记。",
+      "achievementsCount": "已获得 {count}/4 枚徽章",
+      "badgeEarned": "已获得",
+      "badgeLocked": "尚未获得"
     }
   },
   "cookieConsent": {

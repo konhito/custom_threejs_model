@@ -1437,7 +1437,12 @@
       "notRestored": "Not yet restored",
       "gardenProgress": "Garden Progress",
       "locked": "Locked",
-      "badgeUnlocked": "Badge débloqué !"
+      "badgeUnlocked": "Badge débloqué !",
+      "achievementsTitle": "Les réussites de ton jardin",
+      "achievementsIntro": "Chaque découverte marque ton chemin de gardien des fleurs.",
+      "achievementsCount": "{count} badge(s) obtenu(s) sur 4",
+      "badgeEarned": "Obtenu",
+      "badgeLocked": "Pas encore obtenu"
     }
   },
   "cookieConsent": {

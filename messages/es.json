@@ -1636,7 +1636,12 @@
       "notRestored": "Aún no restaurada",
       "gardenProgress": "Progreso del jardín",
       "locked": "Bloqueada",
-      "badgeUnlocked": "¡Insignia desbloqueada!"
+      "badgeUnlocked": "¡Insignia desbloqueada!",
+      "achievementsTitle": "Logros de tu jardín",
+      "achievementsIntro": "Cada descubrimiento deja una huella en tu camino como guardián de las flores.",
+      "achievementsCount": "{count} de 4 insignias obtenidas",
+      "badgeEarned": "Obtenida",
+      "badgeLocked": "Aún no obtenida"
     },
     "spain": {
       "flowerName": "Clavel",

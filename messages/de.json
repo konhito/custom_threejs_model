@@ -1418,7 +1418,12 @@
       "notRestored": "Not yet restored",
       "gardenProgress": "Garden Progress",
       "locked": "Locked",
-      "badgeUnlocked": "Abzeichen freigeschaltet!"
+      "badgeUnlocked": "Abzeichen freigeschaltet!",
+      "achievementsTitle": "Deine Gartenerfolge",
+      "achievementsIntro": "Jede Entdeckung begleitet dich auf deinem Weg als Hüter der Blumen.",
+      "achievementsCount": "{count} von 4 Abzeichen verdient",
+      "badgeEarned": "Erhalten",
+      "badgeLocked": "Noch nicht erhalten"
     }
   },
   "cookieConsent": {

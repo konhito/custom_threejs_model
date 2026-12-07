@@ -1,0 +1,136 @@
+.section {
+  margin: 0 auto 2rem;
+  padding: clamp(1rem, 4vw, 2rem);
+  border: 1px solid #bfd3ad;
+  border-radius: 1rem;
+  background: linear-gradient(145deg, #f7faef, #e8f0dd);
+  color: #194638;
+}
+
+.heading {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.heading h2 {
+  margin: 0;
+  font-family: "Fredoka One", "Trebuchet MS", sans-serif;
+  font-size: clamp(1.5rem, 4vw, 2rem);
+  line-height: 1.1;
+  text-wrap: balance;
+}
+
+.heading p {
+  max-width: 42rem;
+  margin: 0.5rem 0 0;
+  line-height: 1.5;
+}
+
+.count {
+  flex: none;
+  border-radius: 999px;
+  background: #194638;
+  padding: 0.55rem 0.85rem;
+  color: white;
+  font-size: 0.875rem;
+  font-weight: 700;
+}
+
+.hint {
+  margin: 1.25rem 0 0.75rem;
+  color: #315f4e;
+  font-size: 0.9rem;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 9rem), 1fr));
+  gap: 0.75rem;
+}
+
+.badge {
+  display: flex;
+  min-width: 0;
+  min-height: 12rem;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 0.45rem;
+  border: 1px solid #c8d8bd;
+  border-radius: 0.875rem;
+  background: #fffef8;
+  padding: 0.9rem 0.7rem;
+  color: #194638;
+  text-align: center;
+  transition: border-color 180ms ease, background-color 180ms ease;
+}
+
+.earned {
+  border-color: #8aad75;
+  animation: earned-in 420ms ease-out both;
+}
+
+.medal {
+  display: block;
+  width: clamp(4.5rem, 18vw, 6.5rem);
+  aspect-ratio: 1;
+  flex: none;
+  background-image: url("/game/achievement-badges.png");
+  background-repeat: no-repeat;
+  background-size: 200% 200%;
+  filter: drop-shadow(0 4px 3px rgb(29 58 39 / 22%));
+  transition: filter 180ms ease;
+}
+
+.first { background-position: 0 0; }
+.explorer { background-position: 100% 0; }
+.botanist { background-position: 0 100%; }
+.speedReader { background-position: 100% 100%; }
+
+.locked .medal {
+  filter: grayscale(1) brightness(0.82) drop-shadow(0 2px 2px rgb(29 58 39 / 15%));
+}
+
+.badgeName {
+  overflow-wrap: anywhere;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.description {
+  flex: 1;
+  color: #385c4d;
+  font-size: 0.8rem;
+  line-height: 1.4;
+  text-wrap: pretty;
+}
+
+.status {
+  display: inline-flex;
+  min-height: 1.8rem;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+  color: #315f4e;
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+@keyframes earned-in {
+  from { opacity: 0.65; transform: scale(0.96); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .medal {
+    transition: none;
+  }
+
+  .badge:hover,
+  .earned {
+    animation: none;
+    transform: none;
+  }
+}

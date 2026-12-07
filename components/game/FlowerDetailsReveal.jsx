@@ -5,6 +5,7 @@ import { getCompleteFlowerPath } from "@/lib/gameData";
 import { getFlowerDetail } from "@/lib/flowerDetailsData";
 import { localizeSpanishSpain } from "@/lib/spanishGamePilot";
 import { useTranslation } from "@/lib/useTranslation";
+import { requestGuideSpeech } from "@/lib/gameSpeech.mjs";
 import { Leaf, Mountain, ScrollText, Building2, Shield, Bug, Heart, Sprout, Eye, Hand, Share2, X } from "lucide-react";
 import BadgeUnlock from "./BadgeUnlock";
 import ConfettiCanvas from "./ConfettiCanvas";
@@ -174,6 +175,11 @@ export default function FlowerDetailsReveal({ country, onComplete, onGuideMessag
     playClick();
     const newFlippedIndex = flippedIndex === index ? null : index;
     setFlippedIndex(newFlippedIndex);
+
+    if (newFlippedIndex !== null) {
+      const fact = params[index];
+      requestGuideSpeech({ text: `${fact.label}. ${fact.value}`, locale });
+    }
     
     // Trigger particle effect
     if (newFlippedIndex !== null && event) {
@@ -473,10 +479,13 @@ export default function FlowerDetailsReveal({ country, onComplete, onGuideMessag
             const IconComponent = iconMap[param.key];
 
             return (
-              <div
+              <button
                 key={param.key}
                 ref={el => cardRefs.current[i] = el}
-                className="cursor-pointer select-none relative"
+                type="button"
+                disabled={!isVisible}
+                aria-pressed={isFlipped}
+                className="relative w-full touch-manipulation select-none appearance-none border-0 bg-transparent p-0 text-left text-inherit [-webkit-tap-highlight-color:transparent] disabled:cursor-default focus-visible:outline focus-visible:outline-4 focus-visible:outline-amber-500"
                 style={{
                   opacity: isVisible ? 1 : 0,
                   transform: isVisible ? "translateY(0) scale(1)" : "translateY(30px) scale(0.9)",
@@ -485,6 +494,7 @@ export default function FlowerDetailsReveal({ country, onComplete, onGuideMessag
                   outline: focusedCardIndex === i ? "3px solid rgba(251,191,36,0.6)" : "none",
                   outlineOffset: "4px",
                   borderRadius: "1rem",
+                  WebkitTapHighlightColor: "transparent",
                 }}
                 onClick={(e) => handleCardFlip(i, e)}
                 onKeyDown={(e) => handleCardKeyDown(i, e)}
@@ -494,9 +504,7 @@ export default function FlowerDetailsReveal({ country, onComplete, onGuideMessag
                 }}
                 onMouseEnter={() => setHoveredCard(i)}
                 onMouseLeave={() => setHoveredCard(null)}
-                role="button"
                 aria-label={t("gamePilot.ui.factAria", { label: param.label, action: t(`gamePilot.ui.${isFlipped ? "close" : "reveal"}`) })}
-                tabIndex={0}
               >
                 {/* Gesture Hint - Only on first card, first visit */}
                 {showGestureHint && i === 0 && (
@@ -580,7 +588,7 @@ export default function FlowerDetailsReveal({ country, onComplete, onGuideMessag
                     <div className="text-amber-600 text-xs md:text-sm text-center mt-3 flex-shrink-0 font-medium">{t("gamePilot.ui.tapClose")}</div>
                   </div>
                 </div>
-              </div>
+              </button>
             );
           })}
         </div>
@@ -694,7 +702,6 @@ export default function FlowerDetailsReveal({ country, onComplete, onGuideMessag
       <BadgeUnlock 
         key={currentBadge}
         badge={currentBadge}
-        onGuideMessage={onGuideMessage}
         onClose={() => setBadgeQueue(queue => queue.slice(1))}
       />
       

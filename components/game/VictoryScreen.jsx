@@ -1,6 +1,7 @@
 "use client";
 
 import WorldMapGarden from "@/components/game/WorldMapGarden";
+import AchievementGallery from "@/components/game/AchievementGallery";
 import { useTranslation } from "@/lib/useTranslation";
 
 export default function VictoryScreen({ selectedCountry, completedFlowers, onRestart, onShare, isSharing }) {
@@ -19,6 +20,7 @@ export default function VictoryScreen({ selectedCountry, completedFlowers, onRes
           <div><h2 className="text-xl font-bold">{t('gameExperience.recap')}</h2><ul className="mt-3 list-disc space-y-2 pl-5">{facts.slice(0,2).map(fact => <li key={fact}>{fact}</li>)}</ul></div>
           <div><h2 className="text-xl font-bold">{t('gameExperience.actionTitle')}</h2><p className="mt-3 leading-relaxed">{t('gameExperience.action')}</p></div>
         </section>
+        <AchievementGallery />
         <div className="relative z-10 overflow-visible rounded-[2rem] border-2 border-[#c8ddba] bg-white p-3 shadow-[0_8px_0_#d7e5c5] sm:p-6">
           <WorldMapGarden completedFlowers={completedFlowers} currentFlower={selectedCountry} />
         </div>
