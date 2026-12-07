@@ -36,9 +36,9 @@ test('invalid petals do not advance progress and a reset requires six new petals
   assert.equal(hasAllPetals(collectPetal(petals,6).length),true);
 });
 
-test('Spanish replay stays in the translated pilot; English chooses another flower', () => {
-  const countries = [{id:'SPAIN'},{id:'PERU'},{id:'GERMANY'}];
-  assert.equal(replayCountry(countries,'SPAIN','es').id,'SPAIN');
-  assert.equal(replayCountry(countries,'PERU','es').id,'SPAIN');
-  assert.equal(replayCountry(countries,'SPAIN','en',()=>0).id,'PERU');
+test('replay chooses a different flower and prioritizes undiscovered flowers', () => {
+  const countries = [{ id: 'SPAIN' }, { id: 'PERU' }, { id: 'GERMANY' }];
+  assert.equal(replayCountry(countries, 'SPAIN', ['SPAIN', 'PERU'], () => 0).id, 'GERMANY');
+  assert.equal(replayCountry(countries, 'SPAIN', ['SPAIN', 'PERU', 'GERMANY'], () => 0).id, 'PERU');
+  assert.equal(replayCountry(countries.slice(0, 1), 'SPAIN', ['SPAIN'], () => 0).id, 'SPAIN');
 });

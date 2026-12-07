@@ -2,7 +2,7 @@
 import { useState, useCallback, useRef } from "react";
 import { collectPetal, replayCountry } from "@/lib/gameRules.mjs";
 
-export function useGameHandlers({ selectedCountry, setSelectedCountry, hasGuardian, setHasGuardian, setPetalsCollected, setCollectedPetals, setGameState, setShowIntro, addCompletedFlower, countriesData, locale }) {
+export function useGameHandlers({ selectedCountry, setSelectedCountry, hasGuardian, setHasGuardian, setPetalsCollected, setCollectedPetals, setGameState, setShowIntro, addCompletedFlower, countriesData, completedFlowers }) {
   const petalNumbers = useRef([]);
   const [lastCardType, setLastCardType] = useState(null);
   const [lastCardData, setLastCardData] = useState(null);
@@ -50,7 +50,7 @@ export function useGameHandlers({ selectedCountry, setSelectedCountry, hasGuardi
   }, [selectedCountry, addCompletedFlower, setGameState]);
 
   const handleRestart = useCallback(() => {
-    const newCountry = replayCountry(countriesData, selectedCountry?.id, locale);
+    const newCountry = replayCountry(countriesData, selectedCountry?.id, completedFlowers);
 
     setSelectedCountry(newCountry);
     setGameState("playing");
@@ -61,7 +61,7 @@ export function useGameHandlers({ selectedCountry, setSelectedCountry, hasGuardi
     setShowIntro(false);
     setLastCardType(null);
     setLastCardData(null);
-  }, [selectedCountry, setSelectedCountry, countriesData, locale, setGameState, setPetalsCollected, setHasGuardian, setCollectedPetals, setShowIntro]);
+  }, [selectedCountry, setSelectedCountry, countriesData, completedFlowers, setGameState, setPetalsCollected, setHasGuardian, setCollectedPetals, setShowIntro]);
 
   const handleCardTypeChange = useCallback((type, data) => {
     setCardEvent(event => event + 1);

@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useEffect, useState } from "react";
+import React, { useEffect, useRef, useState } from "react";
 import { Award, Trophy, Crown, Star, Zap, Target, X } from "lucide-react";
 import { useTranslation } from "@/lib/useTranslation";
 
@@ -35,15 +35,26 @@ const BADGE_TYPES = {
   }
 };
 
-export default function BadgeUnlock({ badge, onClose }) {
-  const { locale, t } = useTranslation();
+export default function BadgeUnlock({ badge, onClose, onGuideMessage }) {
+  const { t } = useTranslation();
+  const closeTimer = useRef(null);
+  useEffect(() => () => clearTimeout(closeTimer.current), []);
   const [isVisible, setIsVisible] = useState(false);
   const [particles, setParticles] = useState([]);
+
+  const badgeData = BADGE_TYPES[badge];
+  const localized = t(`gamePilot.badges.${badge}`);
+  const [name, description] = Array.isArray(localized) ? localized : [badgeData?.name, badgeData?.description];
+  const unlockLabel = t("gamePilot.ui.badgeUnlocked");
+
+  useEffect(() => {
+    if (badgeData) onGuideMessage(`${unlockLabel} ${name}. ${description}.`);
+  }, [badgeData, unlockLabel, name, description, onGuideMessage]);
 
   useEffect(() => {
     if (badge) {
       // Trigger entrance animation
-      setTimeout(() => setIsVisible(true), 50);
+      const entranceTimer = setTimeout(() => setIsVisible(true), 50);
       
       // Generate particles
       const newParticles = Array.from({ length: 20 }, (_, i) => ({
@@ -54,18 +65,18 @@ export default function BadgeUnlock({ badge, onClose }) {
       }));
       setParticles(newParticles);
 
-      // Remove auto-close - user must manually close
+      return () => clearTimeout(entranceTimer);
     }
-  }, [badge, onClose]);
+  }, [badge]);
 
   if (!badge || !BADGE_TYPES[badge]) return null;
 
-  const badgeData = BADGE_TYPES[badge];
   const IconComponent = badgeData.icon;
   
   const handleClose = () => {
+    if (closeTimer.current !== null) return;
     setIsVisible(false);
-    setTimeout(onClose, 500);
+    closeTimer.current = setTimeout(onClose, 500);
   };
 
   return (
@@ -110,12 +121,13 @@ export default function BadgeUnlock({ badge, onClose }) {
           boxShadow: `0 0 60px ${badgeData.color}40, 0 20px 40px rgba(0,0,0,0.5)`,
           transform: isVisible ? "scale(1) rotateY(0deg)" : "scale(0.5) rotateY(-180deg)",
           transition: "all 0.6s cubic-bezier(0.34, 1.56, 0.64, 1)",
-          minWidth: "320px"
+          width: "min(100% - 2rem, 24rem)"
         }}
       >
         {/* Close button */}
         <button
           onClick={handleClose}
+          aria-label={t("gamePilot.ui.close")}
           className="absolute top-4 right-4 p-2 rounded-full bg-white/10 hover:bg-white/20 transition-all duration-200 z-20"
         >
           <X className="w-5 h-5 text-white/80" strokeWidth={2.5} />
@@ -161,7 +173,7 @@ export default function BadgeUnlock({ badge, onClose }) {
 
           {/* Text */}
           <div className="mb-2">
-            <span className="text-emerald-400 text-xs font-bold uppercase tracking-widest">{t("gamePilot.ui.badgeUnlocked")}</span>
+            <span className="text-emerald-400 text-xs font-bold uppercase tracking-widest">{unlockLabel}</span>
           </div>
           <h3 
             className="font-black text-2xl mb-2"
@@ -170,10 +182,10 @@ export default function BadgeUnlock({ badge, onClose }) {
               textShadow: `0 0 20px ${badgeData.color}80`
             }}
           >
-            {locale === "es" ? t(`gamePilot.badges.${badge}`)[0] : badgeData.name}
+            {name}
           </h3>
           <p className="text-white/70 text-sm">
-            {locale === "es" ? t(`gamePilot.badges.${badge}`)[1] : badgeData.description}
+            {description}
           </p>
         </div>
       </div>

@@ -27,7 +27,7 @@ export default function CookieConsent() {
   };
 
   if (!open || isLoading) return null;
-  return <section aria-label={t("cookieConsent.aria")} className="fixed inset-x-4 bottom-4 z-50 mx-auto max-w-2xl rounded-xl border border-gray-700 bg-white p-5 text-gray-900 shadow-lg">
+  return <section aria-label={t("cookieConsent.aria")} className="fixed inset-x-4 bottom-4 z-[110] mx-auto max-w-2xl rounded-xl border border-gray-700 bg-white p-5 text-gray-900 shadow-lg">
     <h2 className="text-base font-bold">{t("cookieConsent.title")}</h2>
     <p className="mt-2 text-sm leading-6">{t("cookieConsent.intro")} <Link className="underline" href="/privacy">{t("cookieConsent.privacy")}</Link> {t("cookieConsent.and")} <Link className="underline" href="/legal-notice">{t("cookieConsent.legal")}</Link>.</p>
     {configure && <label className="mt-4 flex items-start gap-3 text-sm"><input type="checkbox" checked={analytics} onChange={(event) => setAnalytics(event.target.checked)} className="mt-1 h-4 w-4" /><span><strong>{t("cookieConsent.analytics")}</strong><br />{t("cookieConsent.analyticsDesc")}</span></label>}

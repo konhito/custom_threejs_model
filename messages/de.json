@@ -1322,6 +1322,24 @@
     "exploreGlobe": "Den Globus Erkunden"
   },
   "gamePilot": {
+    "badges": {
+      "firstFlip": [
+        "Erste Entdeckung",
+        "Du hast deine erste Karte aufgedeckt"
+      ],
+      "explorer": [
+        "Entdecker",
+        "Du hast vier Fakten entdeckt"
+      ],
+      "botanist": [
+        "Meister der Botanik",
+        "Du hast alle Fakten entdeckt"
+      ],
+      "speedReader": [
+        "Schnellleser",
+        "Du hast alle Karten in weniger als 30 Sekunden aufgedeckt"
+      ]
+    },
     "ui": {
       "introTitle": "Guardians of Flowers",
       "brandName": "Proveneya & Nahiara",
@@ -1397,7 +1415,7 @@
       "notRestored": "Not yet restored",
       "gardenProgress": "Garden Progress",
       "locked": "Locked",
-      "badgeUnlocked": "Badge Unlocked!"
+      "badgeUnlocked": "Abzeichen freigeschaltet!"
     }
   },
   "cookieConsent": {

@@ -198,17 +198,7 @@
 }
 
 @media (max-width: 520px) {
-  .card {
-    overflow: hidden;
-    isolation: isolate;
-    transform: translateZ(0) !important;
-    -webkit-mask-image: -webkit-radial-gradient(white, black);
-  }
-
-  .cardInner {
-    overflow: hidden;
-    -webkit-transform-style: preserve-3d;
-  }
+  .card:nth-child(n) { transform: none; }
 
   .cardImage {
     object-fit: fill;

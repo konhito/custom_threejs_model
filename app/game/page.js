@@ -23,19 +23,15 @@ import GlobeAnimation from "@/components/game/GlobeAnimation";
 import VictoryScreen from "@/components/game/VictoryScreen";
 import FlowerDetailsReveal from "@/components/game/FlowerDetailsReveal";
 import PollinatorQuiz from "@/components/game/PollinatorQuiz";
-import { playGuideAudio, preloadGuideAudio } from "@/lib/gameSpeech.mjs";
-import guideAudio from "@/lib/gameGuideAudio.json";
+import { playGuideAudio } from "@/lib/gameSpeech.mjs";
 
 export default function GamePage() {
   const [mounted, setMounted] = useState(false);
   useEffect(() => { setMounted(true); }, []);
   const { locale, isLoading: translationsLoading } = useTranslation();
   useEffect(() => {
-    // Start Araihan's 3D bundle and every narration clip together as soon as
-    // /game mounts, without delaying the playable intro.
     preloadAraihanCharacter();
-    preloadGuideAudio(locale, guideAudio);
-  }, [locale]);
+  }, []);
   const searchParams = useSearchParams();
   useEffect(() => {
     const requestedLocale = searchParams?.get("lang");
@@ -54,6 +50,7 @@ export default function GamePage() {
   const [petalsCollected, setPetalsCollected] = useState(0);
   const [hasGuardian, setHasGuardian] = useState(false);
   const [collectedPetals, setCollectedPetals] = useState([]);
+  const [detailMessage, setDetailMessage] = useState("");
   const [quizMessage, setQuizMessage] = useState("");
   const [welcomeNarrationStarted, setWelcomeNarrationStarted] = useState(false);
   const welcomeNarrationStop = useRef(null);
@@ -92,7 +89,7 @@ export default function GamePage() {
     setShowIntro: markIntroSeen,
     addCompletedFlower,
     countriesData,
-    locale,
+    completedFlowers,
   });
 
   useEffect(() => {
@@ -108,7 +105,7 @@ export default function GamePage() {
 
   useEffect(() => {
     const countryParam = searchParams?.get('country');
-    if (countryParam && !isLoading && (locale !== "es" || countryParam === "SPAIN")) {
+    if (countryParam && !isLoading) {
       const country = countriesData.find(c => c.id === countryParam);
       if (country) {
         setSelectedCountry(country);
@@ -123,7 +120,7 @@ export default function GamePage() {
     stopWelcomeNarration();
     const narration = playGuideAudio({
       Audio: window.Audio,
-      audioSrc: `/game/araihan/${locale}/welcome.mp3`,
+      audioSrc: isMuted ? undefined : `/game/araihan/${locale}/welcome.mp3`,
       onStatus: status => { if (status === "retry") setWelcomeNarrationStarted(false); },
     });
     welcomeNarrationStop.current = narration.stop;
@@ -142,7 +139,7 @@ export default function GamePage() {
 
       {gameState === "intro" && <MuteButton isMuted={isMuted} onToggle={toggleMute} gameState={gameState} isLoadingAssets={isLoadingAssets} />}
 
-      {!isLoading && gameState !== "intro" && <GameCompanion gameState={gameState} petalsCollected={petalsCollected} cardType={lastCardType} cardData={lastCardData} cardEvent={cardEvent} quizMessage={quizMessage} isMuted={isMuted} onToggleMute={toggleMute} skipInitialNarration={welcomeNarrationStarted} stopInitialNarration={stopWelcomeNarration} />}
+      {!isLoading && gameState !== "intro" && <GameCompanion gameState={gameState} petalsCollected={petalsCollected} cardType={lastCardType} cardData={lastCardData} cardEvent={cardEvent} quizMessage={quizMessage} detailMessage={detailMessage} isMuted={isMuted} onToggleMute={toggleMute} skipInitialNarration={welcomeNarrationStarted} stopInitialNarration={stopWelcomeNarration} />}
 
       <div className={`${companionStyles.scenes} relative z-10 container mx-auto px-2 py-2 md:py-4 ${gameState === "playing" ? "min-h-screen" : "h-screen"} flex flex-col`}>
 
@@ -175,6 +172,7 @@ export default function GamePage() {
           <FlowerDetailsReveal
             country={selectedCountry}
             onComplete={handleFlowerDetailsComplete}
+            onGuideMessage={setDetailMessage}
           />
         )}
 

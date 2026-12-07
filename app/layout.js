@@ -7,7 +7,6 @@ import "./globals.css";
 import { siteConfig, generateStructuredData } from "../lib/seo";
 import CookieConsent from "../components/CookieConsent";
 import ConsentAnalytics from "../components/ConsentAnalytics";
-import WildfirePollinatorBanner from "../components/WildfirePollinatorBanner";
 import SmoothScroll from "../components/SmoothScroll";
 import AraihanPresence from "../components/AraihanPresence";
 import LocaleDocumentLanguage from "../components/LocaleDocumentLanguage";
@@ -165,7 +164,6 @@ export default function RootLayout({ children }) {
       >
         <SmoothScroll />
         <LocaleDocumentLanguage />
-        <WildfirePollinatorBanner />
         {children}
         <AraihanPresence />
         <CookieConsent />

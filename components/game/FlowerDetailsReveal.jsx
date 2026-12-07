@@ -5,7 +5,7 @@ import { getCompleteFlowerPath } from "@/lib/gameData";
 import { getFlowerDetail } from "@/lib/flowerDetailsData";
 import { localizeSpanishSpain } from "@/lib/spanishGamePilot";
 import { useTranslation } from "@/lib/useTranslation";
-import { Leaf, Mountain, ScrollText, Building2, Shield, Bug, Heart, Sprout, Eye, Hand, ChevronsDown, Share2, X } from "lucide-react";
+import { Leaf, Mountain, ScrollText, Building2, Shield, Bug, Heart, Sprout, Eye, Hand, Share2, X } from "lucide-react";
 import BadgeUnlock from "./BadgeUnlock";
 import ConfettiCanvas from "./ConfettiCanvas";
 import CardParticles from "./CardParticles";
@@ -24,7 +24,7 @@ const iconMap = {
   traditionalUses: Sprout,
 };
 
-export default function FlowerDetailsReveal({ country, onComplete }) {
+export default function FlowerDetailsReveal({ country, onComplete, onGuideMessage }) {
   const { locale, messages, t } = useTranslation();
   const baseDetail = getFlowerDetail(country.id);
   const detail = locale === "es" && country.id === "SPAIN" && messages?.gamePilot?.spain ? localizeSpanishSpain(baseDetail, messages.gamePilot.spain) : baseDetail;
@@ -43,7 +43,8 @@ export default function FlowerDetailsReveal({ country, onComplete }) {
   const cardRefs = useRef([]);
   
   // Phase 2: Gamification
-  const [currentBadge, setCurrentBadge] = useState(null);
+  const [badgeQueue, setBadgeQueue] = useState([]);
+  const currentBadge = badgeQueue[0];
   const [earnedBadges, setEarnedBadges] = useState([]);
   const [showConfetti, setShowConfetti] = useState(false);
   const [startTime] = useState(Date.now());
@@ -56,9 +57,16 @@ export default function FlowerDetailsReveal({ country, onComplete }) {
   
   // Phase 4: Interactive Features
   const [focusedCardIndex, setFocusedCardIndex] = useState(-1);
-  const [scrollProgress, setScrollProgress] = useState({});
+
 
   const params = detail?.parameters || [];
+  const activeFact = params[flippedIndex];
+
+  useEffect(() => {
+    if (currentBadge) return;
+    onGuideMessage(activeFact ? `${activeFact.label}. ${activeFact.value}` : "");
+    return () => onGuideMessage("");
+  }, [currentBadge, activeFact, onGuideMessage]);
 
   const scrollCardIntoView = (card) => {
     const container = containerRef.current;
@@ -116,48 +124,6 @@ export default function FlowerDetailsReveal({ country, onComplete }) {
     }
   }, []);
 
-  // Keyboard navigation
-  useEffect(() => {
-    const handleKeyDown = (e) => {
-      if (phase !== "revealed") return;
-      if (!cardRefs.current.includes(document.activeElement)) return;
-      
-      const visibleCards = params.length;
-      
-      if (e.key === "ArrowRight") {
-        e.preventDefault();
-        setFocusedCardIndex(prev => {
-          const next = prev < visibleCards - 1 ? prev + 1 : 0;
-          cardRefs.current[next]?.focus({ preventScroll: true });
-          scrollCardIntoView(cardRefs.current[next]);
-          return next;
-        });
-      } else if (e.key === "ArrowLeft") {
-        e.preventDefault();
-        setFocusedCardIndex(prev => {
-          const next = prev > 0 ? prev - 1 : visibleCards - 1;
-          cardRefs.current[next]?.focus({ preventScroll: true });
-          scrollCardIntoView(cardRefs.current[next]);
-          return next;
-        });
-      } else if (e.key === "Enter" || e.key === " ") {
-        e.preventDefault();
-        if (focusedCardIndex >= 0 && focusedCardIndex < visibleCards) {
-          const fakeEvent = {
-            currentTarget: cardRefs.current[focusedCardIndex]
-          };
-          handleCardFlip(focusedCardIndex, fakeEvent);
-        }
-      } else if (e.key === "Escape") {
-        e.preventDefault();
-        setFlippedIndex(null);
-      }
-    };
-
-    window.addEventListener("keydown", handleKeyDown);
-    return () => window.removeEventListener("keydown", handleKeyDown);
-  }, [phase, focusedCardIndex, params.length]);
-
   useEffect(() => {
     if (phase !== "revealed") return;
     // Stagger card reveal animations
@@ -183,11 +149,12 @@ export default function FlowerDetailsReveal({ country, onComplete }) {
     }
   };
 
-  const unlockBadge = (badgeId) => {
-    if (earnedBadges.includes(badgeId)) return;
-    
-    setCurrentBadge(badgeId);
-    const newBadges = [...earnedBadges, badgeId];
+  const unlockBadges = (badgeIds) => {
+    const unlocked = badgeIds.filter(id => !earnedBadges.includes(id));
+    if (!unlocked.length) return;
+
+    setBadgeQueue(queue => [...queue, ...unlocked]);
+    const newBadges = [...earnedBadges, ...unlocked];
     setEarnedBadges(newBadges);
     
     // Play badge unlock sound
@@ -225,9 +192,9 @@ export default function FlowerDetailsReveal({ country, onComplete }) {
       
       // Check for badge unlocks
       if (newFlippedCards.length === 1) {
-        unlockBadge("firstFlip");
+        unlockBadges(["firstFlip"]);
       } else if (newFlippedCards.length === 4) {
-        unlockBadge("explorer");
+        unlockBadges(["explorer"]);
         setShowConfetti(true);
         setTimeout(() => setShowConfetti(false), 100);
       } else if (newFlippedCards.length === params.length) {
@@ -242,11 +209,8 @@ export default function FlowerDetailsReveal({ country, onComplete }) {
         }
         
         // Speed badge if under 30 seconds
-        if (elapsedTime < 30) {
-          setTimeout(() => unlockBadge("speedReader"), 800);
-        }
-        
-        unlockBadge("botanist");
+        const badges = elapsedTime < 30 ? ["botanist", "speedReader"] : ["botanist"];
+        unlockBadges(badges);
         setShowConfetti(true);
         setTimeout(() => setShowConfetti(false), 100);
       }
@@ -258,6 +222,20 @@ export default function FlowerDetailsReveal({ country, onComplete }) {
     }
     
     if (newFlippedIndex !== null) scrollCardIntoView(cardRefs.current[index]);
+  };
+
+  const handleCardKeyDown = (index, event) => {
+    if (event.key === "Enter" || event.key === " ") {
+      event.preventDefault();
+      handleCardFlip(index, event);
+    } else if (event.key === "ArrowLeft" || event.key === "ArrowRight") {
+      event.preventDefault();
+      const direction = event.key === "ArrowRight" ? 1 : -1;
+      const nextIndex = (index + direction + params.length) % params.length;
+      cardRefs.current[nextIndex]?.focus();
+    } else if (event.key === "Escape") {
+      setFlippedIndex(null);
+    }
   };
 
   const toggleFavorite = () => {
@@ -509,7 +487,11 @@ export default function FlowerDetailsReveal({ country, onComplete }) {
                   borderRadius: "1rem",
                 }}
                 onClick={(e) => handleCardFlip(i, e)}
-                onFocus={() => { setFocusedCardIndex(i); scrollCardIntoView(cardRefs.current[i]); }}
+                onKeyDown={(e) => handleCardKeyDown(i, e)}
+                onFocus={(e) => {
+                  setFocusedCardIndex(i);
+                  if (e.currentTarget.matches(":focus-visible")) scrollCardIntoView(e.currentTarget);
+                }}
                 onMouseEnter={() => setHoveredCard(i)}
                 onMouseLeave={() => setHoveredCard(null)}
                 role="button"
@@ -530,9 +512,8 @@ export default function FlowerDetailsReveal({ country, onComplete }) {
                 )}
               
                 <div
-                  className="relative w-full"
+                  className="relative w-full min-h-[240px] md:min-h-[280px]"
                   style={{
-                    height: "clamp(240px, 34vw, 300px)",
                     transformStyle: "preserve-3d",
                     transform: isFlipped ? "rotateY(180deg)" : "rotateY(0deg)",
                     transition: "transform 0.6s cubic-bezier(0.34,1.56,0.64,1)",
@@ -577,7 +558,7 @@ export default function FlowerDetailsReveal({ country, onComplete }) {
 
                   {/* Back - content */}
                   <div
-                    className="absolute inset-0 rounded-3xl p-5 md:p-6 flex flex-col overflow-hidden border-2"
+                    className={`${isFlipped ? "relative min-h-[240px] md:min-h-[280px]" : "absolute inset-0 invisible"} rounded-3xl p-3 sm:p-5 flex flex-col border-2`}
                     style={{
                       backfaceVisibility: "hidden",
                       WebkitBackfaceVisibility: "hidden",
@@ -590,35 +571,11 @@ export default function FlowerDetailsReveal({ country, onComplete }) {
                     {/* Header */}
                     <div className="flex items-center gap-2 mb-3 flex-shrink-0">
                       {IconComponent && <IconComponent className="w-6 h-6 md:w-7 md:h-7 text-[#194638]" strokeWidth={2} />}
-                      <span className="text-[#194638] text-sm md:text-base font-bold uppercase tracking-wider">{param.label}</span>
+                      <span className="text-[#194638] text-sm md:text-base font-bold uppercase tracking-wider break-words min-w-0">{param.label}</span>
                     </div>
-                    {/* Scrollable text with progress indicator */}
-                    <div 
-                      className="overflow-y-auto touch-pan-y flex-1 relative"
-                      style={{ scrollbarWidth: "thin" }}
-                      onScroll={(e) => {
-                        const { scrollTop, scrollHeight, clientHeight } = e.target;
-                        const progress = scrollHeight > clientHeight 
-                          ? (scrollTop / (scrollHeight - clientHeight)) 
-                          : 1;
-                        setScrollProgress(prev => ({ ...prev, [i]: progress }));
-                      }}
-                    >
-                      <p className="text-gray-800 text-sm md:text-base leading-relaxed font-medium">
-                        {param.value}
-                      </p>
-                      
-                      {/* Scroll indicator - show only if content is scrollable */}
-                      {param.value.length > 200 && (!scrollProgress[i] || scrollProgress[i] < 0.95) && (
-                        <div className="absolute bottom-0 left-0 right-0 flex justify-center pb-2 pointer-events-none">
-                          <div className="bg-gradient-to-t from-[#fffbf5] via-[#fffbf5]/80 to-transparent w-full h-12 absolute bottom-0" />
-                          <div className="relative z-10 flex items-center gap-1 text-amber-600 text-[10px] animate-pulse">
-                            <ChevronsDown className="w-3 h-3" strokeWidth={2.5} />
-                            {t("gamePilot.ui.scroll")}
-                          </div>
-                        </div>
-                      )}
-                    </div>
+                    {isFlipped && <p className="text-gray-800 text-sm md:text-base leading-relaxed font-medium break-words flex-1">
+                      {param.value}
+                    </p>}
                     {/* Close hint */}
                     <div className="text-amber-600 text-xs md:text-sm text-center mt-3 flex-shrink-0 font-medium">{t("gamePilot.ui.tapClose")}</div>
                   </div>
@@ -627,37 +584,6 @@ export default function FlowerDetailsReveal({ country, onComplete }) {
             );
           })}
         </div>
-
-        {/* Expanded detail panel when a card is flipped */}
-        {flippedIndex !== null && (
-          <div
-            className="mb-6 md:mb-8 rounded-3xl p-5 md:p-6 border-2 max-w-4xl mx-auto"
-            style={{
-              background: "linear-gradient(135deg, #fffbf5, #fff9f0)",
-              borderColor: "#f59e0b",
-              animation: "fade-slide-in 0.4s ease-out",
-              boxShadow: "0 8px 24px rgba(245,158,11,0.15)"
-            }}
-          >
-            <div className="flex items-start gap-4">
-              {(() => {
-                const Icon = iconMap[params[flippedIndex]?.key];
-                return Icon ? (
-                  <Icon 
-                    className="w-10 h-10 md:w-12 md:h-12 text-amber-700 flex-shrink-0"
-                    strokeWidth={1.5}
-                  />
-                ) : null;
-              })()}
-              <div>
-                <h3 className="text-amber-800 font-bold text-base md:text-lg mb-2 md:mb-3 uppercase tracking-wide">
-                  {params[flippedIndex]?.label}
-                </h3>
-                <p className="text-gray-800 text-sm md:text-base leading-relaxed">{params[flippedIndex]?.value}</p>
-              </div>
-            </div>
-          </div>
-        )}
 
         {/* Progress indicator */}
         {allRevealed && (
@@ -766,8 +692,10 @@ export default function FlowerDetailsReveal({ country, onComplete }) {
       
       {/* Badge Unlock Modal */}
       <BadgeUnlock 
-        badge={currentBadge} 
-        onClose={() => setCurrentBadge(null)} 
+        key={currentBadge}
+        badge={currentBadge}
+        onGuideMessage={onGuideMessage}
+        onClose={() => setBadgeQueue(queue => queue.slice(1))}
       />
       
       {/* Confetti Effect */}

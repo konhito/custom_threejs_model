@@ -14,13 +14,13 @@ const AraihanCharacter = dynamic(loadAraihanCharacter, { ssr: false });
 // Start the same module request used by the dynamic component as soon as /game mounts.
 export const preloadAraihanCharacter = () => loadAraihanCharacter();
 
-export default function GameCompanion({ gameState, petalsCollected, cardType, cardData, cardEvent, quizMessage, isMuted, onToggleMute, skipInitialNarration, stopInitialNarration }) {
+export default function GameCompanion({ gameState, petalsCollected, cardType, cardData, cardEvent, quizMessage, detailMessage, isMuted, onToggleMute, skipInitialNarration, stopInitialNarration }) {
   const { locale, messages } = useTranslation();
   const copy = messages.gameGuide;
   const [repeat, setRepeat] = useState(0);
   const [helpContext, setHelpContext] = useState(null);
   const minionName = copy.cardNames[cardData?.id] || copy.minion;
-  const context = getGuideMessage({ state: gameState, cardType, petalCount: petalsCollected, quizMessage, copy, minionName, countryId: cardData?.country?.id });
+  const context = (gameState === "flowerDetails" && detailMessage) || getGuideMessage({ state: gameState, cardType, petalCount: petalsCollected, quizMessage, copy, minionName, countryId: cardData?.country?.id });
   const message = helpContext === context ? copy.rules : context;
   const { status, speakImmediately } = useGameVoice({ message, locale, enabled: gameState !== 'intro', isMuted, repeat: `${repeat}:${cardEvent}`, skipInitialNarration, stopInitialNarration });
 
@@ -29,7 +29,7 @@ export default function GameCompanion({ gameState, petalsCollected, cardType, ca
       <div className={styles.avatar} aria-hidden="true"><AraihanCharacter speaking={status === 'speaking'} reaction={gameState === 'flowerFormation' || gameState === 'completed' ? 'complete' : cardType} reactionEvent={cardEvent}/></div>
       <div className={styles.content}>
         <div className={styles.title}><h2>Araihan</h2><span>{status === 'speaking' ? copy.speaking : copy.subtitle}</span></div>
-        <p className={styles.message} aria-live={isMuted ? 'polite' : 'off'}>{message}</p>
+        <p key={message} className={styles.message} aria-live={isMuted ? 'polite' : 'off'}>{message}</p>
         <div className={styles.controls}>
           <button type="button" onClick={() => { setRepeat(value => value + 1); if (isMuted) onToggleMute(); }}><RotateCcw size={16}/>{copy.replay}</button>
           <button type="button" onClick={onToggleMute} aria-pressed={isMuted}>{isMuted ? <VolumeX size={16}/> : <Volume2 size={16}/>}{isMuted ? copy.unmute : copy.mute}</button>
