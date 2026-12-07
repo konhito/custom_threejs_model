@@ -79,7 +79,7 @@ function CheckoutForm({ orderData, paymentData, onSuccess, onError }) {
 
   return (
     <form onSubmit={handleSubmit} className="space-y-6">
-      <div className="bg-white/80 backdrop-blur-xl rounded-2xl p-6 border border-gray-100">
+      <div className="bg-white/80 backdrop-blur-xl rounded-2xl p-4 sm:p-6 border border-gray-100">
         <div className="flex items-center gap-2 mb-4">
           <CreditCard className="w-5 h-5 text-emerald-600" />
           <h3 className="text-lg font-semibold text-gray-900">{t('checkoutPage.paymentDetails')}</h3>
@@ -88,7 +88,7 @@ function CheckoutForm({ orderData, paymentData, onSuccess, onError }) {
       </div>
 
       {error && (
-        <div className="bg-red-50 border border-red-200 rounded-xl p-4">
+        <div role="alert" className="bg-red-50 border border-red-200 rounded-xl p-4">
           <p className="text-red-600 text-sm">{error}</p>
         </div>
       )}
@@ -274,8 +274,8 @@ export default function CheckoutPage() {
 
   // Step indicator component
   const StepIndicator = ({ stepNum, label, isActive, isComplete }) => (
-    <div className="flex items-center gap-3">
-      <div className={`w-10 h-10 rounded-full flex items-center justify-center font-semibold transition-all ${
+    <div className="flex items-center gap-2 sm:gap-3" aria-current={isActive ? "step" : undefined}>
+      <div className={`w-10 shrink-0 h-10 rounded-full flex items-center justify-center font-semibold transition-all ${
         isComplete ? 'bg-emerald-500 text-white' :
         isActive ? 'bg-gray-900 text-white' : 
         'bg-gray-200 text-gray-500'
@@ -295,7 +295,7 @@ export default function CheckoutPage() {
 
       <Navigation />
       
-      <div className="pt-24 pb-16 px-4 relative z-10">
+      <main className="pt-24 pb-16 px-4 relative z-10">
         <div className="max-w-3xl mx-auto">
           {/* Breadcrumb Navigation */}
           <ShopBreadcrumb />
@@ -317,9 +317,9 @@ export default function CheckoutPage() {
             transition={{ delay: 0.1 }}
             className="mb-8"
           >
-            <div className="flex items-center justify-center gap-4">
+            <div className="flex items-center justify-center gap-2 sm:gap-4">
               <StepIndicator stepNum={1} label={t('checkoutPage.details')} isActive={step === 1} isComplete={step > 1} />
-              <div className={`w-16 h-0.5 ${step > 1 ? 'bg-emerald-500' : 'bg-gray-200'}`}></div>
+              <div className={`w-8 shrink-0 sm:w-16 h-0.5 ${step > 1 ? 'bg-emerald-500' : 'bg-gray-200'}`}></div>
               <StepIndicator stepNum={2} label={t('checkoutPage.payment')} isActive={step === 2} isComplete={false} />
             </div>
           </motion.div>
@@ -328,7 +328,7 @@ export default function CheckoutPage() {
             <motion.div 
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
-              className="bg-white/80 backdrop-blur-xl rounded-2xl p-6 md:p-8 border border-gray-100 shadow-sm"
+              className="bg-white/80 backdrop-blur-xl rounded-2xl p-4 sm:p-6 md:p-8 border border-gray-100 shadow-sm"
             >
               <form onSubmit={handleSubmitCustomerInfo} className="space-y-8">
                 {/* Personal Information */}
@@ -339,12 +339,12 @@ export default function CheckoutPage() {
                   </div>
                   <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                     <div>
-                      <label className="block text-sm font-medium text-gray-700 mb-1.5">
+                      <label htmlFor="customer_name" className="block text-sm font-medium text-gray-700 mb-1.5">
                         {t('checkoutPage.fullName')} <span className="text-red-500">*</span>
                       </label>
                       <input
                         type="text"
-                        name="customer_name"
+                        id="customer_name" name="customer_name" autoComplete="name"
                         required
                         value={formData.customer_name}
                         onChange={handleInputChange}
@@ -353,12 +353,12 @@ export default function CheckoutPage() {
                       />
                     </div>
                     <div>
-                      <label className="block text-sm font-medium text-gray-700 mb-1.5">
+                      <label htmlFor="customer_email" className="block text-sm font-medium text-gray-700 mb-1.5">
                         {t('checkoutPage.email')} <span className="text-red-500">*</span>
                       </label>
                       <input
                         type="email"
-                        name="customer_email"
+                        id="customer_email" name="customer_email" autoComplete="email"
                         required
                         value={formData.customer_email}
                         onChange={handleInputChange}
@@ -367,12 +367,12 @@ export default function CheckoutPage() {
                       />
                     </div>
                     <div className="md:col-span-2">
-                      <label className="block text-sm font-medium text-gray-700 mb-1.5">
+                      <label htmlFor="customer_phone" className="block text-sm font-medium text-gray-700 mb-1.5">
                         {t('checkoutPage.phoneOptional')}
                       </label>
                       <input
                         type="tel"
-                        name="customer_phone"
+                        id="customer_phone" name="customer_phone" autoComplete="tel"
                         value={formData.customer_phone}
                         onChange={handleInputChange}
                         className="w-full px-4 py-3 bg-white border border-gray-200 rounded-xl focus:ring-2 focus:ring-emerald-500 focus:border-transparent transition-all"
@@ -390,12 +390,12 @@ export default function CheckoutPage() {
                   </div>
                   <div className="space-y-4">
                     <div>
-                      <label className="block text-sm font-medium text-gray-700 mb-1.5">
+                      <label htmlFor="shipping_street" className="block text-sm font-medium text-gray-700 mb-1.5">
                         {t('checkoutPage.streetAddress')} <span className="text-red-500">*</span>
                       </label>
                       <input
                         type="text"
-                        name="shipping_street"
+                        id="shipping_street" name="shipping_street" autoComplete="shipping street-address"
                         required
                         value={formData.shipping_address.street}
                         onChange={handleInputChange}
@@ -405,12 +405,12 @@ export default function CheckoutPage() {
                     </div>
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                       <div>
-                        <label className="block text-sm font-medium text-gray-700 mb-1.5">
+                        <label htmlFor="shipping_city" className="block text-sm font-medium text-gray-700 mb-1.5">
                           {t('checkoutPage.city')} <span className="text-red-500">*</span>
                         </label>
                         <input
                           type="text"
-                          name="shipping_city"
+                          id="shipping_city" name="shipping_city" autoComplete="shipping address-level2"
                           required
                           value={formData.shipping_address.city}
                           onChange={handleInputChange}
@@ -419,12 +419,12 @@ export default function CheckoutPage() {
                         />
                       </div>
                       <div>
-                        <label className="block text-sm font-medium text-gray-700 mb-1.5">
+                        <label htmlFor="shipping_postal_code" className="block text-sm font-medium text-gray-700 mb-1.5">
                           {t('checkoutPage.postalCode')} <span className="text-red-500">*</span>
                         </label>
                         <input
                           type="text"
-                          name="shipping_postal_code"
+                          id="shipping_postal_code" name="shipping_postal_code" autoComplete="shipping postal-code"
                           required
                           value={formData.shipping_address.postal_code}
                           onChange={handleInputChange}
@@ -435,12 +435,12 @@ export default function CheckoutPage() {
                     </div>
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                       <div>
-                        <label className="block text-sm font-medium text-gray-700 mb-1.5">
+                        <label htmlFor="shipping_country" className="block text-sm font-medium text-gray-700 mb-1.5">
                           {t('checkoutPage.country')} <span className="text-red-500">*</span>
                         </label>
                         <input
                           type="text"
-                          name="shipping_country"
+                          id="shipping_country" name="shipping_country" autoComplete="shipping country-name"
                           required
                           value={formData.shipping_address.country}
                           onChange={handleInputChange}
@@ -449,12 +449,12 @@ export default function CheckoutPage() {
                         />
                       </div>
                       <div>
-                        <label className="block text-sm font-medium text-gray-700 mb-1.5">
+                        <label htmlFor="shipping_state" className="block text-sm font-medium text-gray-700 mb-1.5">
                           {t('checkoutPage.stateProvince')}
                         </label>
                         <input
                           type="text"
-                          name="shipping_state"
+                          id="shipping_state" name="shipping_state" autoComplete="shipping address-level1"
                           value={formData.shipping_address.state}
                           onChange={handleInputChange}
                           className="w-full px-4 py-3 bg-white border border-gray-200 rounded-xl focus:ring-2 focus:ring-emerald-500 focus:border-transparent transition-all"
@@ -473,7 +473,7 @@ export default function CheckoutPage() {
                       name="use_same_address"
                       checked={formData.use_same_address}
                       onChange={handleInputChange}
-                      className="w-5 h-5 text-emerald-600 border-gray-300 rounded focus:ring-emerald-500"
+                      className="w-5 h-5 shrink-0 text-emerald-600 border-gray-300 rounded focus:ring-emerald-500"
                     />
                     <span className="text-sm text-gray-700">{t('checkoutPage.billingSameAsShipping')}</span>
                   </label>
@@ -486,12 +486,12 @@ export default function CheckoutPage() {
                     >
                       <h3 className="text-lg font-semibold text-gray-900">{t('checkoutPage.billingAddress')}</h3>
                       <div>
-                        <label className="block text-sm font-medium text-gray-700 mb-1.5">
+                        <label htmlFor="billing_street" className="block text-sm font-medium text-gray-700 mb-1.5">
                           {t('checkoutPage.streetAddress')} <span className="text-red-500">*</span>
                         </label>
                         <input
                           type="text"
-                          name="billing_street"
+                          id="billing_street" name="billing_street" autoComplete="billing street-address"
                           required={!formData.use_same_address}
                           value={formData.billing_address.street}
                           onChange={handleInputChange}
@@ -500,12 +500,12 @@ export default function CheckoutPage() {
                       </div>
                       <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                         <div>
-                          <label className="block text-sm font-medium text-gray-700 mb-1.5">
+                          <label htmlFor="billing_city" className="block text-sm font-medium text-gray-700 mb-1.5">
                             {t('checkoutPage.city')} <span className="text-red-500">*</span>
                           </label>
                           <input
                             type="text"
-                            name="billing_city"
+                            id="billing_city" name="billing_city" autoComplete="billing address-level2"
                             required={!formData.use_same_address}
                             value={formData.billing_address.city}
                             onChange={handleInputChange}
@@ -513,12 +513,12 @@ export default function CheckoutPage() {
                           />
                         </div>
                         <div>
-                          <label className="block text-sm font-medium text-gray-700 mb-1.5">
+                          <label htmlFor="billing_postal_code" className="block text-sm font-medium text-gray-700 mb-1.5">
                             {t('checkoutPage.postalCode')} <span className="text-red-500">*</span>
                           </label>
                           <input
                             type="text"
-                            name="billing_postal_code"
+                            id="billing_postal_code" name="billing_postal_code" autoComplete="billing postal-code"
                             required={!formData.use_same_address}
                             value={formData.billing_address.postal_code}
                             onChange={handleInputChange}
@@ -528,12 +528,12 @@ export default function CheckoutPage() {
                       </div>
                       <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                         <div>
-                          <label className="block text-sm font-medium text-gray-700 mb-1.5">
+                          <label htmlFor="billing_country" className="block text-sm font-medium text-gray-700 mb-1.5">
                             {t('checkoutPage.country')} <span className="text-red-500">*</span>
                           </label>
                           <input
                             type="text"
-                            name="billing_country"
+                            id="billing_country" name="billing_country" autoComplete="billing country-name"
                             required={!formData.use_same_address}
                             value={formData.billing_address.country}
                             onChange={handleInputChange}
@@ -541,12 +541,12 @@ export default function CheckoutPage() {
                           />
                         </div>
                         <div>
-                          <label className="block text-sm font-medium text-gray-700 mb-1.5">
+                          <label htmlFor="billing_state" className="block text-sm font-medium text-gray-700 mb-1.5">
                             {t('checkoutPage.stateProvince')}
                           </label>
                           <input
                             type="text"
-                            name="billing_state"
+                            id="billing_state" name="billing_state" autoComplete="billing address-level1"
                             value={formData.billing_address.state}
                             onChange={handleInputChange}
                             className="w-full px-4 py-3 bg-white border border-gray-200 rounded-xl focus:ring-2 focus:ring-emerald-500 focus:border-transparent transition-all"
@@ -566,7 +566,7 @@ export default function CheckoutPage() {
                       required
                       checked={formData.gdpr_consent}
                       onChange={handleInputChange}
-                      className="w-5 h-5 text-emerald-600 border-gray-300 rounded focus:ring-emerald-500 mt-0.5"
+                      className="w-5 h-5 shrink-0 text-emerald-600 border-gray-300 rounded focus:ring-emerald-500 mt-0.5"
                     />
                     <span className="text-sm text-gray-700">
                       {t('footer.privacyAcceptPrefix')} <Link href="/privacy" className="underline">{t('footer.privacyPolicy')}</Link>{t('footer.privacyAcceptSuffix')} <span className="text-red-500">*</span>
@@ -578,7 +578,7 @@ export default function CheckoutPage() {
                       name="marketing_consent"
                       checked={formData.marketing_consent}
                       onChange={handleInputChange}
-                      className="w-5 h-5 text-emerald-600 border-gray-300 rounded focus:ring-emerald-500 mt-0.5"
+                      className="w-5 h-5 shrink-0 text-emerald-600 border-gray-300 rounded focus:ring-emerald-500 mt-0.5"
                     />
                     <span className="text-sm text-gray-700">
                       {t('checkoutPage.marketingConsent')}
@@ -587,7 +587,7 @@ export default function CheckoutPage() {
                 </div>
 
                 {error && (
-                  <div className="bg-red-50 border border-red-200 rounded-xl p-4">
+                  <div role="alert" className="bg-red-50 border border-red-200 rounded-xl p-4">
                     <p className="text-red-600 text-sm">{error}</p>
                   </div>
                 )}
@@ -622,10 +622,10 @@ export default function CheckoutPage() {
             >
               {/* Order summary card */}
               <div className="bg-emerald-50 border border-emerald-200 rounded-2xl p-5">
-                <div className="flex items-center justify-between">
-                  <div>
+                <div className="flex flex-wrap items-start justify-between gap-3">
+                  <div className="min-w-0">
                     <p className="text-sm text-emerald-700 mb-1">{t('checkoutPage.orderNumber')}</p>
-                    <p className="font-mono font-semibold text-gray-900">{orderData.order_number}</p>
+                    <p className="font-mono font-semibold text-gray-900 [overflow-wrap:anywhere]">{orderData.order_number}</p>
                   </div>
                   <div className="text-right">
                     <p className="text-sm text-emerald-700 mb-1">{t('cartPage.total')}</p>
@@ -665,7 +665,7 @@ export default function CheckoutPage() {
             </motion.div>
           )}
         </div>
-      </div>
+      </main>
       
       <Footer />
     </div>

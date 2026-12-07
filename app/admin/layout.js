@@ -1,6 +1,6 @@
 'use client';
 
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { useRouter, usePathname } from 'next/navigation';
 import Link from 'next/link';
 import { 
@@ -24,12 +24,15 @@ export default function AdminLayout({ children }) {
   const [isLoading, setIsLoading] = useState(true);
   const [sidebarOpen, setSidebarOpen] = useState(false);
   const [userEmail, setUserEmail] = useState('');
+  const toggleRef = useRef(null);
+  const closeRef = useRef(null);
 
-  // Initialize sidebar state based on screen size (only once on mount)
   useEffect(() => {
-    if (typeof window !== 'undefined') {
-      setSidebarOpen(window.innerWidth >= 1024);
-    }
+    const desktop = window.matchMedia('(min-width: 1024px)');
+    const update = () => setSidebarOpen(desktop.matches);
+    update();
+    desktop.addEventListener('change', update);
+    return () => desktop.removeEventListener('change', update);
   }, []);
 
   useEffect(() => {
@@ -55,6 +58,17 @@ export default function AdminLayout({ children }) {
       setSidebarOpen(false);
     }
   }, [pathname]);
+
+  const closeSidebar = () => {
+    setSidebarOpen(false);
+    toggleRef.current?.focus();
+  };
+
+  useEffect(() => {
+    if (sidebarOpen && window.matchMedia('(max-width: 1023px)').matches) {
+      closeRef.current?.focus();
+    }
+  }, [sidebarOpen]);
 
   const handleLogout = () => {
     localStorage.removeItem('admin_token');
@@ -91,8 +105,12 @@ export default function AdminLayout({ children }) {
   return (
     <div className="admin-shell relative">
       {/* Sidebar */}
-      <aside className={`fixed inset-y-0 left-0 z-50 w-64 bg-[#13261f] text-white shadow-xl transform transition-transform duration-200 ease-out ${
-        sidebarOpen ? 'translate-x-0' : '-translate-x-full'
+      <aside
+        id="admin-navigation"
+        inert={!sidebarOpen}
+        onKeyDown={(event) => { if (event.key === 'Escape') closeSidebar(); }}
+        className={`fixed inset-y-0 left-0 z-50 w-64 max-w-[calc(100%-2.75rem)] bg-[#13261f] text-white shadow-xl transform transition-transform duration-200 ease-out ${
+        sidebarOpen ? 'visible translate-x-0' : 'invisible -translate-x-full'
       }`}>
         <div className="flex flex-col h-full">
           {/* Logo */}
@@ -102,8 +120,11 @@ export default function AdminLayout({ children }) {
               <p className="text-xs text-emerald-100/70">Administration</p>
             </div>
             <button
-              onClick={() => setSidebarOpen(false)}
-              className="lg:hidden text-gray-400 hover:text-white"
+              ref={closeRef}
+              type="button"
+              onClick={closeSidebar}
+              aria-label="Close navigation"
+              className="-mr-2 grid min-h-11 min-w-11 place-items-center rounded-md text-emerald-50 hover:bg-white/10 lg:hidden"
             >
               <X className="w-6 h-6" />
             </button>
@@ -119,7 +140,8 @@ export default function AdminLayout({ children }) {
                 <Link
                   key={item.name}
                   href={item.href}
-                  onClick={() => setSidebarOpen(false)}
+                  onClick={() => { if (window.matchMedia('(max-width: 1023px)').matches) closeSidebar(); }}
+                  aria-current={isActive ? 'page' : undefined}
                   className={`flex items-center px-3 py-2.5 rounded-lg transition-colors duration-150 ${
                     isActive
                       ? 'bg-emerald-500 text-white shadow-sm'
@@ -162,10 +184,13 @@ export default function AdminLayout({ children }) {
         {/* Top Bar */}
         <header className="sticky top-0 z-40 h-16 bg-white/90 backdrop-blur border-b border-[#dce6df] flex items-center px-4 sm:px-6">
           <button
+            ref={toggleRef}
+            type="button"
             onClick={() => setSidebarOpen(!sidebarOpen)}
+            aria-controls="admin-navigation"
             aria-label={sidebarOpen ? 'Close navigation' : 'Open navigation'}
             aria-expanded={sidebarOpen}
-            className="rounded-md p-2 -ml-2 text-gray-600 hover:bg-[#edf5f0] hover:text-[#176c4d] transition-colors"
+            className="-ml-2 grid min-h-11 min-w-11 place-items-center rounded-md text-gray-600 hover:bg-[#edf5f0] hover:text-[#176c4d] transition-colors"
           >
             <Menu className="w-6 h-6" />
           </button>
@@ -192,7 +217,8 @@ export default function AdminLayout({ children }) {
       {sidebarOpen && (
         <div
           className="fixed inset-0 z-40 bg-black bg-opacity-50 lg:hidden"
-          onClick={() => setSidebarOpen(false)}
+          onClick={closeSidebar}
+          aria-hidden="true"
         />
       )}
     </div>

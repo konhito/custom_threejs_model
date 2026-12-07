@@ -95,10 +95,10 @@ function OrderSuccessContent() {
           <div className="absolute bottom-0 right-1/4 w-96 h-96 bg-cyan-200/20 rounded-full blur-3xl" />
         </div>
         <Navigation />
-        <div className="pt-32 pb-16 px-4 relative z-10">
+        <main className="pt-32 pb-16 px-4 relative z-10">
           <div className="max-w-2xl mx-auto text-center">
             <div className="bg-red-50 border border-red-200 rounded-xl p-6 mb-6">
-              <p className="text-red-600">{error || 'Order not found'}</p>
+              <h1 className="text-lg font-semibold text-red-800">{error || 'Order not found'}</h1>
             </div>
             <Link
               href="/shop"
@@ -108,7 +108,8 @@ function OrderSuccessContent() {
               Back to Shop
             </Link>
           </div>
-        </div>
+        </main>
+        <Footer />
       </div>
     );
   }
@@ -123,7 +124,7 @@ function OrderSuccessContent() {
 
       <Navigation />
 
-      <div className="pt-20 pb-16 px-4 relative z-10">
+      <main className="pt-24 pb-16 px-4 relative z-10">
         <div className="max-w-3xl mx-auto">
           {/* Success Header */}
           <div className="text-center mb-8">
@@ -139,13 +140,13 @@ function OrderSuccessContent() {
           </div>
 
           {/* Order Details Card */}
-          <div className="bg-white/80 backdrop-blur-xl rounded-2xl shadow-sm p-8 border border-gray-100 mb-6">
+          <div className="bg-white/80 backdrop-blur-xl rounded-2xl shadow-sm p-4 sm:p-8 border border-gray-100 mb-6">
             <h2 className="text-2xl font-bold text-gray-900 mb-6">Order Details</h2>
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
               <div>
                 <p className="text-sm text-gray-600 mb-1">Order Number</p>
-                <p className="text-lg font-bold text-gray-900">{order.order_number}</p>
+                <p className="text-lg font-bold text-gray-900 [overflow-wrap:anywhere]">{order.order_number}</p>
               </div>
               <div>
                 <p className="text-sm text-gray-600 mb-1">Order Date</p>
@@ -176,15 +177,15 @@ function OrderSuccessContent() {
               <h3 className="text-lg font-semibold text-gray-900 mb-4">Order Items</h3>
               <div className="space-y-3">
                 {order.items && order.items.map((item, index) => (
-                  <div key={index} className="flex justify-between items-center py-2 border-b border-gray-100">
+                  <div key={index} className="flex items-start justify-between gap-3 border-b border-gray-100 py-2">
                     <div>
-                      <p className="font-medium text-gray-900">{item.product_name}</p>
+                      <p className="font-medium text-gray-900 [overflow-wrap:anywhere]">{item.product_name}</p>
                       <p className="text-sm text-gray-600">
                         Quantity: {item.quantity}
                         {item.is_digital && <span className="ml-2 text-green-600">(Digital)</span>}
                       </p>
                     </div>
-                    <p className="font-semibold text-gray-900">
+                    <p className="shrink-0 font-semibold text-gray-900">
                       {formatCurrency(item.total_price, order.currency)}
                     </p>
                   </div>
@@ -194,7 +195,7 @@ function OrderSuccessContent() {
           </div>
 
           {/* Customer Information */}
-          <div className="bg-white/80 backdrop-blur-xl rounded-2xl shadow-sm p-8 border border-gray-100 mb-6">
+          <div className="bg-white/80 backdrop-blur-xl rounded-2xl shadow-sm p-4 sm:p-8 border border-gray-100 mb-6">
             <h2 className="text-2xl font-bold text-gray-900 mb-6">Customer Information</h2>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               <div>
@@ -203,7 +204,7 @@ function OrderSuccessContent() {
               </div>
               <div>
                 <p className="text-sm text-gray-600 mb-1">Email</p>
-                <p className="font-semibold text-gray-900">{order.customer_email}</p>
+                <p className="font-semibold text-gray-900 [overflow-wrap:anywhere]">{order.customer_email}</p>
               </div>
               {order.customer_phone && (
                 <div>
@@ -216,7 +217,7 @@ function OrderSuccessContent() {
 
           {/* Shipping Address */}
           {order.shipping_address && (
-            <div className="bg-white/80 backdrop-blur-xl rounded-2xl shadow-sm p-8 border border-gray-100 mb-6">
+            <div className="bg-white/80 backdrop-blur-xl rounded-2xl shadow-sm p-4 sm:p-8 border border-gray-100 mb-6">
               <h2 className="text-2xl font-bold text-gray-900 mb-4">Shipping Address</h2>
               <div className="text-gray-700">
                 <p className="font-medium">{order.shipping_address.street}</p>
@@ -229,8 +230,8 @@ function OrderSuccessContent() {
           )}
 
           {/* Invoice Section */}
-          <div className="bg-emerald-50/80 backdrop-blur-xl rounded-2xl shadow-sm p-8 border border-emerald-200 mb-6">
-            <div className="flex items-center justify-between">
+          <div className="bg-emerald-50/80 backdrop-blur-xl rounded-2xl shadow-sm p-4 sm:p-8 border border-emerald-200 mb-6">
+            <div className="flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-center">
               <div>
                 <h3 className="text-xl font-bold text-gray-900 mb-2">Invoice</h3>
                 <p className="text-gray-600">
@@ -240,7 +241,7 @@ function OrderSuccessContent() {
                 </p>
                 {invoice && (
                   <p className="text-sm text-gray-500 mt-1">
-                    Invoice Number: {invoice.invoice_number}
+                    Invoice Number: <span className="[overflow-wrap:anywhere]">{invoice.invoice_number}</span>
                   </p>
                 )}
               </div>
@@ -263,7 +264,7 @@ function OrderSuccessContent() {
               <div>
                 <h4 className="font-semibold text-gray-900 mb-1">Email Confirmation</h4>
                 <p className="text-sm text-gray-600">
-                  A confirmation email with your order details has been sent to <strong>{order.customer_email}</strong>.
+                  A confirmation email with your order details has been sent to <strong className="[overflow-wrap:anywhere]">{order.customer_email}</strong>.
                   {invoice && ' Your invoice has also been attached.'}
                 </p>
               </div>
@@ -279,15 +280,9 @@ function OrderSuccessContent() {
               <Home className="w-5 h-5" />
               Continue Shopping
             </Link>
-            <Link
-              href={`/orders?email=${encodeURIComponent(order.customer_email)}`}
-              className="flex-1 px-6 py-3.5 bg-white border border-gray-200 text-gray-700 font-semibold rounded-xl hover:bg-gray-50 hover:border-gray-300 transition-all text-center flex items-center justify-center gap-2"
-            >
-              View My Orders
-            </Link>
           </div>
         </div>
-      </div>
+      </main>
 
       <Footer />
     </div>

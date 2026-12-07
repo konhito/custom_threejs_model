@@ -80,6 +80,7 @@ const FloatingDockMobile = ({
               >
                 <a
                   href={item.href}
+                  aria-label={item.title}
                   key={item.title}
                     className="flex h-12 w-12 items-center justify-center rounded-full bg-white/90 backdrop-blur-xl border border-gray-200/60 shadow-lg hover:shadow-xl transition-all"
                   >
@@ -92,6 +93,8 @@ const FloatingDockMobile = ({
       </AnimatePresence>
       <button
         onClick={() => setOpen(!open)}
+        aria-label={open ? "Close menu" : "Open menu"}
+        aria-expanded={open}
         className="flex h-12 w-12 items-center justify-center rounded-full bg-white/90 backdrop-blur-xl border border-gray-200/60 shadow-lg hover:shadow-xl transition-all"
       >
         <IconLayoutNavbarCollapse className="h-6 w-6 text-gray-700" />
@@ -129,7 +132,7 @@ const FloatingDockDesktop = ({
             animate={{ opacity: 1, scale: 1 }}
             exit={{ opacity: 0, scale: 0.8 }}
             transition={{ duration: 0.2 }}
-            className="flex flex-col items-center gap-2.5"
+            className="flex min-h-0 flex-col items-center gap-2.5 px-1 [@media(max-height:750px)]:overflow-y-auto [@media(max-height:750px)]:overscroll-contain scrollbar-thin"
           >
             {items.map((item) => (
               <IconContainer mouseY={mouseY} key={item.title} {...item} />
@@ -142,10 +145,11 @@ const FloatingDockDesktop = ({
       <button
         onClick={() => setIsCollapsed(!isCollapsed)}
         className={cn(
-          "flex items-center justify-center rounded-full transition-all duration-300 border border-gray-200/40 hover:border-gray-300/50",
+          "flex items-center justify-center shrink-0 rounded-full transition-all duration-300 border border-gray-200/40 hover:border-gray-300/50",
           isCollapsed ? "w-10 h-10" : "w-8 h-8 mt-1"
         )}
         aria-label={isCollapsed ? "Expand menu" : "Collapse menu"}
+        aria-expanded={!isCollapsed}
       >
         <IconLayoutNavbarCollapse 
           className={cn(
@@ -214,7 +218,7 @@ function IconContainer({
   const isActive = pathname === href;
 
   return (
-    <a href={href} className="relative" style={{ overflow: 'visible' }}>
+    <a href={href} aria-label={title} aria-current={isActive ? "page" : undefined} className="relative rounded-full focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-800" style={{ overflow: 'visible' }}>
       <AnimatedTooltip tooltipContent={title}>
         <motion.div
           ref={ref}

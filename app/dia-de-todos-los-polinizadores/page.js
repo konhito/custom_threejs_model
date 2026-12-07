@@ -1,22 +1,19 @@
 import Link from "next/link";
 
 export const metadata = {
-  title: "Dia de Todos los Polinizadores",
+  title: "Día de Todos los Polinizadores",
   description:
-    "Manifiesto del Dia de Todos los Polinizadores dentro del universo AquaMundi.",
+    "Manifiesto del Día de Todos los Polinizadores dentro del universo AquaMundi.",
   alternates: {
     canonical: "https://www.aquamundi.org/dia-de-todos-los-polinizadores",
   },
 };
 
-const MANIFESTO_TEXT = [
-  "[Inserta aqui, sin alterar una sola palabra, el texto integro del manifiesto oficial del Dia de Todos los Polinizadores recibido en el Google Doc.]",
-  "[Este marcador mantiene la estructura de publicacion hasta integrar el documento fundacional definitivo.]",
-];
+const MANIFESTO_PDF = "https://www.asociacionnahiara.org/events/day-of-all-pollinators-manifesto.pdf";
 
 export default function DiaPolinizadoresManifestoPage() {
   return (
-    <main className="relative min-h-screen overflow-hidden bg-[#071a25] text-[#f9f3e6]">
+    <main lang="es" className="relative min-h-screen overflow-hidden bg-[#071a25] text-[#f9f3e6]">
       <div className="pointer-events-none absolute inset-0">
         <div className="absolute -left-24 top-12 h-72 w-72 rounded-full bg-[#2d6c8c]/45 blur-3xl" />
         <div className="absolute right-0 top-1/3 h-96 w-96 rounded-full bg-[#d98a3b]/30 blur-3xl" />
@@ -33,10 +30,10 @@ export default function DiaPolinizadoresManifestoPage() {
           </p>
 
           <h1
-            className="mt-4 text-4xl leading-tight md:text-6xl"
+            className="mt-4 text-balance text-3xl leading-tight sm:text-4xl md:text-6xl"
             style={{ fontFamily: "Playfair Display, serif" }}
           >
-            Dia de Todos los Polinizadores
+            Día de Todos los Polinizadores
           </h1>
 
           <p className="mt-4 max-w-3xl text-lg text-[#f9f3e6]/85" style={{ fontFamily: "Karla, sans-serif" }}>
@@ -60,17 +57,13 @@ export default function DiaPolinizadoresManifestoPage() {
         </header>
 
         <article className="mt-8 rounded-3xl border border-[#f9f3e6]/20 bg-[#0e2a3a]/80 p-6 md:p-10">
-          <p className="text-xs uppercase tracking-[0.26em] text-[#9ac8d8]">Texto oficial · misma version para ambos sitios</p>
-
-          <div className="mt-6 space-y-6 text-[1.05rem] leading-8 text-[#f9f3e6]/92" style={{ fontFamily: "Karla, sans-serif" }}>
-            {MANIFESTO_TEXT.map((paragraph) => (
-              <p key={paragraph}>{paragraph}</p>
-            ))}
-          </div>
-
-          <p className="mt-8 border-t border-[#f9f3e6]/15 pt-6 text-sm text-[#f9f3e6]/70">
-            Publicado en: https://www.aquamundi.org/dia-de-todos-los-polinizadores
+          <h2 className="text-xl font-semibold">Manifiesto oficial</h2>
+          <p className="mt-3 max-w-prose leading-relaxed text-[#f9f3e6]/85">
+            Lee el documento fundacional del Día de Todos los Polinizadores publicado por la Asociación Nahiara.
           </p>
+          <a href={MANIFESTO_PDF} className="mt-5 inline-flex min-h-11 items-center font-semibold text-[#f1c271] underline underline-offset-4">
+            Leer el manifiesto en PDF
+          </a>
         </article>
       </section>
     </main>

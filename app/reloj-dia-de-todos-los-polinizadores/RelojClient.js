@@ -1,6 +1,6 @@
 "use client";
 
-import { Fragment, useEffect, useMemo, useState } from "react";
+import { Fragment, useEffect, useState } from "react";
 import Link from "next/link";
 
 function getCycleDates(now = new Date()) {
@@ -52,33 +52,28 @@ function RealPollinator({ type }) {
 }
 
 const CLOCK_UNITS = [
-  { key: "dd", label: "Dias" },
+  { key: "dd", label: "Días" },
   { key: "hh", label: "Horas" },
   { key: "mm", label: "Min" },
   { key: "ss", label: "Seg" },
 ];
 
 export default function RelojClient() {
-  const [countdown, setCountdown] = useState(() => getCountdownState());
+  const [countdown, setCountdown] = useState(null);
 
   useEffect(() => {
-    const timer = setInterval(() => {
-      setCountdown(getCountdownState());
-    }, 1000);
-
+    const update = () => setCountdown(getCountdownState());
+    update();
+    const timer = setInterval(update, 1000);
     return () => clearInterval(timer);
   }, []);
 
-  const toward = useMemo(() => {
-    if (countdown.arrived) {
-      return "Hoy, 21 de junio, celebramos oficialmente el Dia de Todos los Polinizadores.";
-    }
-
-    return `Faltan para el 21 de junio de ${countdown.year}`;
-  }, [countdown]);
+  const toward = countdown?.arrived
+    ? "Hoy, 21 de junio, celebramos oficialmente el Día de Todos los Polinizadores."
+    : countdown ? `Faltan para el 21 de junio de ${countdown.year}` : "";
 
   return (
-    <main className={`page ${countdown.arrived ? "arrived" : ""}`}>
+    <main className={`page ${countdown?.arrived ? "arrived" : ""}`}>
       <section className="hero-frame">
         <div className="sun" />
         <div className="haze" />
@@ -102,24 +97,24 @@ export default function RelojClient() {
         <div className="stage">
           <p className="eyebrow">Universo Nahiara</p>
           <h1 id="headline">
-            Dia de <em>Todos</em>
+            Día de <em>Todos</em>
             <br />
             los Polinizadores
           </h1>
           <p className="subtitle">21 de junio · Solsticio</p>
 
-          {countdown.arrived ? (
+          {countdown?.arrived ? (
             <p className="celebrate">La red de la vida florece completa.</p>
           ) : null}
 
           <p className="toward">{toward}</p>
 
-          {!countdown.arrived ? (
-            <div className="clock" aria-live="polite" aria-label="Cuenta regresiva al 21 de junio">
+          {!countdown?.arrived ? (
+            <div className="clock" role="timer" aria-label="Cuenta regresiva al 21 de junio">
               {CLOCK_UNITS.map((unit, index) => (
                 <Fragment key={unit.key}>
                   <div className="unit">
-                    <span className="num">{countdown[unit.key]}</span>
+                    <span className="num">{countdown?.[unit.key] ?? "–"}</span>
                     <span className="label">{unit.label}</span>
                   </div>
                   {index < CLOCK_UNITS.length - 1 ? <span className="sep">:</span> : null}

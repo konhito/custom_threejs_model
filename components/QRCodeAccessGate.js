@@ -92,9 +92,9 @@ const QRCodeAccessGate = ({ onAccessGranted, children }) => {
         {/* Access Header */}
         <div className="bg-gradient-to-r from-green-600 via-emerald-600 to-teal-600 text-white py-4 shadow-lg">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div className="flex justify-between items-center">
+            <div className="flex flex-wrap items-center justify-between gap-2">
               <div className="flex items-center space-x-3">
-                <div className="w-8 h-8 bg-white/20 backdrop-blur-sm rounded-lg flex items-center justify-center">
+                <div className="w-8 h-8 shrink-0 bg-white/20 backdrop-blur-sm rounded-lg flex items-center justify-center">
                   <CheckCircle className="w-5 h-5 text-white" />
                 </div>
                 <div>
@@ -104,7 +104,7 @@ const QRCodeAccessGate = ({ onAccessGranted, children }) => {
               </div>
               <button
                 onClick={handleLogout}
-                className="px-3 py-1.5 bg-white/20 backdrop-blur-sm rounded-lg text-white hover:bg-white/30 transition-all duration-200 text-xs font-medium"
+                className="min-h-11 px-3 py-1.5 bg-white/20 backdrop-blur-sm rounded-lg text-white hover:bg-white/30 transition-all duration-200 text-xs font-medium"
               >
                 Sign Out
               </button>
@@ -218,12 +218,15 @@ const QRCodeAccessGate = ({ onAccessGranted, children }) => {
                     className="w-full px-4 py-3 pr-12 bg-green-700/50 border border-green-600 rounded-xl text-white placeholder-green-400 focus:ring-2 focus:ring-green-500 focus:border-green-500 transition-all duration-200 text-base sm:text-lg font-mono tracking-wider"
                     placeholder="Enter access code"
                     required
+                    aria-invalid={Boolean(error)}
+                    aria-describedby={error ? "author-access-error" : undefined}
                     disabled={isLoading || attempts >= 3}
                   />
                   <button
                     type="button"
                     onClick={() => setShowPassword(!showPassword)}
-                    className="absolute right-3 top-1/2 transform -translate-y-1/2 text-green-400 hover:text-green-300 transition-colors"
+                    aria-label={showPassword ? "Hide access code" : "Show access code"}
+                    className="absolute right-0.5 top-1/2 grid size-11 -translate-y-1/2 place-items-center rounded-xl text-green-200 hover:text-white focus-visible:outline-2"
                     disabled={isLoading || attempts >= 3}
                   >
                     {showPassword ? <EyeOff className="w-5 h-5" /> : <Eye className="w-5 h-5" />}
@@ -232,7 +235,7 @@ const QRCodeAccessGate = ({ onAccessGranted, children }) => {
               </div>
 
               {error && (
-                <div className="flex items-center space-x-3 text-red-300 bg-red-900/30 border border-red-800 p-3 rounded-lg">
+                <div id="author-access-error" role="alert" className="flex items-center space-x-3 text-red-300 bg-red-900/30 border border-red-800 p-3 rounded-lg">
                   <XCircle className="w-4 h-4 sm:w-5 sm:h-5 flex-shrink-0" />
                   <span className="text-xs sm:text-sm font-medium">{error}</span>
                 </div>

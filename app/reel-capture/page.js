@@ -266,7 +266,7 @@ export default function ReelCapturePage() {
 
       <section className="capture-workspace" aria-label="Flower Reel Recorder">
         <div className="capture-preview">
-          <canvas ref={outputCanvasRef} width={WIDTH} height={HEIGHT} aria-label="3D flower preview" />
+          <canvas ref={outputCanvasRef} width={WIDTH} height={HEIGHT} style={{ display: "block", width: "100%", height: "auto" }} aria-label="3D flower preview" />
         </div>
         <div className="capture-controls">
           <label htmlFor="glb-url">Public S3 GLB URL</label>
@@ -303,10 +303,9 @@ export default function ReelCapturePage() {
         .capture-intro span { color: #dce5db; font: 400 1rem/1.5 Arial, sans-serif; }
         .capture-workspace { align-items: center; display: grid; gap: clamp(1.5rem, 5vw, 5rem); grid-template-columns: minmax(0, 27rem) minmax(17rem, 30rem); justify-content: center; margin: auto; max-width: 70rem; }
         .capture-preview { aspect-ratio: 9 / 16; background: ${BACKGROUND}; box-shadow: 0 8px 8px rgba(0, 0, 0, 0.26); overflow: hidden; width: 100%; }
-        .capture-preview canvas { display: block; height: 100%; width: 100%; }
-        .capture-controls { display: grid; gap: 0.65rem; }
+        .capture-controls { display: grid; grid-template-columns: minmax(0, 1fr); gap: 0.65rem; }
         label { color: #f3eee2; font: 700 0.85rem/1.2 Arial, sans-serif; margin-top: 0.7rem; }
-        input { background: #f3eee2; border: 1px solid #b9c6b8; border-radius: 0.4rem; color: #123328; font: 400 0.9rem/1.2 Arial, sans-serif; min-height: 2.75rem; padding: 0.6rem 0.7rem; width: 100%; }
+        input { background: #f3eee2; border: 1px solid #b9c6b8; border-radius: 0.4rem; color: #123328; font: 400 0.9rem/1.2 Arial, sans-serif; min-height: 2.75rem; min-width: 0; padding: 0.6rem 0.7rem; width: 100%; }
         input:focus-visible, button:focus-visible { outline: 3px solid #f5cf75; outline-offset: 3px; }
         .capture-url { display: flex; gap: 0.5rem; }
         .capture-url input { min-width: 0; }

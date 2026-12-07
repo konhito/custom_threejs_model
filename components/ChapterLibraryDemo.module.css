@@ -4,50 +4,53 @@
     linear-gradient(180deg, #fffdfa 0%, #ffffff 42rem);
 }
 
-.library > div {
+.content {
   display: grid;
   gap: 1.5rem;
   grid-template-columns: minmax(0, 1fr) 22rem;
   grid-template-areas:
     "header header"
+    "path path"
+    "error error"
     "hive google"
     "hive login";
 }
 
-.library > div > header { grid-area: header; }
-.library > div > a { grid-area: google; align-self: end; margin: 0; }
-.library > div > section[id="library-login"] { grid-area: login; margin: 0; }
-.library > div > .hive { grid-area: hive; margin: 0; }
+.content > header { grid-area: header; }
+.readingPath { grid-area: path; }
+.error { grid-area: error; }
+.content > a { grid-area: google; align-self: end; margin: 0; }
+.content > section[id="library-login"] { grid-area: login; margin: 0; }
+.content > .hive { grid-area: hive; margin: 0; }
 
-.signedIn > div {
+.signedIn .content {
   display: block;
 }
 
-.signedIn > div > .hive {
+.signedIn .content > .hive {
   margin-top: 2.5rem;
 }
 
-.library header h1 { font-size: 0 !important; }
-.library header h1::after {
+.title {
   color: #1c1917;
-  content: "Nahiara Chapter Library";
   font-family: "Cormorant Garamond", serif;
-  font-size: clamp(3rem, 7vw, 5.25rem);
+  font-size: clamp(2.25rem, 7vw, 5.25rem);
   font-style: normal;
   font-weight: 700;
   letter-spacing: -0.035em;
-  line-height: 0.9;
+  line-height: 1;
+  text-wrap: balance;
 }
 
-.library > div > section[id="library-login"] {
+.content > section[id="library-login"] {
   display: block !important;
   border-color: #e7e2d8;
   box-shadow: none;
 }
 
-.library > div > section[id="library-login"] > aside { display: none; }
-.library > div > section[id="library-login"] > div { padding: 1.5rem; }
-.library > div > section[id="library-login"] h2 {
+.content > section[id="library-login"] > aside { display: none; }
+.content > section[id="library-login"] > div { padding: clamp(1rem, 4vw, 1.5rem); }
+.content > section[id="library-login"] h2 {
   font-family: "Cormorant Garamond", serif;
   font-size: 2rem;
   line-height: 1;
@@ -126,11 +129,13 @@
 }
 
 @media (max-width: 900px) {
-  .library > div {
+  .content {
     display: block;
   }
 
-  .library > div > a,
-  .library > div > section[id="library-login"],
-  .library > div > .hive { margin-top: 1.5rem; }
+  .readingPath,
+  .error,
+  .content > a,
+  .content > section[id="library-login"],
+  .content > .hive { margin-top: 1.5rem; }
 }

@@ -216,7 +216,7 @@ export default function AdminProductsPage() {
   return (
     <div className="space-y-6">
       {/* Header */}
-      <div className="flex justify-between items-center">
+      <div className="flex flex-wrap items-start justify-between gap-3 sm:items-center">
         <div>
           <h1 className="text-3xl font-bold text-gray-900">Products</h1>
           <p className="text-gray-900 mt-1 font-medium">Manage your product catalog</p>
@@ -292,11 +292,11 @@ export default function AdminProductsPage() {
                 <p className="text-sm text-gray-900 mb-4 line-clamp-2">{product.description}</p>
 
                 <div className="space-y-2 mb-4">
-                  <div className="flex items-center justify-between text-sm">
+                  <div className="flex items-center justify-between gap-3 text-sm [overflow-wrap:anywhere]">
                     <span className="text-gray-900 font-medium">SKU:</span>
                     <span className="font-semibold text-gray-900">{product.sku}</span>
                   </div>
-                  <div className="flex items-center justify-between text-sm">
+                  <div className="flex items-center justify-between gap-3 text-sm [overflow-wrap:anywhere]">
                     <span className="text-gray-900 font-medium">Category:</span>
                     <span className="font-semibold text-gray-900 capitalize">{product.category}</span>
                   </div>
@@ -310,7 +310,7 @@ export default function AdminProductsPage() {
                     </div>
                   </div>
                   {!product.is_digital && (
-                    <div className="flex items-center justify-between text-sm">
+                    <div className="flex items-center justify-between gap-3 text-sm [overflow-wrap:anywhere]">
                       <span className="text-gray-900 font-medium">Stock:</span>
                       <span className={`font-semibold ${product.stock_quantity > 0 ? 'text-green-600' : 'text-red-600'}`}>
                         {product.stock_quantity} units
@@ -330,6 +330,7 @@ export default function AdminProductsPage() {
                   </button>
                   <button
                     onClick={() => handleDelete(product.id)}
+                    aria-label={`Delete ${product.name}`}
                     className="flex items-center justify-center px-3 py-2 bg-red-50 text-red-600 rounded-lg hover:bg-red-100 transition-colors"
                   >
                     <Trash2 className="w-4 h-4" />
@@ -348,9 +349,9 @@ export default function AdminProductsPage() {
       {/* Add/Edit Product Modal */}
       {showModal && (
         <div className="fixed inset-0 z-50 overflow-y-auto bg-black bg-opacity-50 flex items-center justify-center p-4">
-          <div className="bg-white rounded-xl max-w-4xl w-full max-h-[90vh] overflow-y-auto">
+          <div className="bg-white rounded-xl max-w-4xl w-full max-h-[90dvh] overflow-y-auto">
             {/* Modal Header */}
-            <div className="sticky top-0 bg-white border-b border-gray-200 px-6 py-4 flex items-center justify-between">
+            <div className="sticky top-0 z-10 flex items-start justify-between gap-3 border-b border-gray-200 bg-white px-4 py-3 sm:px-6 sm:py-4">
               <div>
                 <h2 className="text-2xl font-bold text-gray-900">
                   {editingProduct ? 'Edit Product' : 'Add New Product'}
@@ -364,7 +365,8 @@ export default function AdminProductsPage() {
                   setShowModal(false);
                   resetForm();
                 }}
-                className="text-gray-400 hover:text-gray-900"
+                aria-label="Close product editor"
+                className="grid min-h-11 min-w-11 place-items-center rounded-md text-gray-600 hover:bg-gray-100 hover:text-gray-900"
               >
                 <X className="w-6 h-6" />
               </button>

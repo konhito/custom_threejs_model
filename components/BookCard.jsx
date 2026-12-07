@@ -4,7 +4,7 @@ import { useState } from "react";
 import Image from "next/image";
 import { motion } from "motion/react";
 import Link from "next/link";
-import { ShoppingCart, BookOpen, Heart, Eye } from "lucide-react";
+import { ShoppingCart, BookOpen } from "lucide-react";
 import { useTranslation } from "../lib/useTranslation";
 
 export default function BookCard({
@@ -17,7 +17,6 @@ export default function BookCard({
 }) {
   const { t, isLoading } = useTranslation();
   const [isHovered, setIsHovered] = useState(false);
-  const [isLiked, setIsLiked] = useState(false);
   const isBook = product.type === "book";
 
   return (
@@ -33,26 +32,8 @@ export default function BookCard({
       <div
         className="relative bg-white rounded-2xl overflow-hidden border border-gray-100 shadow-sm hover:shadow-xl transition-shadow duration-500"
       >
-        {/* Top Actions */}
-        <div className="absolute top-3 right-3 z-30 flex gap-2">
-          <motion.button
-            whileHover={{ scale: 1.1 }}
-            whileTap={{ scale: 0.9 }}
-            onClick={(e) => {
-              e.stopPropagation();
-              setIsLiked(!isLiked);
-            }}
-            className={`w-9 h-9 rounded-full flex items-center justify-center backdrop-blur-md transition-all duration-300 ${isLiked
-                ? 'bg-rose-500 text-white shadow-lg shadow-rose-500/30'
-                : 'bg-white/80 text-gray-400 hover:bg-white hover:text-rose-500'
-              }`}
-          >
-            <Heart className={`w-4 h-4 ${isLiked ? 'fill-current' : ''}`} />
-          </motion.button>
-        </div>
-
         {/* Book Cover Section */}
-        <div className="relative h-80 bg-gradient-to-b from-stone-100 to-stone-50 overflow-hidden flex items-center justify-center p-8">
+        <div className="relative h-60 sm:h-80 bg-gradient-to-b from-stone-100 to-stone-50 overflow-hidden flex items-center justify-center p-8">
           {/* Subtle grid texture */}
           <div
             className="absolute inset-0 opacity-[0.03]"
@@ -63,7 +44,7 @@ export default function BookCard({
 
           {/* Book Image with 3D effect */}
           <motion.div
-            className="relative w-44 h-60"
+            className="relative h-48 w-36 sm:h-60 sm:w-44"
             animate={{
               rotateY: isHovered ? -8 : 0,
               y: isHovered ? -4 : 0,
@@ -104,20 +85,6 @@ export default function BookCard({
               />
             </div>
           </motion.div>
-
-          {/* Quick View overlay */}
-          <motion.div
-            className="absolute inset-0 bg-black/30 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300"
-            initial={false}
-          >
-            <Link
-              href="/library"
-              className="px-4 py-2 bg-white rounded-full text-gray-900 font-medium text-sm flex items-center gap-2 shadow-lg"
-            >
-              <Eye className="w-4 h-4" />
-              {isLoading ? "" : t("shopPage.previewFreeChapters")}
-            </Link>
-          </motion.div>
         </div>
 
         {/* Content Section */}
@@ -145,21 +112,21 @@ export default function BookCard({
                 whileHover={{ scale: 1.01 }}
                 whileTap={{ scale: 0.99 }}
                 onClick={() => onAddToCart(product, false)}
-                className="w-full px-4 py-3 bg-gray-900 text-white font-medium rounded-xl hover:bg-gray-800 transition-colors flex items-center justify-between"
+                className="w-full px-4 py-3 bg-gray-900 text-white font-medium rounded-xl hover:bg-gray-800 transition-colors flex items-center justify-between gap-2 text-left"
               >
                 <div className="flex items-center gap-2">
                   <ShoppingCart className="w-4 h-4" />
                   <span className="text-sm">{isLoading ? "" : t("shopPage.buyPrintedBook")}</span>
                 </div>
-                <span className="text-sm font-bold">{formatCurrency(price, currency)}</span>
+                <span className="shrink-0 text-sm font-bold">{formatCurrency(price, currency)}</span>
               </motion.button>
             )}
 
-            {isBook && <Link href="/library" className="flex w-full items-center justify-between rounded-xl border border-amber-300 bg-amber-50 px-4 py-3 text-sm font-semibold text-amber-950 transition hover:bg-amber-100"><span className="flex items-center gap-2"><BookOpen className="w-4 h-4"/>{isLoading ? "" : t("shopPage.readDigitally")}</span><span className="text-right text-xs leading-4">{isLoading ? "" : t("shopPage.firstThreeFree")}<br/>{isLoading ? "" : t("shopPage.unlockChapters")}</span></Link>}
+            {isBook && <Link href="/library" className="flex min-h-11 w-full flex-wrap items-center justify-between gap-2 rounded-xl border border-amber-300 bg-amber-50 px-4 py-3 text-sm font-semibold text-amber-950 transition hover:bg-amber-100"><span className="flex items-center gap-2"><BookOpen className="w-4 h-4"/>{isLoading ? "" : t("shopPage.readDigitally")}</span><span className="text-xs leading-4">{isLoading ? "" : t("shopPage.firstThreeFree")}</span></Link>}
             {readingLanguages.length > 1 && (
               <div className="flex flex-wrap gap-2" aria-label="Reading language">
                 {readingLanguages.map((code) => (
-                  <Link key={code} href={`/library?lang=${code}`} lang={code} className="rounded-lg border border-stone-300 px-3 py-2 text-sm font-medium text-stone-800 hover:bg-amber-50">
+                  <Link key={code} href={`/library?lang=${code}`} lang={code} className="inline-flex min-h-11 items-center rounded-lg border border-stone-300 px-3 py-2 text-sm font-medium text-stone-800 hover:bg-amber-50">
                     {{ es: "Español", en: "English", de: "Deutsch" }[code]}
                   </Link>
                 ))}

@@ -9,7 +9,8 @@ import { Navigation as SwiperNavigation } from "swiper/modules";
 import "swiper/css";
 import "swiper/css/navigation";
 import { useState, useRef, useEffect } from "react";
-import { motion } from "motion/react";
+import { motion, useReducedMotion } from "motion/react";
+import { useTranslation } from "@/lib/useTranslation";
 import Pollinator3D from "../../../components/Pollinator3D";
 import { naturalPollinators, roboticPollinators, createGLBPath, uiTranslations } from "./pollinatorData";
 
@@ -28,6 +29,14 @@ const getLocalizedContent = (content, lang = 'en') => {
 // Enhanced 3D Model Viewer Component with GLB support
 function Pollinator3DViewer({ pollinator, onClose, language = 'en' }) {
   const canvasRef = useRef(null);
+  const dialogRef = useRef(null);
+  const reduceMotion = useReducedMotion();
+
+  useEffect(() => {
+    const dialog = dialogRef.current;
+    dialog.showModal();
+    return () => dialog.close();
+  }, []);
   const [isLoaded, setIsLoaded] = useState(false);
   const [error, setError] = useState(null);
   const [isMounted, setIsMounted] = useState(false);
@@ -40,6 +49,7 @@ function Pollinator3DViewer({ pollinator, onClose, language = 'en' }) {
     if (!isMounted || !pollinator.glbPath || !canvasRef.current) return;
 
     let renderer, scene, camera, animationId;
+    let cancelled = false;
     const cleanupFns = [];
 
     const loadGLB = async () => {
@@ -50,7 +60,7 @@ function Pollinator3DViewer({ pollinator, onClose, language = 'en' }) {
         const { OrbitControls } = await import("three/examples/jsm/controls/OrbitControls.js");
 
         const container = canvasRef.current;
-        if (!container) return;
+        if (cancelled || !container) return;
 
         while (container.firstChild) {
           container.removeChild(container.firstChild);
@@ -98,6 +108,7 @@ function Pollinator3DViewer({ pollinator, onClose, language = 'en' }) {
         const dracoLoader = new DRACOLoader();
         dracoLoader.setDecoderPath("https://www.gstatic.com/draco/versioned/decoders/1.5.6/");
         dracoLoader.setDecoderConfig({ type: "js" });
+        cleanupFns.push(() => dracoLoader.dispose());
 
         const loader = new GLTFLoader();
         loader.setDRACOLoader(dracoLoader);
@@ -107,6 +118,7 @@ function Pollinator3DViewer({ pollinator, onClose, language = 'en' }) {
           pollinator.glbPath,
           (gltf) => {
             const model = gltf.scene;
+            if (cancelled) return;
             model.traverse((node) => {
               if (node.isMesh) {
                 node.castShadow = true;
@@ -138,7 +150,7 @@ function Pollinator3DViewer({ pollinator, onClose, language = 'en' }) {
 
             const controls = new OrbitControls(camera, renderer.domElement);
             controls.enableDamping = true;
-            controls.autoRotate = true;
+            controls.autoRotate = !reduceMotion;
             controls.autoRotateSpeed = 0.8;
             controls.enablePan = false;
             cleanupFns.push(() => controls.dispose());
@@ -155,6 +167,7 @@ function Pollinator3DViewer({ pollinator, onClose, language = 'en' }) {
           },
           undefined,
           (err) => {
+            if (cancelled) return;
             console.error("GLB load error:", err);
             setError("Failed to load 3D model");
           }
@@ -168,9 +181,10 @@ function Pollinator3DViewer({ pollinator, onClose, language = 'en' }) {
     loadGLB();
 
     return () => {
+      cancelled = true;
       cleanupFns.forEach((fn) => fn());
     };
-  }, [isMounted, pollinator.glbPath]);
+  }, [isMounted, pollinator.glbPath, reduceMotion]);
 
   // Map pollinator types to procedural 3D types
   const getPollinatorType = (name, scientificName) => {
@@ -204,34 +218,37 @@ function Pollinator3DViewer({ pollinator, onClose, language = 'en' }) {
   const hasGLBModel = pollinator.glbPath;
 
   return (
-    <div className="fixed inset-0 z-50 flex items-center justify-center p-2 sm:p-4 bg-black/70 backdrop-blur-sm" onClick={onClose}>
-      <div className="bg-white/95 backdrop-blur-xl rounded-3xl shadow-2xl max-w-5xl w-full max-h-[90vh] overflow-hidden border border-white/20" onClick={(e) => e.stopPropagation()}>
-        {/* Header */}
-        <div className="relative p-6 bg-gradient-to-r from-amber-500/10 to-orange-500/10 border-b border-white/10">
+    <dialog
+      ref={dialogRef}
+      aria-labelledby="pollinator-viewer-title"
+      onCancel={(event) => { event.preventDefault(); onClose(); }}
+      onClick={(event) => { if (event.target === event.currentTarget) onClose(); }}
+      className="fixed inset-0 m-auto max-h-[calc(100dvh-1rem)] w-[calc(100%-1rem)] max-w-5xl overflow-y-auto overscroll-contain rounded-2xl border border-white/20 bg-white/95 p-0 backdrop:bg-black/70 sm:w-[calc(100%-2rem)]"
+    >
+        <div className="relative px-5 pb-4 pt-14 text-center sm:p-6 sm:px-16">
           <button
+            type="button"
             onClick={onClose}
-            className="absolute top-4 right-4 w-10 h-10 bg-white/20 hover:bg-white/30 rounded-full flex items-center justify-center transition-all duration-200 backdrop-blur-sm"
+            aria-label={uiTranslations[language].card.close}
+            className="absolute right-2 top-2 grid size-11 place-items-center rounded-full text-slate-800 hover:bg-slate-100 focus-visible:outline-2 sm:right-4 sm:top-4"
           >
-            <span className="text-xl">×</span>
+            <span className="text-xl" aria-hidden="true">×</span>
           </button>
-
-          <div className="text-center">
-            <h2 className="text-2xl font-bold text-gray-800 mb-2">
-              {pollinator.name} - {uiTranslations[language].card.view3d}
-            </h2>
-            <p className="text-gray-600 mb-4">{pollinator.scientificName}</p>
-          </div>
+          <h2 id="pollinator-viewer-title" className="text-balance text-xl font-bold text-gray-800 sm:text-2xl">
+            {pollinator.name} — {uiTranslations[language].card.view3d}
+          </h2>
+          <p className="mt-1 text-gray-600">{pollinator.scientificName}</p>
         </div>
 
         {/* 3D Model Viewer */}
-        <div className="relative bg-gradient-to-br from-slate-50 to-blue-50 h-64 sm:h-96">
+        <div className="relative bg-gradient-to-br from-slate-50 to-blue-50 h-[min(48dvh,16rem)] sm:h-96">
           {hasGLBModel && isMounted ? (
             <div ref={canvasRef} className="w-full h-full" />
           ) : (
             <Pollinator3D
               type={pollinatorType}
               size={1.2}
-              autoRotate={true}
+              autoRotate={!reduceMotion}
             />
           )}
           {error && (
@@ -242,7 +259,7 @@ function Pollinator3DViewer({ pollinator, onClose, language = 'en' }) {
               </div>
             </div>
           )}
-          {!isLoaded && hasGLBModel && (
+          {!isLoaded && hasGLBModel && !error && (
             <div className="absolute inset-0 flex items-center justify-center">
               <div className="w-8 h-8 border-2 border-amber-500 border-t-transparent rounded-full animate-spin" />
             </div>
@@ -250,7 +267,7 @@ function Pollinator3DViewer({ pollinator, onClose, language = 'en' }) {
         </div>
 
         {/* Pollinator Information */}
-        <div className="p-6 bg-gray-50 max-h-64 overflow-y-auto">
+        <div className="bg-gray-50 p-5 sm:p-6">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
             <div>
               <h4 className="font-semibold text-gray-800 mb-2">{uiTranslations[language].card.description}</h4>
@@ -274,13 +291,13 @@ function Pollinator3DViewer({ pollinator, onClose, language = 'en' }) {
             )}
           </div>
         </div>
-      </div>
-    </div>
+    </dialog>
   );
 }
 
 export default function PollinatorsGalleryPage() {
-  const [language, setLanguage] = useState('en');
+  const { locale } = useTranslation();
+  const language = Object.hasOwn(uiTranslations, locale) ? locale : 'en';
   const [selected3DModel, setSelected3DModel] = useState(null);
   const swiperRef = useRef(null);
   const [activeIndex, setActiveIndex] = useState(0);
@@ -598,10 +615,7 @@ export default function PollinatorsGalleryPage() {
 
 function PollinatorCard({ pollinator, onView3D, language = 'en' }) {
   return (
-    <Link
-      href={`/pollinators/gallery/${pollinator.slug}?lang=${language}`}
-      className="block bg-white rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 overflow-hidden group cursor-pointer"
-    >
+    <article className="bg-white rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 overflow-hidden group">
       <div className="relative overflow-hidden">
         <Image
           src={pollinator.image}
@@ -630,24 +644,22 @@ function PollinatorCard({ pollinator, onView3D, language = 'en' }) {
           {getLocalizedContent(pollinator.description, language)}
         </p>
 
-        <div className="flex items-center justify-between">
-          <div className="flex items-center space-x-2 text-amber-600 font-medium group-hover:text-amber-700 transition-colors duration-200">
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <Link href={`/pollinators/gallery/${pollinator.slug}?lang=${language}`} className="inline-flex min-h-11 items-center gap-2 rounded-md font-medium text-amber-800 focus-visible:outline-2 group-hover:text-amber-900">
             <span>{uiTranslations[language].card.readDetails}</span>
             <ArrowRight className="w-4 h-4 transform group-hover:translate-x-1 transition-transform duration-200" />
-          </div>
+          </Link>
           <button
-            onClick={(e) => {
-              e.stopPropagation();
-              onView3D(pollinator);
-            }}
-            className="px-3 py-1.5 bg-amber-100 text-amber-700 rounded-full text-xs font-medium hover:bg-amber-200 transition-colors duration-200 flex items-center space-x-1"
+            type="button"
+            onClick={() => onView3D(pollinator)}
+            className="min-h-11 px-3 py-1.5 bg-amber-100 text-amber-700 rounded-full text-xs font-medium hover:bg-amber-200 transition-colors duration-200 flex items-center space-x-1"
           >
             <Box className="w-3 h-3" />
             <span>{uiTranslations[language].card.view3d}</span>
           </button>
         </div>
       </div>
-    </Link>
+    </article>
   );
 }
 

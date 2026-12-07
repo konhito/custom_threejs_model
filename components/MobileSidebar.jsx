@@ -1,6 +1,7 @@
 "use client";
 
-import { useState, useEffect } from "react";
+import { useState, useEffect, useRef } from "react";
+import { usePathname } from "next/navigation";
 import Link from "next/link";
 import { motion, AnimatePresence } from "motion/react";
 import {
@@ -100,16 +101,13 @@ const getNavItems = (t) => [
 export default function MobileSidebar() {
   const [isOpen, setIsOpen] = useState(false);
   const [cartCount, setCartCount] = useState(0);
-  const [pathname, setPathname] = useState("/");
+  const pathname = usePathname();
+  const dialogRef = useRef(null);
   const [expandedItem, setExpandedItem] = useState(null);
   const { t } = useTranslation();
 
   // Get navigation items with translations
   const BASE_NAV_ITEMS = getNavItems(t);
-
-  useEffect(() => {
-    setPathname(window.location.pathname);
-  }, []);
 
   // Update cart count
   useEffect(() => {
@@ -129,15 +127,21 @@ export default function MobileSidebar() {
     setIsOpen(false);
   }, [pathname]);
 
-  // Prevent body scroll when sidebar is open
   useEffect(() => {
-    if (isOpen) {
-      document.body.style.overflow = 'hidden';
-    } else {
-      document.body.style.overflow = '';
+    const dialog = dialogRef.current;
+    if (!isOpen) {
+      dialog.close();
+      return;
     }
+    dialog.showModal();
+    const previousOverflow = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+    const desktop = window.matchMedia("(min-width: 1024px)");
+    const closeOnDesktop = event => { if (event.matches) setIsOpen(false); };
+    desktop.addEventListener("change", closeOnDesktop);
     return () => {
-      document.body.style.overflow = '';
+      desktop.removeEventListener("change", closeOnDesktop);
+      document.body.style.overflow = previousOverflow;
     };
   }, [isOpen]);
 
@@ -149,7 +153,6 @@ export default function MobileSidebar() {
 
   const isPathActive = (target) => normalizePath(pathname) === normalizePath(target);
   const isCartPage = normalizePath(pathname) === "/cart";
-  const isHomePage = normalizePath(pathname) === "/";
 
   return (
     <>
@@ -157,39 +160,32 @@ export default function MobileSidebar() {
       <button
         onClick={() => setIsOpen(true)}
         className="lg:hidden fixed top-4 right-4 z-[9998] flex items-center justify-center w-12 h-12 rounded-full bg-white/90 backdrop-blur-xl border border-gray-200/60 shadow-lg hover:shadow-xl transition-all"
-        aria-label="Open menu"
+        aria-label={t("nav.menu")}
+        aria-haspopup="dialog"
+        aria-expanded={isOpen}
+        aria-controls="mobile-navigation"
       >
         <FaBars className="w-5 h-5 text-gray-700" />
       </button>
 
-      {/* Overlay */}
-      <AnimatePresence>
-        {isOpen && (
-          <motion.div
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            exit={{ opacity: 0 }}
-            transition={{ duration: 0.15 }}
-            className="lg:hidden fixed inset-0 bg-black/40 z-[9998]"
-            onClick={() => setIsOpen(false)}
-          />
-        )}
-      </AnimatePresence>
-
-      {/* Sidebar */}
-      <AnimatePresence>
-        {isOpen && (
-          <motion.div
-            initial={{ x: "100%" }}
-            animate={{ x: 0 }}
-            exit={{ x: "100%" }}
-            transition={{ type: "tween", duration: 0.25, ease: [0.32, 0.72, 0, 1] }}
-            className="lg:hidden fixed top-0 right-0 h-full w-[85%] max-w-sm bg-white z-[9999] shadow-2xl overflow-hidden flex flex-col"
-            style={{ willChange: "transform" }}
-          >
+      <dialog
+        id="mobile-navigation"
+        ref={dialogRef}
+        data-lenis-prevent
+        aria-labelledby="mobile-navigation-title"
+        onClose={() => setIsOpen(false)}
+        onClick={(event) => {
+          if (event.target === event.currentTarget) {
+            const bounds = event.currentTarget.getBoundingClientRect();
+            if (event.clientX < bounds.left) setIsOpen(false);
+          }
+        }}
+        className="fixed inset-y-0 right-0 left-auto m-0 h-dvh max-h-none w-[85%] max-w-sm flex-col overflow-hidden bg-white p-0 backdrop:bg-black/40 open:flex"
+      >
             {/* Header */}
             <div className="flex items-center justify-between px-6 py-4 border-b border-gray-200 bg-gradient-to-r from-blue-50 to-purple-50">
               <h2
+                id="mobile-navigation-title"
                 className="text-2xl font-bold text-gray-800"
                 style={{ fontFamily: '"Cormorant Garamond", serif' }}
               >
@@ -197,16 +193,16 @@ export default function MobileSidebar() {
               </h2>
               <button
                 onClick={() => setIsOpen(false)}
-                className="p-2 rounded-full hover:bg-white/50 transition-colors"
-                aria-label="Close menu"
+                className="grid size-11 shrink-0 place-items-center rounded-full hover:bg-white/50 transition-colors"
+                aria-label={t("nav.closeMenu")}
               >
                 <FaTimes className="w-6 h-6 text-gray-600" />
               </button>
             </div>
 
             {/* Navigation Items */}
-            <nav className="flex-1 overflow-y-auto px-4 py-6 space-y-2">
-              {BASE_NAV_ITEMS.map((item, index) => {
+            <nav aria-labelledby="mobile-navigation-title" className="min-h-0 flex-1 overscroll-contain overflow-y-auto px-4 py-4 space-y-2">
+              {BASE_NAV_ITEMS.map((item) => {
                 const IconComponent = item.icon;
                 const isActive = isPathActive(item.path);
                 const hasSubItems = item.subItems && item.subItems.length > 0;
@@ -218,6 +214,7 @@ export default function MobileSidebar() {
                       {hasSubItems ? (
                         <button
                           onClick={() => setExpandedItem(isExpanded ? null : item.name)}
+                          aria-expanded={isExpanded}
                           className={`w-full flex items-center justify-between px-4 py-3 rounded-xl transition-all ${isActive
                               ? "bg-blue-50 text-blue-600"
                               : "text-gray-700 hover:bg-gray-50"
@@ -237,6 +234,8 @@ export default function MobileSidebar() {
                       ) : (
                         <Link
                           href={item.path}
+                          onClick={() => setIsOpen(false)}
+                          aria-current={isActive ? "page" : undefined}
                           className={`flex items-center gap-3 px-4 py-3 rounded-xl transition-all ${isActive
                               ? "bg-blue-50 text-blue-600"
                               : "text-gray-700 hover:bg-gray-50"
@@ -262,6 +261,8 @@ export default function MobileSidebar() {
                             <Link
                               key={subItem.path}
                               href={subItem.path}
+                              onClick={() => setIsOpen(false)}
+                              aria-current={isPathActive(subItem.path) ? "page" : undefined}
                               className={`flex items-center gap-2 px-4 py-2 rounded-lg text-sm transition-all ${isPathActive(subItem.path)
                                   ? "bg-blue-50 text-blue-600"
                                   : "text-gray-600 hover:bg-gray-50"
@@ -283,6 +284,7 @@ export default function MobileSidebar() {
               <div className="px-4 py-4 border-t border-gray-200 bg-gray-50">
                 <Link
                   href="/shop"
+                  onClick={() => setIsOpen(false)}
                   className="flex items-center justify-between px-4 py-3 rounded-xl bg-gradient-to-r from-emerald-500 to-teal-500 text-white shadow-lg hover:shadow-xl transition-all"
                 >
                   <div className="flex items-center gap-3">
@@ -297,9 +299,7 @@ export default function MobileSidebar() {
                 </Link>
               </div>
             )}
-          </motion.div>
-        )}
-      </AnimatePresence>
+      </dialog>
     </>
   );
 }

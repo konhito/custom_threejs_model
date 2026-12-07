@@ -50,24 +50,24 @@ export default function ShopBreadcrumb() {
   if (isLoading) return null;
 
   return (
-    <nav className="mb-6">
+    <nav className="mb-4 sm:mb-6" aria-label={visibleItems.map(item => item.name).join(" / ")}>
       <div className="flex items-center gap-1.5 flex-wrap px-1 py-2">
         {visibleItems.map((item, index) => (
           <div key={item.name} className="flex items-center gap-1.5">
             {index > 0 && (
-              <ChevronRight className="w-3.5 h-3.5 text-gray-300" />
+              <ChevronRight aria-hidden="true" className="h-3.5 w-3.5 shrink-0 text-gray-400" />
             )}
             {item.active ? (
-              <div className="flex items-center gap-1.5 px-3 py-1.5 bg-gray-900 text-white rounded-lg text-sm font-medium">
-                <item.icon className="w-3.5 h-3.5" />
+              <div aria-current="page" className="flex items-center gap-1 px-1.5 py-1.5 text-gray-950 text-sm font-semibold sm:px-3">
+                <item.icon aria-hidden="true" className="hidden h-3.5 w-3.5 shrink-0 sm:block" />
                 <span>{item.name}</span>
               </div>
             ) : (
               <Link
                 href={item.href}
-                className="flex items-center gap-1.5 px-3 py-1.5 text-gray-500 hover:text-gray-800 rounded-lg text-sm font-medium transition-colors duration-200"
+                className="flex min-h-11 items-center gap-1 px-1.5 text-sm font-medium text-gray-600 underline-offset-4 hover:text-gray-900 hover:underline sm:px-3"
               >
-                <item.icon className="w-3.5 h-3.5" />
+                <item.icon aria-hidden="true" className="hidden h-3.5 w-3.5 shrink-0 sm:block" />
                 <span>{item.name}</span>
               </Link>
             )}

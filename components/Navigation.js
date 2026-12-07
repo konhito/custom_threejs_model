@@ -169,7 +169,7 @@ export default function Navigation() {
             href: "/shop",
           }] : []),
         ]}
-        desktopClassName="fixed right-4 top-1/2 -translate-y-1/2 z-[9999] max-h-[85vh] overflow-y-auto overflow-x-visible scrollbar-thin"
+        desktopClassName="fixed right-4 top-1/2 -translate-y-1/2 z-[9999] max-h-[calc(100dvh-2rem)]"
         mobileClassName="hidden" // Hide the floating dock on mobile
       />
 

@@ -1,5 +1,6 @@
 "use client";
 
+import { normalizeCatalogSearch } from "@/lib/catalogSearch";
 import { motion } from "motion/react";
 import { useState, useRef, useEffect, useMemo } from "react";
 import Navigation from "../../components/Navigation";
@@ -239,7 +240,6 @@ const GlowingOrb = ({ className, color = "blue", delay = 0, size = "md" }) => {
 function Pollinator3DViewer({ pollinator, t, isActive = false, onGLBLoaded }) {
   const canvasRef = useRef(null);
   const [isGLBLoaded, setIsGLBLoaded] = useState(false);
-  const [isContentLoaded, setIsContentLoaded] = useState(false);
   const [error, setError] = useState(null);
   const [isMounted, setIsMounted] = useState(false);
 
@@ -493,8 +493,6 @@ function Pollinator3DViewer({ pollinator, t, isActive = false, onGLBLoaded }) {
             window.addEventListener("resize", handleResize);
             setIsGLBLoaded(true);
             if (onGLBLoaded) onGLBLoaded();
-            // After GLB loads, lazy load content
-            setTimeout(() => setIsContentLoaded(true), 300);
             cleanupFns.push(() =>
               window.removeEventListener("resize", handleResize)
             );
@@ -504,14 +502,12 @@ function Pollinator3DViewer({ pollinator, t, isActive = false, onGLBLoaded }) {
             console.error("GLB load error", error);
             setError("Failed to load 3D model.");
             setIsGLBLoaded(false);
-            setIsContentLoaded(true); // Still show content even if GLB fails
           }
         );
       } catch (err) {
         console.error("Three.js setup error", err);
         setError("Three.js could not initialize.");
         setIsGLBLoaded(false);
-        setIsContentLoaded(true);
       }
     };
 
@@ -521,14 +517,6 @@ function Pollinator3DViewer({ pollinator, t, isActive = false, onGLBLoaded }) {
       cleanupFns.forEach((fn) => fn());
     };
   }, [isMounted, isActive, pollinator.glbPath, onGLBLoaded]);
-
-  // Lazy load content when slide becomes active (even if no GLB)
-  useEffect(() => {
-    if (isActive && !pollinator.glbPath) {
-      // If no GLB, load content immediately
-      setTimeout(() => setIsContentLoaded(true), 100);
-    }
-  }, [isActive, pollinator.glbPath]);
 
   if (!isMounted) {
     return (
@@ -588,12 +576,12 @@ function Pollinator3DViewer({ pollinator, t, isActive = false, onGLBLoaded }) {
           </div>
           <div className="min-w-0">
             <h2
-              className="text-xl sm:text-2xl lg:text-4xl font-bold text-gray-900 line-clamp-1 sm:line-clamp-none"
+              className="text-xl sm:text-2xl lg:text-4xl font-bold text-gray-900"
               style={{ fontFamily: '"Cormorant Garamond", serif' }}
             >
               {pollinator.commonName}
             </h2>
-            <p className="text-xs sm:text-sm text-gray-600 italic line-clamp-1 sm:line-clamp-none">
+            <p className="text-xs sm:text-sm text-gray-600 italic">
               <em>{pollinator.scientificName}</em>
             </p>
             <p className="text-[11px] sm:text-xs text-gray-500 mt-0.5 sm:mt-1">
@@ -622,70 +610,67 @@ function Pollinator3DViewer({ pollinator, t, isActive = false, onGLBLoaded }) {
           </div>
         )}
 
-        {/* Pollinator Information - Lazy loaded after GLB */}
-        {isContentLoaded && (
-          <div className="space-y-4 sm:space-y-6" style={{ animation: 'fadeIn 0.5s ease-in' }}>
-            {/* Biological Data */}
-            <div className={`${bgColorClasses[pollinator.color] || bgColorClasses.amber} backdrop-blur-sm rounded-xl sm:rounded-2xl p-4 sm:p-6 border`}>
-              <h3 className={`text-[11px] sm:text-sm uppercase tracking-[0.2em] sm:tracking-[0.3em] ${textClasses[pollinator.color] || textClasses.amber} mb-3 sm:mb-4`}>
-                {t('pollinators.biologicalData')}
-              </h3>
-              <div className="grid gap-2 sm:gap-3 text-xs sm:text-sm">
-                <div className={`bg-white/80 rounded-lg px-2.5 sm:px-3 py-1.5 sm:py-2 border-l-4 ${borderClasses[pollinator.color] || borderClasses.amber}`}>
-                  <div className={`text-[10px] sm:text-[11px] font-semibold ${textClasses[pollinator.color] || textClasses.amber} uppercase mb-0.5 sm:mb-1`}>
-                    {t('pollinators.scientificName')}
-                  </div>
-                  <div className="text-gray-800 line-clamp-1 sm:line-clamp-none">
-                    <em>{pollinator.scientificName}</em>
-                  </div>
+        <div className="space-y-4 sm:space-y-6">
+          {/* Biological Data */}
+          <div className={`${bgColorClasses[pollinator.color] || bgColorClasses.amber} backdrop-blur-sm rounded-xl sm:rounded-2xl p-4 sm:p-6 border`}>
+            <h3 className={`text-[11px] sm:text-sm uppercase tracking-[0.2em] sm:tracking-[0.3em] ${textClasses[pollinator.color] || textClasses.amber} mb-3 sm:mb-4`}>
+              {t('pollinators.biologicalData')}
+            </h3>
+            <div className="grid gap-2 sm:gap-3 text-xs sm:text-sm">
+              <div className={`bg-white/80 rounded-lg px-2.5 sm:px-3 py-1.5 sm:py-2 border-l-4 ${borderClasses[pollinator.color] || borderClasses.amber}`}>
+                <div className={`text-[10px] sm:text-[11px] font-semibold ${textClasses[pollinator.color] || textClasses.amber} uppercase mb-0.5 sm:mb-1`}>
+                  {t('pollinators.scientificName')}
                 </div>
-                <div className={`bg-white/80 rounded-lg px-2.5 sm:px-3 py-1.5 sm:py-2 border-l-4 ${borderClasses[pollinator.color] || borderClasses.amber}`}>
-                  <div className={`text-[10px] sm:text-[11px] font-semibold ${textClasses[pollinator.color] || textClasses.amber} uppercase mb-0.5 sm:mb-1`}>
-                    {t('pollinators.group')}
-                  </div>
-                  <div className="text-gray-800 line-clamp-2 sm:line-clamp-none">
-                    {pollinator.group}
-                  </div>
-                </div>
-                <div className="text-[11px] sm:text-xs text-gray-700 space-y-1 mt-2 sm:mt-3">
-                  <p className="line-clamp-3 sm:line-clamp-none">
-                    <span className="font-semibold">
-                      {t('pollinators.basicMorphology')}
-                    </span>{" "}
-                    {pollinator.morphology}
-                  </p>
-                  <p className="line-clamp-2 sm:line-clamp-none">
-                    <span className="font-semibold">
-                      {t('pollinators.habitatDistribution')}
-                    </span>{" "}
-                    {pollinator.habitat}
-                  </p>
+                <div className="text-gray-800">
+                  <em>{pollinator.scientificName}</em>
                 </div>
               </div>
-            </div>
-
-            {/* Pollinator Role */}
-            <div className="bg-white/80 backdrop-blur-sm rounded-xl sm:rounded-2xl p-4 sm:p-6 border border-amber-200">
-              <h3 className={`text-[11px] sm:text-sm uppercase tracking-[0.2em] sm:tracking-[0.3em] ${textClasses[pollinator.color] || textClasses.amber} mb-3 sm:mb-4`}>
-                {t('pollinators.pollinatorRole')}
-              </h3>
-              <p className="text-gray-800 text-xs sm:text-sm leading-relaxed mb-2 sm:mb-3 line-clamp-4 sm:line-clamp-none">
-                {pollinator.role}
-              </p>
-              <p className="text-gray-800 text-xs sm:text-sm leading-relaxed line-clamp-4 sm:line-clamp-none">
-                {pollinator.conservation}
-              </p>
-              <div className="mt-3 sm:mt-4 text-[11px] sm:text-xs text-gray-600 space-y-0.5">
+              <div className={`bg-white/80 rounded-lg px-2.5 sm:px-3 py-1.5 sm:py-2 border-l-4 ${borderClasses[pollinator.color] || borderClasses.amber}`}>
+                <div className={`text-[10px] sm:text-[11px] font-semibold ${textClasses[pollinator.color] || textClasses.amber} uppercase mb-0.5 sm:mb-1`}>
+                  {t('pollinators.group')}
+                </div>
+                <div className="text-gray-800">
+                  {pollinator.group}
+                </div>
+              </div>
+              <div className="text-[11px] sm:text-xs text-gray-700 space-y-1 mt-2 sm:mt-3">
                 <p>
-                  <span className="font-mono font-semibold">{t('flowersCatalog.sanCode')}</span> {pollinator.sanCode}
+                  <span className="font-semibold">
+                    {t('pollinators.basicMorphology')}
+                  </span>{" "}
+                  {pollinator.morphology}
                 </p>
                 <p>
-                  {t('pollinators.araihanMeasure')} {pollinator.araihanMeasure}
+                  <span className="font-semibold">
+                    {t('pollinators.habitatDistribution')}
+                  </span>{" "}
+                  {pollinator.habitat}
                 </p>
               </div>
             </div>
           </div>
-        )}
+
+          {/* Pollinator Role */}
+          <div className="bg-white/80 backdrop-blur-sm rounded-xl sm:rounded-2xl p-4 sm:p-6 border border-amber-200">
+            <h3 className={`text-[11px] sm:text-sm uppercase tracking-[0.2em] sm:tracking-[0.3em] ${textClasses[pollinator.color] || textClasses.amber} mb-3 sm:mb-4`}>
+              {t('pollinators.pollinatorRole')}
+            </h3>
+            <p className="text-gray-800 text-xs sm:text-sm leading-relaxed mb-2 sm:mb-3">
+              {pollinator.role}
+            </p>
+            <p className="text-gray-800 text-xs sm:text-sm leading-relaxed">
+              {pollinator.conservation}
+            </p>
+            <div className="mt-3 sm:mt-4 text-[11px] sm:text-xs text-gray-600 space-y-0.5">
+              <p>
+                <span className="font-mono font-semibold">{t('flowersCatalog.sanCode')}</span> {pollinator.sanCode}
+              </p>
+              <p>
+                {t('pollinators.araihanMeasure')} {pollinator.araihanMeasure}
+              </p>
+            </div>
+          </div>
+        </div>
       </div>
     </div>
   );
@@ -700,14 +685,12 @@ export default function PollinatorsPage() {
   // Filter pollinators by SAN code, scientific name, or common name
   const filteredPollinators = useMemo(() => {
     if (!searchQuery.trim()) return null;
-    const q = searchQuery.toLowerCase().replace(/[,\s-]/g, "");
-    return POLLINATORS_DATA.filter((pol) => {
-      const san = (pol.sanCode || "").toLowerCase().replace(/[,\s-]/g, "");
-      const sci = (pol.scientificName || "").toLowerCase();
-      const common = (pol.commonName || "").toLowerCase();
-      const country = (pol.country || "").toLowerCase();
-      return san.includes(q) || sci.includes(q) || common.includes(q) || country.includes(q);
-    });
+    const query = normalizeCatalogSearch(searchQuery);
+    if (!query) return null;
+    return POLLINATORS_DATA.filter((pol) =>
+      [pol.sanCode, pol.scientificName, pol.commonName, pol.country]
+        .some(value => normalizeCatalogSearch(value).includes(query))
+    );
   }, [searchQuery]);
 
   if (isLoading) {
@@ -879,22 +862,29 @@ export default function PollinatorsPage() {
                 <input
                   id="pollinators-search"
                   type="text"
+                  role="searchbox"
+                  aria-label={t('common.search')}
                   value={searchQuery}
                   onChange={(e) => setSearchQuery(e.target.value)}
                   placeholder={t('pollinators.searchPlaceholder')}
-                  className="w-full pl-12 pr-4 py-3 bg-white/80 backdrop-blur-sm border border-gray-200 rounded-2xl text-gray-900 placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-amber-400/50 focus:border-amber-400 shadow-sm transition-all"
+                  className="w-full pl-12 pr-14 py-3 bg-white/80 backdrop-blur-sm border border-gray-200 rounded-2xl text-gray-900 placeholder-gray-500 focus:outline-none focus:ring-2 focus:ring-amber-400/50 focus:border-amber-400 shadow-sm transition-all"
                 />
                 {searchQuery && (
                   <button
-                    onClick={() => setSearchQuery("")}
-                    className="absolute right-4 top-1/2 -translate-y-1/2 text-gray-400 hover:text-gray-600 transition-colors"
+                    type="button"
+                    onClick={(event) => {
+                      setSearchQuery("");
+                      event.currentTarget.previousElementSibling?.focus();
+                    }}
+                    aria-label={t('common.clearSearch')}
+                    className="absolute right-1 top-1/2 grid size-11 -translate-y-1/2 place-items-center rounded-xl text-gray-600 hover:text-gray-900 focus-visible:outline-2 focus-visible:outline-offset-2"
                   >
                     ✕
                   </button>
                 )}
               </div>
               {filteredPollinators !== null && (
-                <p className="text-center text-sm text-gray-500 mt-3">
+                <p role="status" className="text-center text-sm text-gray-600 mt-3">
                   {filteredPollinators.length} {filteredPollinators.length === 1 ? 'pollinator' : 'pollinators'} found
                 </p>
               )}
@@ -961,10 +951,10 @@ export default function PollinatorsPage() {
                   </Swiper>
 
                   {/* Custom Navigation Buttons - compact on mobile */}
-                  <button className="swiper-button-prev-custom absolute left-0 sm:left-0 top-[42%] sm:top-1/2 -translate-y-1/2 z-10 -translate-x-1 sm:-translate-x-4 lg:-translate-x-12 w-9 h-9 sm:w-12 sm:h-12 lg:w-16 lg:h-16 bg-white/95 hover:bg-white backdrop-blur-sm rounded-full shadow-lg flex items-center justify-center transition-all duration-300 active:scale-95 sm:hover:scale-110 group touch-manipulation" aria-label="Previous pollinator">
+                  <button className="swiper-button-prev-custom absolute left-0 sm:left-0 top-[42%] sm:top-1/2 -translate-y-1/2 z-10 -translate-x-1 sm:-translate-x-4 lg:-translate-x-12 w-11 h-11 sm:w-12 sm:h-12 lg:w-16 lg:h-16 bg-white/95 hover:bg-white backdrop-blur-sm rounded-full shadow-lg flex items-center justify-center transition-all duration-300 active:scale-95 sm:hover:scale-110 group touch-manipulation" type="button" aria-label={t("common.previous")}>
                     <ChevronLeft className="w-5 h-5 sm:w-6 sm:h-6 lg:w-8 lg:h-8 text-gray-700 group-hover:text-amber-600 transition-colors" />
                   </button>
-                  <button className="swiper-button-next-custom absolute right-0 sm:right-0 top-[42%] sm:top-1/2 -translate-y-1/2 z-10 translate-x-1 sm:translate-x-4 lg:translate-x-12 w-9 h-9 sm:w-12 sm:h-12 lg:w-16 lg:h-16 bg-white/95 hover:bg-white backdrop-blur-sm rounded-full shadow-lg flex items-center justify-center transition-all duration-300 active:scale-95 sm:hover:scale-110 group touch-manipulation" aria-label="Next pollinator">
+                  <button className="swiper-button-next-custom absolute right-0 sm:right-0 top-[42%] sm:top-1/2 -translate-y-1/2 z-10 translate-x-1 sm:translate-x-4 lg:translate-x-12 w-11 h-11 sm:w-12 sm:h-12 lg:w-16 lg:h-16 bg-white/95 hover:bg-white backdrop-blur-sm rounded-full shadow-lg flex items-center justify-center transition-all duration-300 active:scale-95 sm:hover:scale-110 group touch-manipulation" type="button" aria-label={t("common.next")}>
                     <ChevronRight className="w-5 h-5 sm:w-6 sm:h-6 lg:w-8 lg:h-8 text-gray-700 group-hover:text-amber-600 transition-colors" />
                   </button>
                 </div>

@@ -36,6 +36,8 @@
     "archiveCta": "Explore Archive"
   },
   "nav": {
+    "menu": "Open menu",
+    "closeMenu": "Close menu",
     "home": "Home",
     "homeAriaLabel": "AquaMundi home",
     "primaryAriaLabel": "Primary navigation",
@@ -147,7 +149,7 @@
   },
   "chatPage": {
     "title": "Talk with Araihan",
-    "metadataDescription": "Meet Araihan, Nahiara?s faithful squire and guide to the world of flowers and pollinators.",
+    "metadataDescription": "Meet Araihan, Nahiara’s faithful squire and guide to the world of flowers and pollinators.",
     "eyebrow": "A companion for the Nahiara Universe",
     "description": "Ask about flowers, pollinators, the Flower Archive, the book, or the game. Araihan will guide you through the world he protects."
   },
@@ -158,13 +160,13 @@
     "buyPrintedBook": "Buy printed book",
     "readDigitally": "Read digitally",
     "firstThreeFree": "First 3 chapters free",
-    "unlockChapters": "Unlock one chapter at a time ?",
+    "unlockChapters": "Unlock one chapter at a time →",
     "detecting": "Detecting...",
     "collection": "Nahiara Collection",
     "heroLine1": "Stories That",
     "heroLine2": "Bloom",
     "subtitle": "Enchanting tales and games celebrating the magic of nature and the wisdom of flowers.",
-    "freeShipping": "Free shipping over ?50",
+    "freeShipping": "Free shipping over €50",
     "freeChapters": "Read 3 chapters free",
     "securePayment": "Secure payment",
     "quickView": "Quick view",
@@ -172,9 +174,9 @@
     "addToCart": "Add to cart",
     "digitalVersion": "Digital version",
     "comingSoon": "Coming soon",
-    "emptyDescription": "We?re preparing new additions to the collection. Check back soon!",
+    "emptyDescription": "We’re preparing new additions to the collection. Check back soon!",
     "addedToCart": "Added to cart",
-    "checkout": "Checkout ?"
+    "checkout": "Checkout →"
   },
   "cartPage": {
     "emptyTitle": "Your cart is empty",
@@ -1483,6 +1485,7 @@
     "back": "Back",
     "next": "Next",
     "previous": "Previous",
+    "clearSearch": "Clear search",
     "search": "Search",
     "filter": "Filter",
     "sortBy": "Sort by",

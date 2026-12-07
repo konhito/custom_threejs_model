@@ -7,7 +7,7 @@ import Link from "next/link";
 import { ArrowLeft, Globe, Heart, Rotate3D, Bot, Zap, Cpu, MapPin, Shield, TreePine, Lightbulb, AlertTriangle, Star, BookOpen } from "lucide-react";
 import { useState, useRef, useEffect } from "react";
 import { motion } from "motion/react";
-import { getPollinatorBySlug, getAllPollinators } from "../pollinatorData";
+import { getPollinatorBySlug, getAllPollinators, uiTranslations } from "../pollinatorData";
 
 // Helper for localized content
 const getLocalizedContent = (content, lang = 'en') => {
@@ -243,19 +243,11 @@ export default function PollinatorDetailPage() {
     const router = useRouter();
     const searchParams = useSearchParams();
     const slug = params?.slug;
-    const initialLang = searchParams?.get('lang') || 'en';
-    const [language, setLanguage] = useState(initialLang);
+    const requestedLanguage = searchParams?.get('lang');
+    const language = Object.hasOwn(uiTranslations, requestedLanguage) ? requestedLanguage : 'en';
     const pollinator = slug ? getPollinatorBySlug(slug) : null;
 
-    useEffect(() => {
-        const lang = searchParams?.get('lang');
-        if (lang && lang !== language) {
-            setLanguage(lang);
-        }
-    }, [searchParams]);
-
     const handleLanguageChange = (lang) => {
-        setLanguage(lang);
         router.push(`?lang=${lang}`, { scroll: false });
     };
 
@@ -263,8 +255,8 @@ export default function PollinatorDetailPage() {
         return (
             <div className="min-h-screen bg-white">
                 <Navigation />
-                <div className="flex flex-col items-center justify-center py-40">
-                    <h1 className="text-4xl font-bold text-gray-300 mb-4">Pollinator Not Found</h1>
+                <div className="flex flex-col items-center justify-center px-5 py-32 text-center">
+                    <h1 className="text-3xl font-bold text-gray-800 mb-4 sm:text-4xl">Pollinator Not Found</h1>
                     <p className="text-gray-500 mb-8">The pollinator you're looking for doesn't exist in our gallery.</p>
                     <Link href="/pollinators/gallery" className="inline-flex items-center gap-2 bg-amber-500 hover:bg-amber-600 text-white px-6 py-3 rounded-xl font-medium transition-colors">
                         <ArrowLeft className="w-4 h-4" /> Back to Gallery
@@ -302,7 +294,7 @@ export default function PollinatorDetailPage() {
                             <motion.div initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7 }}>
                                 <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-4">
                                     <Link
-                                        href={`/pollinators/gallery?lang=${language}`}
+                                        href="/pollinators/gallery"
                                         className="inline-flex items-center gap-2 text-white/80 hover:text-white text-sm transition-colors"
                                     >
                                         <ArrowLeft className="w-4 h-4" /> Back to Gallery
@@ -318,20 +310,23 @@ export default function PollinatorDetailPage() {
                                         ].map((lang) => (
                                             <button
                                                 key={lang.code}
+                                                type="button"
+                                                aria-label={lang.label}
+                                                aria-pressed={language === lang.code}
                                                 onClick={() => handleLanguageChange(lang.code)}
-                                                className={`flex items-center space-x-1 px-2 py-1 rounded-full text-xs font-medium transition-all duration-200 border ${language === lang.code
+                                                className={`inline-flex min-h-11 min-w-11 items-center justify-center gap-1 px-2 py-1 rounded-full text-xs font-medium transition-all duration-200 border ${language === lang.code
                                                         ? 'bg-white/20 text-white border-white/50 shadow-sm backdrop-blur-md'
                                                         : 'bg-black/20 text-white/70 hover:bg-black/40 border-transparent hover:border-white/20 backdrop-blur-sm'
                                                     }`}
                                             >
-                                                <span>{lang.flag}</span>
+                                                <span aria-hidden="true">{lang.flag}</span>
                                                 <span className="hidden sm:inline">{lang.label}</span>
                                             </button>
                                         ))}
                                     </div>
                                 </div>
 
-                                <div className="flex items-center gap-3 mb-3">
+                                <div className="mb-3 flex flex-wrap items-center gap-2 sm:gap-3">
                                     <span className="text-3xl">{pollinator.categoryIcon}</span>
                                     <Badge variant={isRobotic ? "blue" : "green"}>
                                         {isRobotic ? "Robotic Pollinator" : pollinator.category}

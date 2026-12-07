@@ -16,10 +16,9 @@ import { useTranslation } from "../../lib/useTranslation";
 
 export default function CartPage() {
   const { t, isLoading: translationsLoading } = useTranslation();
-  const [cart, setCart] = useState([]);
+  const [cart, setCart] = useState(null);
   const [products, setProducts] = useState({});
   const [currency, setCurrency] = useState('eur');
-  const [loading, setLoading] = useState(true);
   const [detectedCountry, setDetectedCountry] = useState('');
 
   // Session tracking
@@ -75,8 +74,6 @@ export default function CartPage() {
       setProducts(productsMap);
     } catch (error) {
       console.error('Error loading products:', error);
-    } finally {
-      setLoading(false);
     }
   };
 
@@ -129,28 +126,14 @@ export default function CartPage() {
     }, 0);
   };
 
-  // Cart item skeleton
-  const CartItemSkeleton = () => (
-    <div className="bg-white rounded-2xl p-6 animate-pulse">
-      <div className="flex gap-4">
-        <div className="w-24 h-32 bg-gray-200 rounded-xl"></div>
-        <div className="flex-1">
-          <div className="h-5 bg-gray-200 rounded w-2/3 mb-3"></div>
-          <div className="h-4 bg-gray-200 rounded w-1/4 mb-4"></div>
-          <div className="h-8 bg-gray-200 rounded w-1/3"></div>
-        </div>
-      </div>
-    </div>
-  );
-
-  if (translationsLoading) return <PageLoader isLoading />;
+  if (translationsLoading || cart === null) return <PageLoader isLoading />;
 
   if (cart.length === 0) {
     return (
       <div className="min-h-screen bg-white">
 
         <Navigation />
-        <div className="pt-32 pb-16 px-4 relative z-10">
+        <main className="pt-32 pb-16 px-4 relative z-10">
           <motion.div 
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
@@ -159,9 +142,9 @@ export default function CartPage() {
             <div className="w-24 h-24 mx-auto mb-6 bg-gray-100 rounded-full flex items-center justify-center">
               <ShoppingCart className="w-12 h-12 text-gray-400" />
             </div>
-            <h2 className="text-2xl font-bold text-gray-900 mb-2">
+            <h1 className="text-2xl font-bold text-gray-900 mb-2">
               {t("cartPage.emptyTitle")}
-            </h2>
+            </h1>
             <p className="text-gray-600 mb-8">
               {t("cartPage.emptyDescription")}
             </p>
@@ -173,7 +156,8 @@ export default function CartPage() {
               {t("cartPage.browseCollection")}
             </Link>
           </motion.div>
-        </div>
+        </main>
+        <Footer />
       </div>
     );
   }
@@ -183,25 +167,24 @@ export default function CartPage() {
 
       <Navigation />
       
-      {/* Location & Currency - Top Right */}
-      {detectedCountry && (
-        <div className="fixed top-20 right-4 z-40">
-          <div className="flex items-center gap-2 text-xs text-gray-700 bg-white/80 backdrop-blur-md px-3 py-2 rounded-xl border border-gray-200 shadow-sm">
-            <Globe className="w-4 h-4 text-emerald-600" />
-            <div className="flex flex-col">
-              <span className="font-medium">{detectedCountry}</span>
-              <span className="text-[10px] text-gray-500">
-                {getCurrencySymbol(currency)} {getCurrencyName(currency)}
-              </span>
-            </div>
-          </div>
-        </div>
-      )}
-
-      <div className="pt-24 pb-16 px-4 relative z-10">
+      <main className="pt-24 pb-16 px-4 relative z-10">
         <div className="max-w-5xl mx-auto">
           {/* Breadcrumb Navigation */}
           <ShopBreadcrumb />
+          {/* Location & Currency */}
+          {detectedCountry && (
+            <div className="mb-4 flex justify-start">
+              <div className="flex items-center gap-2 text-xs text-gray-700 bg-white/80 backdrop-blur-md px-3 py-2 rounded-xl border border-gray-200 shadow-sm">
+                <Globe className="w-4 h-4 text-emerald-600" />
+                <div className="flex flex-col">
+                  <span className="font-medium">{detectedCountry}</span>
+                  <span className="text-[10px] text-gray-500">
+                    {getCurrencySymbol(currency)} {getCurrencyName(currency)}
+                  </span>
+                </div>
+              </div>
+            </div>
+          )}
           
           {/* Header */}
           <motion.div 
@@ -233,11 +216,11 @@ export default function CartPage() {
                       animate={{ opacity: 1, y: 0 }}
                       exit={{ opacity: 0, x: -100 }}
                       transition={{ delay: index * 0.1 }}
-                      className="bg-white/80 backdrop-blur-xl rounded-2xl p-5 border border-gray-100 shadow-sm hover:shadow-md transition-all"
+                      className="bg-white/80 backdrop-blur-xl rounded-2xl p-3 sm:p-5 border border-gray-100 shadow-sm hover:shadow-md transition-all"
                     >
-                      <div className="flex gap-4">
+                      <div className="flex gap-3 sm:gap-4">
                         {/* Product Image */}
-                        <div className="relative w-24 h-32 bg-gradient-to-br from-slate-100 via-emerald-50 to-cyan-50 rounded-xl flex-shrink-0 overflow-hidden">
+                        <div className="relative w-16 h-24 sm:w-24 sm:h-32 bg-gradient-to-br from-slate-100 via-emerald-50 to-cyan-50 rounded-xl flex-shrink-0 overflow-hidden">
                           {item.product_image ? (
                             <Image
                               src={item.product_image}
@@ -257,8 +240,8 @@ export default function CartPage() {
                         {/* Product Details */}
                         <div className="flex-1 min-w-0">
                           <div className="flex items-start justify-between gap-2">
-                            <div>
-                              <h3 className="font-semibold text-gray-900 truncate">{item.product_name}</h3>
+                            <div className="min-w-0">
+                              <h3 className="font-semibold text-gray-900 [overflow-wrap:anywhere]">{item.product_name}</h3>
                               <span className={`inline-flex items-center gap-1 text-xs font-medium px-2 py-0.5 rounded-md mt-1 ${
                                 item.is_digital 
                                   ? 'bg-cyan-100 text-cyan-700' 
@@ -279,27 +262,27 @@ export default function CartPage() {
                             </div>
                             <button
                               onClick={() => removeItem(item.product_id, item.is_digital)}
-                              className="text-gray-400 hover:text-red-500 p-1.5 rounded-lg hover:bg-red-50 transition-all"
-                              title={t("cartPage.removeItem")}
+                              className="grid min-h-11 min-w-11 shrink-0 place-items-center rounded-lg text-gray-500 transition-colors hover:bg-red-50 hover:text-red-600"
+                              aria-label={t("cartPage.removeItem")}
                             >
                               <Trash2 className="w-4 h-4" />
                             </button>
                           </div>
 
-                          <div className="flex items-end justify-between mt-4">
+                          <div className="mt-3 flex flex-wrap items-end justify-between gap-x-3 gap-y-2 sm:mt-4">
                             {/* Quantity Controls */}
                             <div className="flex items-center gap-1 bg-gray-100 rounded-lg p-1">
                               <button
                                 onClick={() => updateQuantity(item.product_id, item.is_digital, item.quantity - 1)}
-                                className="w-8 h-8 flex items-center justify-center rounded-md hover:bg-white transition-all"
+                                className="flex h-11 w-11 items-center justify-center rounded-md transition-colors hover:bg-white"
                                 aria-label={t("cartPage.decreaseQuantity")}
                               >
                                 <Minus className="w-4 h-4 text-gray-600" />
                               </button>
-                              <span className="w-10 text-center font-semibold text-gray-900">{item.quantity}</span>
+                              <span className="min-w-6 px-1 text-center font-semibold text-gray-900">{item.quantity}</span>
                               <button
                                 onClick={() => updateQuantity(item.product_id, item.is_digital, item.quantity + 1)}
-                                className="w-8 h-8 flex items-center justify-center rounded-md hover:bg-white transition-all"
+                                className="flex h-11 w-11 items-center justify-center rounded-md transition-colors hover:bg-white"
                                 aria-label={t("cartPage.increaseQuantity")}
                               >
                                 <Plus className="w-4 h-4 text-gray-600" />
@@ -307,7 +290,7 @@ export default function CartPage() {
                             </div>
 
                             {/* Price */}
-                            <div className="text-right">
+                            <div className="ml-auto text-right">
                               <p className="text-sm text-gray-500">{t("cartPage.priceEach", { price: formatCurrency(price, currency) })}</p>
                               <p className="text-lg font-bold text-gray-900">
                                 {formatCurrency(total, currency)}
@@ -327,18 +310,18 @@ export default function CartPage() {
               <motion.div 
                 initial={{ opacity: 0, x: 20 }}
                 animate={{ opacity: 1, x: 0 }}
-                className="bg-white/80 backdrop-blur-xl rounded-2xl p-6 border border-gray-100 shadow-sm sticky top-24"
+                className="bg-white/80 backdrop-blur-xl rounded-2xl p-6 border border-gray-100 shadow-sm lg:sticky lg:top-24"
               >
                 <h2 className="text-lg font-bold text-gray-900 mb-4">{t("cartPage.orderSummary")}</h2>
                 
                 <div className="space-y-3 mb-6">
-                  <div className="flex justify-between text-gray-600">
+                  <div className="flex justify-between gap-3 text-gray-600">
                     <span>{t("cartPage.subtotal")}</span>
                     <span className="font-medium text-gray-900">{formatCurrency(getTotal(), currency)}</span>
                   </div>
-                  <div className="flex justify-between text-gray-600">
+                  <div className="flex justify-between gap-3 text-gray-600">
                     <span>{t("cartPage.shipping")}</span>
-                    <span className="text-emerald-600 font-medium">{t("cartPage.calculatedAtCheckout")}</span>
+                    <span className="text-right font-medium text-emerald-700">{t("cartPage.calculatedAtCheckout")}</span>
                   </div>
                   <div className="border-t border-gray-200 pt-3">
                     <div className="flex justify-between">
@@ -383,7 +366,7 @@ export default function CartPage() {
             </div>
           </div>
         </div>
-      </div>
+      </main>
       
       <Footer />
     </div>

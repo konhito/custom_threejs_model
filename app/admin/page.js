@@ -133,7 +133,7 @@ export default function AdminDashboard() {
   return (
     <div className="space-y-6">
       {/* Header */}
-      <div className="flex justify-between items-center">
+      <div className="flex flex-wrap items-start justify-between gap-3 sm:items-center">
         <div>
           <h1 className="text-3xl font-bold text-gray-900">Dashboard</h1>
           <p className="text-gray-900 mt-1">Welcome back! Here&apos;s what&apos;s happening today.</p>
@@ -141,6 +141,7 @@ export default function AdminDashboard() {
         
         <select
           value={dateRange}
+          aria-label="Dashboard time period"
           onChange={(e) => setDateRange(e.target.value)}
           className="px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-emerald-500"
         >
@@ -179,7 +180,7 @@ export default function AdminDashboard() {
           <h2 className="text-xl font-bold text-gray-900">Recent Orders</h2>
         </div>
         
-        <div className="overflow-x-auto">
+        <div className="overflow-x-auto" tabIndex={0} role="region" aria-label="Recent orders">
           <table className="w-full">
             <thead className="bg-gray-50">
               <tr>

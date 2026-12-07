@@ -234,115 +234,120 @@ const IMG_BASE = "/Dibujos Evento 11 de Abril, Drawings April 11/";
 function Lightbox({ obra, lang, onClose, onPrev, onNext, currentIndex, total }) {
   const [showCuratorial, setShowCuratorial] = useState(false);
 
-  useEffect(() => {
-    const handleKey = (e) => {
-      if (e.key === "ArrowRight" || e.key === " ") { e.preventDefault(); onNext(); }
-      if (e.key === "ArrowLeft") onPrev();
-      if (e.key === "Escape") onClose();
-    };
-    window.addEventListener("keydown", handleKey);
-    return () => window.removeEventListener("keydown", handleKey);
-  }, [onClose, onNext, onPrev]);
-
-  // Touch support
+  const dialogRef = useRef(null);
   const touchRef = useRef(0);
+  const isSpanish = lang === "es";
+
+  useEffect(() => {
+    const dialog = dialogRef.current;
+    dialog.showModal();
+    return () => dialog.close();
+  }, []);
 
   return (
-    <motion.div
-      className="fixed inset-0 z-[200] flex items-center justify-center"
-      initial={{ opacity: 0 }}
-      animate={{ opacity: 1 }}
-      exit={{ opacity: 0 }}
-      transition={{ duration: 0.3 }}
+    <dialog
+      ref={dialogRef}
+      aria-label={isSpanish ? "Vista de la obra" : "Artwork viewer"}
+      className="fixed inset-0 m-0 h-dvh w-full max-h-none max-w-none border-0 bg-black/95 p-0 text-white backdrop:bg-black/90"
+      onCancel={(event) => { event.preventDefault(); onClose(); }}
+      onKeyDown={(event) => {
+        if (event.key === "ArrowRight") { event.preventDefault(); onNext(); }
+        if (event.key === "ArrowLeft") { event.preventDefault(); onPrev(); }
+      }}
     >
-      {/* Backdrop */}
-      <div className="absolute inset-0 bg-black/95 backdrop-blur-md" onClick={onClose} />
+      <div className="flex h-full min-h-0 flex-col">
+        <div className="relative flex min-h-0 flex-1 items-stretch justify-center px-12 pb-3 pt-14 sm:px-16" onClick={(event) => { if (event.target === event.currentTarget) onClose(); }}>
+          {/* Close */}
+          <button
+            onClick={onClose}
+            aria-label={isSpanish ? "Cerrar" : "Close"}
+            className="absolute top-4 right-4 z-[220] w-11 h-11 rounded-full bg-white/10 backdrop-blur-md border border-white/20 text-white flex items-center justify-center hover:bg-white/20 transition-colors"
+          >
+            <X className="w-5 h-5" />
+          </button>
 
-      {/* Close */}
-      <button
-        onClick={onClose}
-        className="absolute top-4 right-4 z-[220] w-10 h-10 rounded-full bg-white/10 backdrop-blur-md border border-white/20 text-white flex items-center justify-center hover:bg-white/20 transition-colors"
-      >
-        <X className="w-5 h-5" />
-      </button>
+          {/* Nav arrows */}
+          <button
+            onClick={onPrev}
+            aria-label={isSpanish ? "Obra anterior" : "Previous artwork"}
+            className="absolute left-1 sm:left-4 top-1/2 -translate-y-1/2 z-[220] w-11 h-11 rounded-full bg-white/10 backdrop-blur-md border border-white/20 text-white flex items-center justify-center hover:bg-white/20 transition-colors opacity-70 hover:opacity-100"
+          >
+            <ChevronLeft className="w-6 h-6" />
+          </button>
+          <button
+            onClick={onNext}
+            aria-label={isSpanish ? "Obra siguiente" : "Next artwork"}
+            className="absolute right-1 sm:right-4 top-1/2 -translate-y-1/2 z-[220] w-11 h-11 rounded-full bg-white/10 backdrop-blur-md border border-white/20 text-white flex items-center justify-center hover:bg-white/20 transition-colors opacity-70 hover:opacity-100"
+          >
+            <ChevronRight className="w-6 h-6" />
+          </button>
 
-      {/* Nav arrows */}
-      <button
-        onClick={onPrev}
-        className="absolute left-4 top-1/2 -translate-y-1/2 z-[220] w-12 h-12 rounded-full bg-white/10 backdrop-blur-md border border-white/20 text-white flex items-center justify-center hover:bg-white/20 transition-colors opacity-70 hover:opacity-100"
-      >
-        <ChevronLeft className="w-6 h-6" />
-      </button>
-      <button
-        onClick={onNext}
-        className="absolute right-4 top-1/2 -translate-y-1/2 z-[220] w-12 h-12 rounded-full bg-white/10 backdrop-blur-md border border-white/20 text-white flex items-center justify-center hover:bg-white/20 transition-colors opacity-70 hover:opacity-100"
-      >
-        <ChevronRight className="w-6 h-6" />
-      </button>
+          {/* Image */}
+          <motion.div
+            key={obra.id}
+            className="relative flex min-h-0 min-w-0 items-center justify-center"
+            initial={{ opacity: 0, scale: 0.92 }}
+            animate={{ opacity: 1, scale: 1 }}
+            exit={{ opacity: 0, scale: 0.92 }}
+            transition={{ duration: 0.25 }}
+            onTouchStart={(e) => { touchRef.current = e.changedTouches[0].screenX; }}
+            onTouchEnd={(e) => {
+              const diff = e.changedTouches[0].screenX - touchRef.current;
+              if (Math.abs(diff) > 50) { diff < 0 ? onNext() : onPrev(); }
+            }}
+          >
+            <img
+              src={IMG_BASE + obra.file}
+              alt={isSpanish ? `${obra.titulo || "Obra"} de ${obra.autor}` : `${obra.titulo || "Artwork"} by ${obra.autor}`}
+              className="max-w-full max-h-full h-full w-full object-contain rounded-xl shadow-2xl select-none"
+              draggable={false}
+            />
+          </motion.div>
 
-      {/* Image */}
-      <motion.div
-        key={obra.id}
-        className="relative z-[210] max-w-[92vw] max-h-[78vh] flex items-center justify-center"
-        initial={{ opacity: 0, scale: 0.92 }}
-        animate={{ opacity: 1, scale: 1 }}
-        exit={{ opacity: 0, scale: 0.92 }}
-        transition={{ duration: 0.25 }}
-        onTouchStart={(e) => { touchRef.current = e.changedTouches[0].screenX; }}
-        onTouchEnd={(e) => {
-          const diff = e.changedTouches[0].screenX - touchRef.current;
-          if (Math.abs(diff) > 50) { diff < 0 ? onNext() : onPrev(); }
-        }}
-      >
-        <img
-          src={IMG_BASE + obra.file}
-          alt={`${obra.titulo || "Artwork"} by ${obra.autor}`}
-          className="max-w-full max-h-[78vh] object-contain rounded-xl shadow-2xl select-none"
-          draggable={false}
-        />
-      </motion.div>
-
-      {/* Ficha (bottom bar) */}
-      <div className="absolute bottom-0 left-0 right-0 z-[215] bg-black/60 backdrop-blur-xl border-t border-white/10 px-6 py-4">
-        <div className="max-w-5xl mx-auto flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
-          <div>
-            <p className="text-white font-semibold text-lg">{obra.autor}</p>
-            <div className="flex items-center gap-2 text-sm text-gray-300">
-              {obra.pais && <span>{obra.pais}</span>}
-              {obra.pais && <span className="text-gray-600">·</span>}
-              <span>{obra.tecnica}</span>
-            </div>
-            {obra.titulo && <p className="text-emerald-400 text-sm italic mt-0.5">{obra.titulo}</p>}
-            {obra.mensaje && <p className="text-gray-400 text-sm italic mt-0.5">«{obra.mensaje}»</p>}
-          </div>
-          <div className="flex items-center gap-4">
-            <button
-              onClick={() => setShowCuratorial(!showCuratorial)}
-              className="text-sm text-emerald-400 hover:text-emerald-300 transition-colors flex items-center gap-1.5 font-medium"
-            >
-              <BookOpen className="w-4 h-4" />
-              {showCuratorial ? "Close" : "Curatorial text"}
-            </button>
-            <span className="text-xs text-gray-500">{currentIndex + 1} / {total}</span>
-          </div>
         </div>
-        <AnimatePresence>
-          {showCuratorial && (
-            <motion.div
-              initial={{ height: 0, opacity: 0 }}
-              animate={{ height: "auto", opacity: 1 }}
-              exit={{ height: 0, opacity: 0 }}
-              transition={{ duration: 0.3 }}
-              className="overflow-hidden"
-            >
-              <p className="max-w-5xl mx-auto text-gray-300 text-sm leading-relaxed mt-3 pt-3 border-t border-white/10" style={{ fontFamily: "Georgia, serif" }}>
-                {lang === "es" ? obra.es : obra.en}
-              </p>
-            </motion.div>
-          )}
-        </AnimatePresence>
+        {/* Ficha (bottom bar) */}
+        <div className="max-h-[48dvh] shrink-0 overflow-y-auto border-t border-white/10 bg-black/80 px-4 py-3 sm:px-6 sm:py-4">
+          <div className="max-w-5xl mx-auto flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
+            <div>
+              <p className="text-white font-semibold text-lg">{obra.autor}</p>
+              <div className="flex items-center gap-2 text-sm text-gray-300">
+                {obra.pais && <span>{obra.pais}</span>}
+                {obra.pais && <span className="text-gray-600">·</span>}
+                <span>{obra.tecnica}</span>
+              </div>
+              {obra.titulo && <p className="text-emerald-400 text-sm italic mt-0.5">{obra.titulo}</p>}
+              {obra.mensaje && <p className="text-gray-400 text-sm italic mt-0.5">«{obra.mensaje}»</p>}
+            </div>
+            <div className="flex items-center gap-4">
+              <button
+                onClick={() => setShowCuratorial(!showCuratorial)}
+                aria-expanded={showCuratorial}
+                className="text-sm text-emerald-400 hover:text-emerald-300 transition-colors flex items-center gap-1.5 font-medium"
+              >
+                <BookOpen className="w-4 h-4" />
+                {showCuratorial ? (isSpanish ? "Ocultar texto" : "Hide text") : (isSpanish ? "Texto curatorial" : "Curatorial text")}
+              </button>
+              <span className="text-xs text-gray-300">{currentIndex + 1} / {total}</span>
+            </div>
+          </div>
+          <AnimatePresence>
+            {showCuratorial && (
+              <motion.div
+                initial={{ height: 0, opacity: 0 }}
+                animate={{ height: "auto", opacity: 1 }}
+                exit={{ height: 0, opacity: 0 }}
+                transition={{ duration: 0.3 }}
+                className="overflow-hidden"
+              >
+                <p className="max-w-5xl mx-auto text-gray-300 text-sm leading-relaxed mt-3 pt-3 border-t border-white/10" style={{ fontFamily: "Georgia, serif" }}>
+                  {lang === "es" ? obra.es : obra.en}
+                </p>
+              </motion.div>
+            )}
+          </AnimatePresence>
+        </div>
       </div>
-    </motion.div>
+    </dialog>
   );
 }
 
@@ -463,13 +468,17 @@ export default function GaleriaDibujos() {
                   <div className="flex items-center gap-2 mb-6">
                     <button
                       onClick={() => setLang("es")}
-                      className={`px-3 py-1.5 text-xs font-bold rounded-md transition-all ${lang === "es" ? "bg-emerald-600 text-white shadow-md" : "bg-gray-100 text-gray-600 hover:bg-gray-200"}`}
+                      aria-label="Español"
+                      aria-pressed={lang === "es"}
+                      className={`min-h-11 min-w-11 px-3 py-1.5 text-xs font-bold rounded-md transition-all ${lang === "es" ? "bg-emerald-600 text-white shadow-md" : "bg-gray-100 text-gray-600 hover:bg-gray-200"}`}
                     >
                       ES
                     </button>
                     <button
                       onClick={() => setLang("en")}
-                      className={`px-3 py-1.5 text-xs font-bold rounded-md transition-all ${lang === "en" ? "bg-emerald-600 text-white shadow-md" : "bg-gray-100 text-gray-600 hover:bg-gray-200"}`}
+                      aria-label="English"
+                      aria-pressed={lang === "en"}
+                      className={`min-h-11 min-w-11 px-3 py-1.5 text-xs font-bold rounded-md transition-all ${lang === "en" ? "bg-emerald-600 text-white shadow-md" : "bg-gray-100 text-gray-600 hover:bg-gray-200"}`}
                     >
                       EN
                     </button>
@@ -507,6 +516,7 @@ export default function GaleriaDibujos() {
             <div className="flex flex-wrap items-center justify-center gap-3">
               <button
                 onClick={() => setFilter("all")}
+                aria-pressed={filter === "all"}
                 className={`px-4 py-2 rounded-full text-sm font-medium transition-all ${filter === "all" ? "bg-gray-900 text-white shadow-lg" : "bg-white/80 text-gray-600 border border-gray-200 hover:bg-white hover:shadow-md"}`}
               >
                 {lang === "es" ? "Todas" : "All"} ({OBRAS.length})
@@ -515,6 +525,7 @@ export default function GaleriaDibujos() {
                 <button
                   key={tech}
                   onClick={() => setFilter(tech)}
+                  aria-pressed={filter === tech}
                   className={`px-4 py-2 rounded-full text-sm font-medium transition-all ${filter === tech ? "bg-gray-900 text-white shadow-lg" : "bg-white/80 text-gray-600 border border-gray-200 hover:bg-white hover:shadow-md"}`}
                 >
                   {tech} ({OBRAS.filter((o) => o.tecnica === tech).length})
@@ -537,9 +548,14 @@ export default function GaleriaDibujos() {
                   transition={{ duration: 0.5, delay: Math.min(index * 0.05, 0.4) }}
                 >
                   <div
-                    className="group relative cursor-pointer"
-                    onClick={() => openLightbox(index)}
+                    className="group relative"
                   >
+                    <button
+                      type="button"
+                      aria-label={`${lang === "es" ? "Ver obra" : "View artwork"}: ${obra.titulo || obra.autor}`}
+                      className="absolute inset-0 z-10 cursor-pointer rounded-2xl focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-emerald-700"
+                      onClick={() => openLightbox(index)}
+                    />
                     {/* Hover glow */}
                     <div className="absolute -inset-1 bg-gradient-to-r from-emerald-400/20 via-teal-400/20 to-green-400/20 rounded-2xl blur-lg opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
 

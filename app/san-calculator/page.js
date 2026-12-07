@@ -170,7 +170,7 @@ export default function SANCalculatorPage() {
                                     {/* Input */}
                                     <div className="space-y-6">
                                         <div>
-                                            <label className="block text-sm font-semibold text-gray-700 mb-2">
+                                            <label htmlFor="san-scientific-name" className="block text-sm font-semibold text-gray-700 mb-2">
                                                 Scientific Name
                                             </label>
                                             <div className="relative">
@@ -192,17 +192,18 @@ export default function SANCalculatorPage() {
 
                                         {/* Category selector */}
                                         <div>
-                                            <label className="block text-sm font-semibold text-gray-700 mb-2">
+                                            <p id="san-category-label" className="mb-2 text-sm font-semibold text-gray-700">
                                                 Category
-                                            </label>
-                                            <div className="grid grid-cols-3 gap-3">
+                                            </p>
+                                            <div role="group" aria-labelledby="san-category-label" className="grid min-[460px]:grid-cols-3 gap-2 sm:gap-3">
                                                 {CATEGORIES.map((cat) => (
                                                     <button
                                                         key={cat.value}
                                                         id={`san-category-${cat.value}`}
                                                         onClick={() => setCategory(cat.value)}
+                                                        aria-pressed={category === cat.value}
                                                         className={`flex items-center justify-center gap-2 py-3 px-4 rounded-xl border text-sm font-medium transition-all duration-300 ${category === cat.value
-                                                                ? "bg-gradient-to-br from-indigo-500 to-purple-500 text-white border-transparent shadow-lg scale-105"
+                                                                ? "bg-gradient-to-br from-indigo-500 to-purple-500 text-white border-transparent shadow-lg"
                                                                 : "bg-white/80 text-gray-700 border-gray-200 hover:bg-indigo-50 hover:border-indigo-200"
                                                             }`}
                                                     >

@@ -31,5 +31,11 @@
 @keyframes fadeIntro { from { opacity: 1; transform: translateX(-50%); } to { opacity: 0; transform: translate(-50%, -1rem); } }
 @keyframes dissolveTitle { 0% { opacity: 1; filter: blur(0); clip-path: inset(0 0 0 0); transform: translate(-50%, 0) scale(1); } 55% { opacity: .9; filter: blur(0); clip-path: inset(0 0 0 0); transform: translate(-50%, -1vh) scale(1.015); } 100% { opacity: 0; filter: blur(12px); clip-path: inset(0 48% 0 48%); transform: translate(-50%, -9vh) scale(1.08); } }
 @media (max-width: 700px) { .chrome { padding: 1.25rem; } .wordmark { font-size: 2rem; } .introCopy { top: calc(var(--site-banner-height) + 20vh); } .heroHeading { width: min(90vw, 12ch); font-size: clamp(2.25rem, 11vw, 4rem); } .map { padding: .55rem .7rem; } }
-@media (prefers-reduced-motion: reduce) { .canvas { position: absolute; height: 100svh; } .snow { display: none; } .introCopy, .discoveryCopy, .sceneTitle { position: absolute; animation: none; } .discoveryCopy { opacity: 1; top: 58%; } }
+@media (prefers-reduced-motion: reduce) {
+  .canvas, .chrome, .introCopy { position: absolute; opacity: 1 !important; transition: none; }
+  .introCopy { transform: translateX(-50%) !important; }
+  .canvas { height: 100%; }
+  .snow, .cloudBridge { display: none; }
+  .spacer { height: max(100svh, 32rem); }
+}
 @media (prefers-reduced-motion: reduce) { .gameLink { transition: none; } }

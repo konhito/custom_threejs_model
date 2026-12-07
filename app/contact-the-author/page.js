@@ -39,10 +39,6 @@ export default function ContactAuthorPage() {
       
       // Show success message
       setSubmitStatus('success');
-      setTimeout(() => {
-        setSubmitStatus(null);
-        setFormData({ name: '', email: '', subject: '', message: '', type: 'question', privacyAccepted: false });
-      }, 3000);
     } catch (error) {
       console.error('Error submitting form:', error);
       setSubmitStatus('error');
@@ -67,7 +63,7 @@ export default function ContactAuthorPage() {
               <div className="inline-block mb-4">
                 <MessageCircle className="w-16 h-16 text-green-600 mx-auto" />
               </div>
-              <h1 className="text-4xl lg:text-5xl font-bold bg-gradient-to-r from-green-600 via-emerald-600 to-teal-600 bg-clip-text text-transparent mb-4 leading-tight" style={{ fontFamily: 'Orbitron, sans-serif' }}>
+              <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-emerald-800 mb-4 leading-tight" style={{ fontFamily: 'Orbitron, sans-serif' }}>
                 Contact the Author
               </h1>
               <p className="text-xl text-gray-600 max-w-2xl mx-auto leading-relaxed" style={{ fontFamily: 'Crimson Text, serif' }}>
@@ -76,7 +72,7 @@ export default function ContactAuthorPage() {
             </header>
 
             {/* Introduction Card */}
-            <div className="bg-gradient-to-br from-white/90 to-white/60 backdrop-blur-xl rounded-3xl p-8 lg:p-12 shadow-2xl border border-white/50 mb-8">
+            <div className="bg-gradient-to-br from-white/90 to-white/60 backdrop-blur-xl rounded-3xl p-5 sm:p-8 lg:p-12 shadow-2xl border border-white/50 mb-8">
               <div className="space-y-4 text-lg text-gray-700 leading-relaxed" style={{ fontFamily: 'Crimson Text, serif' }}>
                 <p className="text-xl font-semibold text-gray-800">
                   Thank you for scanning the QR code and reaching out directly.
@@ -97,13 +93,13 @@ export default function ContactAuthorPage() {
             </div>
 
             {/* Contact Form */}
-            <div className="bg-gradient-to-br from-white/90 to-white/60 backdrop-blur-xl rounded-3xl p-8 lg:p-12 shadow-2xl border border-white/50">
+            <div className="bg-gradient-to-br from-white/90 to-white/60 backdrop-blur-xl rounded-3xl p-5 sm:p-8 lg:p-12 shadow-2xl border border-white/50">
               <h2 className="text-2xl font-bold text-gray-800 mb-6 flex items-center gap-3">
                 <Send className="w-6 h-6 text-green-600" />
                 Send Your Message
               </h2>
 
-              <form onSubmit={handleSubmit} className="space-y-6" noValidate>
+              <form onSubmit={handleSubmit} className="space-y-6">
                 {/* Message Type */}
                 <div>
                   <label htmlFor="type" className="block text-sm font-semibold text-gray-700 mb-2">
@@ -132,10 +128,11 @@ export default function ContactAuthorPage() {
                     type="text"
                     id="name"
                     name="name"
+                    autoComplete="name"
                     required
                     value={formData.name}
                     onChange={(e) => setFormData({ ...formData, name: e.target.value })}
-                    className="w-full px-4 py-3 bg-white border border-gray-300 rounded-xl focus:ring-2 focus:ring-green-500 focus:border-green-500 transition-all text-gray-900 placeholder:text-gray-400"
+                    className="w-full px-4 py-3 bg-white border border-gray-300 rounded-xl focus:ring-2 focus:ring-green-500 focus:border-green-500 transition-all text-gray-900 placeholder:text-gray-500"
                     placeholder="Enter your name"
                     aria-required="true"
                   />
@@ -150,10 +147,11 @@ export default function ContactAuthorPage() {
                     type="email"
                     id="email"
                     name="email"
+                    autoComplete="email"
                     required
                     value={formData.email}
                     onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-                    className="w-full px-4 py-3 bg-white border border-gray-300 rounded-xl focus:ring-2 focus:ring-green-500 focus:border-green-500 transition-all text-gray-900 placeholder:text-gray-400"
+                    className="w-full px-4 py-3 bg-white border border-gray-300 rounded-xl focus:ring-2 focus:ring-green-500 focus:border-green-500 transition-all text-gray-900 placeholder:text-gray-500"
                     placeholder="your@email.com"
                     aria-required="true"
                   />
@@ -170,7 +168,7 @@ export default function ContactAuthorPage() {
                     name="subject"
                     value={formData.subject}
                     onChange={(e) => setFormData({ ...formData, subject: e.target.value })}
-                    className="w-full px-4 py-3 bg-white border border-gray-300 rounded-xl focus:ring-2 focus:ring-green-500 focus:border-green-500 transition-all text-gray-900 placeholder:text-gray-400"
+                    className="w-full px-4 py-3 bg-white border border-gray-300 rounded-xl focus:ring-2 focus:ring-green-500 focus:border-green-500 transition-all text-gray-900 placeholder:text-gray-500"
                     placeholder="Brief subject line"
                   />
                 </div>
@@ -187,14 +185,14 @@ export default function ContactAuthorPage() {
                     rows={8}
                     value={formData.message}
                     onChange={(e) => setFormData({ ...formData, message: e.target.value })}
-                    className="w-full px-4 py-3 bg-white border border-gray-300 rounded-xl focus:ring-2 focus:ring-green-500 focus:border-green-500 transition-all resize-none text-gray-900 placeholder:text-gray-400"
+                    className="w-full px-4 py-3 bg-white border border-gray-300 rounded-xl focus:ring-2 focus:ring-green-500 focus:border-green-500 transition-all resize-none text-gray-900 placeholder:text-gray-500"
                     placeholder="Share your thoughts, questions, or feedback about the Nahiara Universe..."
                     aria-required="true"
                   />
                 </div>
 
                 <label className="flex items-start gap-2 text-sm text-gray-700">
-                  <input type="checkbox" required checked={formData.privacyAccepted} onChange={(e) => setFormData({ ...formData, privacyAccepted: e.target.checked })} className="mt-1 h-4 w-4" />
+                  <input type="checkbox" required checked={formData.privacyAccepted} onChange={(e) => setFormData({ ...formData, privacyAccepted: e.target.checked })} className="mt-1 h-4 w-4 shrink-0" />
                   <span>I have read and accept the <a href="/privacy" className="underline">Privacy Policy</a>. *</span>
                 </label>
 
@@ -203,7 +201,7 @@ export default function ContactAuthorPage() {
                   type="submit"
                   disabled={isSubmitting || !formData.name.trim() || !formData.email.trim() || !formData.message.trim() || !formData.privacyAccepted}
                   className="w-full bg-gradient-to-r from-green-600 to-emerald-600 text-white font-semibold py-4 px-6 rounded-xl shadow-lg hover:shadow-xl hover:scale-[1.02] transition-all duration-300 disabled:opacity-50 disabled:cursor-not-allowed disabled:hover:scale-100 disabled:hover:shadow-lg flex items-center justify-center gap-3"
-                  aria-label="Send your message to the author"
+                  aria-label="Open a draft email to the author"
                 >
                   {isSubmitting ? (
                     <>
@@ -213,21 +211,21 @@ export default function ContactAuthorPage() {
                   ) : (
                     <>
                       <Send className="w-5 h-5" aria-hidden="true" />
-                      <span>Send Message</span>
+                      <span>Open Email Draft</span>
                     </>
                   )}
                 </button>
 
                 {/* Status Messages */}
                 {submitStatus === 'success' && (
-                  <div className="bg-green-50 border border-green-200 text-green-800 p-4 rounded-xl flex items-center gap-3">
+                  <div role="status" className="bg-green-50 border border-green-200 text-green-800 p-4 rounded-xl flex items-center gap-3">
                     <Heart className="w-5 h-5 text-green-600" />
-                    <span>Your email client should now be open. Thank you for reaching out!</span>
+                    <span>Send the draft from your email app. Your message stays here if you need to try again.</span>
                   </div>
                 )}
 
                 {submitStatus === 'error' && (
-                  <div className="bg-red-50 border border-red-200 text-red-800 p-4 rounded-xl">
+                  <div role="alert" className="bg-red-50 border border-red-200 text-red-800 p-4 rounded-xl">
                     <span>There was an error. Please try again or email directly at partnerships@asociacionnahiara.org</span>
                   </div>
                 )}

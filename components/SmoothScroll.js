@@ -9,6 +9,8 @@ export default function SmoothScroll() {
   const lenisRef = useRef(null);
 
   useEffect(() => {
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
     const lenis = new Lenis({
       anchors: true,
       autoRaf: true,

@@ -1,7 +1,7 @@
 "use client";
 
-import React, { useEffect, useRef, useState } from "react";
-import { Award, Trophy, Crown, Star, Zap, Target, X } from "lucide-react";
+import React, { useEffect, useId, useRef, useState } from "react";
+import { Trophy, Star, Zap, Target, X } from "lucide-react";
 import { useTranslation } from "@/lib/useTranslation";
 
 const BADGE_TYPES = {
@@ -37,6 +37,8 @@ const BADGE_TYPES = {
 
 export default function BadgeUnlock({ badge, onClose, onGuideMessage }) {
   const { t } = useTranslation();
+  const titleId = useId();
+  const dialogRef = useRef(null);
   const closeTimer = useRef(null);
   useEffect(() => () => clearTimeout(closeTimer.current), []);
   const [isVisible, setIsVisible] = useState(false);
@@ -52,7 +54,9 @@ export default function BadgeUnlock({ badge, onClose, onGuideMessage }) {
   }, [badgeData, unlockLabel, name, description, onGuideMessage]);
 
   useEffect(() => {
-    if (badge) {
+    if (badge && dialogRef.current) {
+      const dialog = dialogRef.current;
+      dialog.showModal();
       // Trigger entrance animation
       const entranceTimer = setTimeout(() => setIsVisible(true), 50);
       
@@ -65,7 +69,10 @@ export default function BadgeUnlock({ badge, onClose, onGuideMessage }) {
       }));
       setParticles(newParticles);
 
-      return () => clearTimeout(entranceTimer);
+      return () => {
+        clearTimeout(entranceTimer);
+        if (dialog.open) dialog.close();
+      };
     }
   }, [badge]);
 
@@ -76,27 +83,28 @@ export default function BadgeUnlock({ badge, onClose, onGuideMessage }) {
   const handleClose = () => {
     if (closeTimer.current !== null) return;
     setIsVisible(false);
-    closeTimer.current = setTimeout(onClose, 500);
+    const delay = window.matchMedia("(prefers-reduced-motion: reduce)").matches ? 0 : 500;
+    closeTimer.current = setTimeout(onClose, delay);
   };
 
   return (
-    <div 
-      className="fixed inset-0 z-[100] flex items-center justify-center pointer-events-none"
-      style={{
-        opacity: isVisible ? 1 : 0,
-        transition: "opacity 0.5s ease-out"
-      }}
+    <dialog
+      ref={dialogRef}
+      aria-labelledby={titleId}
+      className="fixed inset-0 m-0 h-full max-h-none w-full max-w-none overflow-y-auto bg-transparent p-0 backdrop:bg-black/50"
+      onCancel={(event) => { event.preventDefault(); handleClose(); }}
     >
-      {/* Backdrop */}
-      <div 
-        className="absolute inset-0 bg-black/50 backdrop-blur-sm pointer-events-auto"
-        onClick={handleClose}
-      />
+      <div
+        className="badge-overlay relative flex min-h-full items-center justify-center p-4"
+        style={{ opacity: isVisible ? 1 : 0 }}
+        onClick={(event) => { if (event.target === event.currentTarget) handleClose(); }}
+      >
       {/* Particles */}
       {particles.map(particle => (
         <div
           key={particle.id}
-          className="absolute rounded-full"
+          aria-hidden="true"
+          className="badge-particle pointer-events-none absolute rounded-full"
           style={{
             width: "8px",
             height: "8px",
@@ -115,20 +123,21 @@ export default function BadgeUnlock({ badge, onClose, onGuideMessage }) {
 
       {/* Badge Card */}
       <div
-        className="relative bg-gradient-to-br from-gray-900 to-gray-800 rounded-3xl p-8 border-2 shadow-2xl pointer-events-auto"
+        className="badge-panel relative w-full max-w-sm rounded-2xl border-2 bg-gradient-to-br from-gray-900 to-gray-800 p-6 sm:p-8"
         style={{
           borderColor: badgeData.color,
           boxShadow: `0 0 60px ${badgeData.color}40, 0 20px 40px rgba(0,0,0,0.5)`,
           transform: isVisible ? "scale(1) rotateY(0deg)" : "scale(0.5) rotateY(-180deg)",
           transition: "all 0.6s cubic-bezier(0.34, 1.56, 0.64, 1)",
-          width: "min(100% - 2rem, 24rem)"
         }}
       >
         {/* Close button */}
         <button
           onClick={handleClose}
           aria-label={t("gamePilot.ui.close")}
-          className="absolute top-4 right-4 p-2 rounded-full bg-white/10 hover:bg-white/20 transition-all duration-200 z-20"
+          className="absolute right-3 top-3 z-20 grid min-h-11 min-w-11 place-items-center rounded-full bg-white/10 transition-colors hover:bg-white/20"
+          autoFocus
+          type="button"
         >
           <X className="w-5 h-5 text-white/80" strokeWidth={2.5} />
         </button>
@@ -175,7 +184,7 @@ export default function BadgeUnlock({ badge, onClose, onGuideMessage }) {
           <div className="mb-2">
             <span className="text-emerald-400 text-xs font-bold uppercase tracking-widest">{unlockLabel}</span>
           </div>
-          <h3 
+          <h3 id={titleId}
             className="font-black text-2xl mb-2"
             style={{ 
               color: badgeData.color,
@@ -191,6 +200,14 @@ export default function BadgeUnlock({ badge, onClose, onGuideMessage }) {
       </div>
 
       <style jsx>{`
+        .badge-overlay { transition: opacity 0.5s ease-out; }
+        @media (prefers-reduced-motion: reduce) {
+          .badge-overlay, .badge-overlay * {
+            animation: none !important;
+            transition: none !important;
+          }
+        }
+
         @keyframes pulse-badge {
           0%, 100% { opacity: 0.6; transform: scale(1); }
           50% { opacity: 1; transform: scale(1.1); }
@@ -208,6 +225,7 @@ export default function BadgeUnlock({ badge, onClose, onGuideMessage }) {
           50% { opacity: 1; transform: scale(1.2) rotate(-180deg); }
         }
       `}</style>
-    </div>
+      </div>
+    </dialog>
   );
 }

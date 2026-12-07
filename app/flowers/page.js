@@ -1,5 +1,6 @@
 "use client";
 
+import { normalizeCatalogSearch } from "@/lib/catalogSearch";
 import { motion } from "motion/react";
 import { useState, useRef, useEffect, useMemo } from "react";
 import Navigation from "../../components/Navigation";
@@ -635,6 +636,7 @@ function Flower3DViewer({ flower, t, isActive = false }) {
   useEffect(() => {
     if (typeof window === "undefined" || !isMounted || !isActive || !flower.glbPath) return;
 
+    let cancelled = false;
     let renderer;
     let camera;
     let animationId;
@@ -657,10 +659,7 @@ function Flower3DViewer({ flower, t, isActive = false }) {
         );
 
         const container = flowerCanvasRef.current;
-        if (!container) {
-          console.warn("Canvas container not found");
-          return;
-        }
+        if (!container || cancelled) return;
 
         while (container.firstChild) {
           container.removeChild(container.firstChild);
@@ -734,6 +733,7 @@ function Flower3DViewer({ flower, t, isActive = false }) {
           "https://www.gstatic.com/draco/versioned/decoders/1.5.6/"
         );
         dracoLoader.setDecoderConfig({ type: "js" });
+        cleanupFns.push(() => dracoLoader.dispose());
 
         const loader = new GLTFLoader();
         loader.setDRACOLoader(dracoLoader);
@@ -741,6 +741,7 @@ function Flower3DViewer({ flower, t, isActive = false }) {
         loader.load(
           flower.glbPath,
           (gltf) => {
+            if (cancelled) return;
             const model = gltf.scene;
             model.traverse((node) => {
               if (node.isMesh) {
@@ -796,6 +797,7 @@ function Flower3DViewer({ flower, t, isActive = false }) {
           },
           undefined,
           (error) => {
+            if (cancelled) return;
             console.error("GLB load error", error);
             setFlowerError("Failed to load 3D model.");
             setIsFlowerLoaded(false);
@@ -811,6 +813,7 @@ function Flower3DViewer({ flower, t, isActive = false }) {
     loadModel();
 
     return () => {
+      cancelled = true;
       cleanupFns.forEach((fn) => fn());
     };
   }, [isMounted, isActive, flower.glbPath]);
@@ -829,9 +832,9 @@ function Flower3DViewer({ flower, t, isActive = false }) {
       <div className="absolute -inset-1 bg-gradient-to-r from-pink-400/20 via-rose-400/20 to-purple-400/20 rounded-3xl blur-xl opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
 
       {/* Card */}
-      <div className="relative bg-white/70 backdrop-blur-xl rounded-3xl p-8 lg:p-10 border border-white/50 shadow-xl hover:shadow-2xl transition-all duration-500">
-        <div className="flex items-center gap-4 mb-6">
-          <div className="w-12 h-12 rounded-xl bg-gradient-to-br from-pink-500 to-rose-500 flex items-center justify-center shadow-md">
+      <div className="relative bg-white/70 backdrop-blur-xl rounded-3xl p-4 sm:p-8 lg:p-10 border border-white/50 shadow-xl hover:shadow-2xl transition-all duration-500">
+        <div className="mb-6 flex items-center gap-3 sm:gap-4">
+          <div className="w-10 h-10 shrink-0 sm:w-12 sm:h-12 rounded-xl bg-gradient-to-br from-pink-500 to-rose-500 flex items-center justify-center shadow-md">
             <Flower2 className="w-6 h-6 text-white" />
           </div>
           <div>
@@ -852,7 +855,7 @@ function Flower3DViewer({ flower, t, isActive = false }) {
 
         {/* 3D Viewer */}
         {flower.glbPath && (
-          <div className="relative w-full h-[500px] rounded-2xl overflow-hidden isolate mb-6">
+          <div className="relative w-full h-[min(52dvh,22rem)] lg:h-[500px] rounded-2xl overflow-hidden isolate mb-6">
             <div ref={flowerCanvasRef} className="w-full h-full gpu-accelerated" />
             {!isFlowerLoaded && !flowerError && (
               <div className="absolute inset-0 flex flex-col items-center justify-center bg-white/90 backdrop-blur-sm">
@@ -1095,6 +1098,7 @@ function Flower3DViewer({ flower, t, isActive = false }) {
 export default function FlowersPage() {
   const { t, isLoading } = useTranslation();
   const [searchQuery, setSearchQuery] = useState("");
+  const [activeIndex, setActiveIndex] = useState(0);
 
   // Get translated data
   const criteriaCards = getCriteriaCards(t);
@@ -1103,14 +1107,12 @@ export default function FlowersPage() {
   // Filter flowers by SAN code, scientific name, or common name
   const filteredFlowers = useMemo(() => {
     if (!searchQuery.trim()) return null; // null = show swiper (no filtering)
-    const q = searchQuery.toLowerCase().replace(/[,\s-]/g, "");
-    return FLOWERS_DATA.filter((flower) => {
-      const san = (flower.sanCode || "").toLowerCase().replace(/[,\s-]/g, "");
-      const sci = (flower.scientificName || "").toLowerCase();
-      const common = (flower.commonName || "").toLowerCase();
-      const country = (flower.country || "").toLowerCase();
-      return san.includes(q) || sci.includes(q) || common.includes(q) || country.includes(q);
-    });
+    const query = normalizeCatalogSearch(searchQuery);
+    if (!query) return null;
+    return FLOWERS_DATA.filter((flower) =>
+      [flower.sanCode, flower.scientificName, flower.commonName, flower.country]
+        .some(value => normalizeCatalogSearch(value).includes(query))
+    );
   }, [searchQuery]);
 
   if (isLoading) {
@@ -1276,22 +1278,29 @@ export default function FlowersPage() {
                 <input
                   id="flowers-search"
                   type="text"
+                  role="searchbox"
+                  aria-label={t('common.search')}
                   value={searchQuery}
                   onChange={(e) => setSearchQuery(e.target.value)}
                   placeholder={t('flowers.searchPlaceholder')}
-                  className="w-full pl-12 pr-4 py-3 bg-white/80 backdrop-blur-sm border border-gray-200 rounded-2xl text-gray-900 placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-rose-400/50 focus:border-rose-400 shadow-sm transition-all"
+                  className="w-full pl-12 pr-14 py-3 bg-white/80 backdrop-blur-sm border border-gray-200 rounded-2xl text-gray-900 placeholder-gray-500 focus:outline-none focus:ring-2 focus:ring-rose-400/50 focus:border-rose-400 shadow-sm transition-all"
                 />
                 {searchQuery && (
                   <button
-                    onClick={() => setSearchQuery("")}
-                    className="absolute right-4 top-1/2 -translate-y-1/2 text-gray-400 hover:text-gray-600 transition-colors"
+                    type="button"
+                    onClick={(event) => {
+                      setSearchQuery("");
+                      event.currentTarget.previousElementSibling?.focus();
+                    }}
+                    aria-label={t('common.clearSearch')}
+                    className="absolute right-1 top-1/2 grid size-11 -translate-y-1/2 place-items-center rounded-xl text-gray-600 hover:text-gray-900 focus-visible:outline-2 focus-visible:outline-offset-2"
                   >
                     ✕
                   </button>
                 )}
               </div>
               {filteredFlowers !== null && (
-                <p className="text-center text-sm text-gray-500 mt-3">
+                <p role="status" className="text-center text-sm text-gray-600 mt-3">
                   {filteredFlowers.length} {filteredFlowers.length === 1 ? 'flower' : 'flowers'} found
                 </p>
               )}
@@ -1334,23 +1343,25 @@ export default function FlowersPage() {
                     spaceBetween={30}
                     slidesPerView={1}
                     className="flowers-swiper"
+                    onSwiper={(swiper) => setActiveIndex(swiper.activeIndex)}
+                    onSlideChange={(swiper) => setActiveIndex(swiper.activeIndex)}
                   >
                     {FLOWERS_DATA.map((flower, index) => (
                       <SwiperSlide key={flower.id}>
                         <Flower3DViewer
                           flower={flower}
                           t={t}
-                          isActive={true}
+                          isActive={activeIndex === index}
                         />
                       </SwiperSlide>
                     ))}
                   </Swiper>
 
                   {/* Custom Navigation Buttons */}
-                  <button className="swiper-button-prev-flowers absolute left-0 top-1/2 -translate-y-1/2 z-10 -translate-x-4 lg:-translate-x-12 w-12 h-12 lg:w-16 lg:h-16 bg-white/90 hover:bg-white backdrop-blur-sm rounded-full shadow-lg flex items-center justify-center transition-all duration-300 hover:scale-110 group">
+                  <button type="button" aria-label={t('common.previous')} className="swiper-button-prev-flowers absolute left-0 top-1/2 -translate-y-1/2 z-10 w-11 h-11 sm:-translate-x-4 lg:-translate-x-12 sm:w-12 sm:h-12 lg:w-16 lg:h-16 bg-white/90 hover:bg-white backdrop-blur-sm rounded-full shadow-lg flex items-center justify-center transition-all duration-300 hover:scale-110 group">
                     <ChevronLeft className="w-6 h-6 lg:w-8 lg:h-8 text-gray-700 group-hover:text-rose-600 transition-colors" />
                   </button>
-                  <button className="swiper-button-next-flowers absolute right-0 top-1/2 -translate-y-1/2 z-10 translate-x-4 lg:translate-x-12 w-12 h-12 lg:w-16 lg:h-16 bg-white/90 hover:bg-white backdrop-blur-sm rounded-full shadow-lg flex items-center justify-center transition-all duration-300 hover:scale-110 group">
+                  <button type="button" aria-label={t('common.next')} className="swiper-button-next-flowers absolute right-0 top-1/2 -translate-y-1/2 z-10 w-11 h-11 sm:translate-x-4 lg:translate-x-12 sm:w-12 sm:h-12 lg:w-16 lg:h-16 bg-white/90 hover:bg-white backdrop-blur-sm rounded-full shadow-lg flex items-center justify-center transition-all duration-300 hover:scale-110 group">
                     <ChevronRight className="w-6 h-6 lg:w-8 lg:h-8 text-gray-700 group-hover:text-rose-600 transition-colors" />
                   </button>
                 </div>

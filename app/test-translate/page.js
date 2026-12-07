@@ -209,9 +209,9 @@ export default function TranslateTestPage() {
         <div className="max-w-7xl mx-auto">
           {/* Header */}
           <div className="text-center mb-12">
-            <div className="inline-flex items-center gap-3 mb-4">
+            <div className="inline-flex flex-wrap justify-center items-center gap-3 mb-4">
               <Languages className="w-12 h-12 text-blue-600" />
-              <h1 className="text-5xl font-bold bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">
+              <h1 className="text-3xl sm:text-5xl font-bold text-blue-700">
                 Translation Test
               </h1>
             </div>
@@ -254,10 +254,10 @@ export default function TranslateTestPage() {
 
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
             {/* Language Selection */}
-            <div className="bg-white rounded-2xl shadow-xl p-8">
+            <div className="bg-white rounded-2xl shadow-xl p-4 sm:p-8">
               <h2 className="text-2xl font-bold text-gray-900 mb-6">Select Languages</h2>
               
-              <div className="mb-4 flex gap-2">
+              <div className="mb-4 flex flex-wrap gap-2">
                 <button
                   onClick={() => setSelectedLanguages(popularLanguages)}
                   className="px-4 py-2 text-sm bg-blue-100 text-blue-700 rounded-lg hover:bg-blue-200 transition-colors"
@@ -272,7 +272,7 @@ export default function TranslateTestPage() {
                 </button>
               </div>
 
-              <div className="grid grid-cols-2 gap-3 max-h-[500px] overflow-y-auto">
+              <div className="grid grid-cols-1 min-[380px]:grid-cols-2 gap-3 max-h-[500px] overflow-y-auto">
                 {popularLanguages.map((code) => {
                   const lang = languages.find(l => l.code === code) || { code, name: code.toUpperCase() };
                   return (
@@ -297,7 +297,7 @@ export default function TranslateTestPage() {
                 <p className="text-sm text-gray-600 mb-4">
                   Selected: <strong>{selectedLanguages.length}</strong> languages
                 </p>
-                <div className="flex gap-3">
+                <div className="flex flex-wrap gap-3">
                   <button
                     onClick={handleTranslate}
                     disabled={loading || saving || selectedLanguages.length === 0}
@@ -335,7 +335,7 @@ export default function TranslateTestPage() {
             </div>
 
             {/* Source Content */}
-            <div className="bg-white rounded-2xl shadow-xl p-8">
+            <div className="bg-white rounded-2xl shadow-xl p-4 sm:p-8">
               <h2 className="text-2xl font-bold text-gray-900 mb-6">Source Content (English)</h2>
               
               <div className="space-y-6 max-h-[650px] overflow-y-auto pr-2">
@@ -360,7 +360,7 @@ export default function TranslateTestPage() {
 
           {/* Translations Preview */}
           {Object.keys(translations).length > 0 && (
-            <div className="mt-8 bg-white rounded-2xl shadow-xl p-8">
+            <div className="mt-8 bg-white rounded-2xl shadow-xl p-4 sm:p-8">
               <h2 className="text-2xl font-bold text-gray-900 mb-6">Translations Preview</h2>
               
               <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -396,7 +396,7 @@ export default function TranslateTestPage() {
           )}
 
           {/* API Info */}
-          <div className="mt-8 bg-gradient-to-r from-gray-900 to-gray-800 rounded-2xl shadow-xl p-8 text-white">
+          <div className="mt-8 bg-gradient-to-r from-gray-900 to-gray-800 rounded-2xl shadow-xl p-4 sm:p-8 text-white">
             <h2 className="text-2xl font-bold mb-4">API Endpoints</h2>
             <div className="space-y-3 font-mono text-sm">
               <div><strong className="text-blue-300">POST</strong> /api/translate/object - Translate full object</div>

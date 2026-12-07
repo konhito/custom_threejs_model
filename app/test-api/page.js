@@ -395,15 +395,15 @@ export default function APITestPage() {
   const totalTests = Object.keys(results).length;
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-blue-50 via-white to-emerald-50 p-6">
+    <div className="min-h-screen bg-gradient-to-br from-blue-50 via-white to-emerald-50 p-4 sm:p-6">
       <div className="max-w-6xl mx-auto">
         {/* Header */}
         <div className="text-center mb-8">
-          <h1 className="text-4xl font-bold text-gray-900 mb-2">
+          <h1 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-2">
             🧪 Backend API Test Suite
           </h1>
           <p className="text-gray-600 text-lg">
-            Testing: <code className="bg-gray-100 px-2 py-1 rounded text-sm">https://backend.aquamundi.org</code>
+            Testing: <code className="bg-gray-100 px-2 py-1 rounded text-sm break-all">https://backend.aquamundi.org</code>
           </p>
           <p className="text-sm text-gray-500 mt-2">
             EC2 Instance • PostgreSQL • Redis • Node.js • AWS S3
@@ -418,7 +418,7 @@ export default function APITestPage() {
 
         {/* Stats */}
         {totalTests > 0 && (
-          <div className="grid grid-cols-3 gap-4 mb-6">
+          <div className="grid grid-cols-1 min-[360px]:grid-cols-3 gap-3 mb-6">
             <div className="bg-white rounded-lg shadow-sm p-4 border border-gray-200">
               <div className="text-3xl font-bold text-gray-900">{totalTests}</div>
               <div className="text-sm text-gray-600">Total Tests</div>
