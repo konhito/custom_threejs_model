@@ -17,11 +17,20 @@ const IntroCanvas = dynamic(() => import("./ExperienceIntroGLB"), { ssr: false }
 const Globe = dynamic(() => import("./Globe"), { ssr: false });
 
 export default function ExperienceIntro() {
+  const [showCinematic, setShowCinematic] = useState(false);
   const [progress, setProgress] = useState(0);
   const [globeVisible, setGlobeVisible] = useState(false);
   const globeSectionRef = useRef(null);
   const { t, isLoading: translationsLoading } = useTranslation();
   useEffect(() => {
+    const desktop = window.matchMedia("(width > 700px) and (height > 500px)");
+    const update = () => setShowCinematic(desktop.matches);
+    update();
+    desktop.addEventListener("change", update);
+    return () => desktop.removeEventListener("change", update);
+  }, []);
+  useEffect(() => {
+    if (!showCinematic) return;
     const readNativeProgress = (scrollY = window.scrollY) => {
       const introDistance = Math.max(1, window.innerHeight * 2.2);
       // Keep reporting after the intro ends so the held cloud can crossfade
@@ -39,14 +48,15 @@ export default function ExperienceIntro() {
       window.removeEventListener("aquamundi:lenis-scroll", onLenisScroll);
       window.removeEventListener("scroll", onNativeScroll);
     };
-  }, []);
+  }, [showCinematic]);
   useEffect(() => {
+    if (!showCinematic) return;
     const section = globeSectionRef.current;
     if (!section) return;
     const observer = new IntersectionObserver(([entry]) => setGlobeVisible(entry.isIntersecting));
     observer.observe(section);
     return () => observer.disconnect();
-  }, []);
+  }, [showCinematic]);
   const introFade = Math.min(1, Math.max(0, (progress - 0.04) / 0.16));
   const snowFade = Math.min(1, Math.max(0, (progress - 0.92) / 0.18));
   // The cloud has its own scroll interval before the globe section begins.
@@ -54,22 +64,22 @@ export default function ExperienceIntro() {
   const sceneOpacity = globeVisible ? 0 : 1 - sceneFade;
   return (
     <>
-      <div className={styles.snow} aria-hidden="true" style={{ opacity: (1 - snowFade) * sceneOpacity }}>
+      {showCinematic && <div className={styles.snow} aria-hidden="true" style={{ opacity: (1 - snowFade) * sceneOpacity }}>
         <Snowfall snowflakeCount={150} color="#dceaf4" radius={[0.25, 1.35]} speed={[0.12, 0.55]} wind={[-0.15, 0.2]} />
-      </div>
+      </div>}
       <Navigation />
       <div className="fixed bottom-6 left-6 z-50">
         <MusicToggleButton autoPlay />
       </div>
       <main id="main-content" tabIndex={-1}>
       <section className={styles.experience}>
-        <div className={styles.canvas} style={{ opacity: sceneOpacity }}><IntroCanvas /></div>
-        <header className={styles.chrome} style={{ opacity: sceneOpacity }}>
+        {showCinematic && <div className={styles.canvas} style={{ opacity: sceneOpacity }}><IntroCanvas /></div>}
+        <header className={styles.chrome} style={showCinematic ? { opacity: sceneOpacity } : undefined}>
           {!translationsLoading && <a href="/" className={styles.wordmark} aria-label={t("nav.homeAriaLabel")}>
             {t("home.brandName")}
           </a>}
         </header>
-        {!translationsLoading && <div className={`${styles.copy} ${styles.introCopy}`} style={{ opacity: (1 - introFade) * sceneOpacity, transform: `translate(-50%, ${introFade * -2}vh)` }}>
+        {!translationsLoading && <div className={`${styles.copy} ${styles.introCopy}`} style={showCinematic ? { opacity: (1 - introFade) * sceneOpacity, transform: `translate(-50%, ${introFade * -2}vh)` } : undefined}>
           <p className={styles.heroEyebrow}>{t("home.heroSubtitle")}</p>
           <h1 className={styles.heroHeading}>
             <span>{t("home.heroTitle")}</span>{" "}

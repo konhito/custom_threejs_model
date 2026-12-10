@@ -30,7 +30,6 @@
 @keyframes revealDiscovery { from { opacity: 0; transform: translate(-50%, 1rem); } to { opacity: 1; transform: translate(-50%, 0); } }
 @keyframes fadeIntro { from { opacity: 1; transform: translateX(-50%); } to { opacity: 0; transform: translate(-50%, -1rem); } }
 @keyframes dissolveTitle { 0% { opacity: 1; filter: blur(0); clip-path: inset(0 0 0 0); transform: translate(-50%, 0) scale(1); } 55% { opacity: .9; filter: blur(0); clip-path: inset(0 0 0 0); transform: translate(-50%, -1vh) scale(1.015); } 100% { opacity: 0; filter: blur(12px); clip-path: inset(0 48% 0 48%); transform: translate(-50%, -9vh) scale(1.08); } }
-@media (max-width: 700px) { .chrome { padding: 1.25rem; } .wordmark { font-size: 2rem; } .introCopy { top: calc(var(--site-banner-height) + 20vh); } .heroHeading { width: min(90vw, 12ch); font-size: clamp(2.25rem, 11vw, 4rem); } .map { padding: .55rem .7rem; } }
 @media (prefers-reduced-motion: reduce) {
   .canvas, .chrome, .introCopy { position: absolute; opacity: 1 !important; transition: none; }
   .introCopy { transform: translateX(-50%) !important; }
@@ -39,3 +38,40 @@
   .spacer { height: max(100svh, 32rem); }
 }
 @media (prefers-reduced-motion: reduce) { .gameLink { transition: none; } }
+
+@media (max-width: 700px), (max-height: 500px) {
+  .experience {
+    min-height: max(32rem, 92svh);
+    padding: var(--site-banner-height) 1.25rem clamp(7rem, 24svh, 14rem);
+    background:
+      linear-gradient(180deg, #061824 44%, transparent 66%, #061824 100%),
+      url("/experience/mountain-mobile.webp") center bottom / 100% auto no-repeat,
+      #061824;
+  }
+
+  .chrome { position: relative; top: auto; padding: 1rem 0 0; }
+  .wordmark { display: inline-flex; align-items: center; min-height: 44px; font-size: 2rem; }
+  .introCopy {
+    position: relative;
+    top: auto;
+    left: auto;
+    width: min(100%, 36rem);
+    margin: clamp(1.5rem, 8svh, 5rem) auto 0;
+    transform: none !important;
+    will-change: auto;
+  }
+  .heroEyebrow { margin-inline: auto; max-width: 28ch; }
+  .heroHeading {
+    width: auto;
+    font-size: clamp(2.25rem, 8vw, 3.75rem);
+    line-height: 1;
+    overflow-wrap: anywhere;
+  }
+  .gameLink { min-height: 44px; margin-top: 1.25rem; }
+  .spacer, .cloudBridge { display: none; }
+}
+
+@media (max-height: 500px) {
+  .introCopy { margin-top: 1rem; }
+  .heroHeading { font-size: clamp(2rem, 5vw, 2.75rem); }
+}
