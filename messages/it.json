@@ -1699,6 +1699,12 @@
     "minionReset": "Hai scoperto il seguace {minionName}. L’ecosistema subisce un danno. Dobbiamo ricominciare.",
     "minion": "seguace",
     "cardNames": {
+      "education": "Educazione",
+      "floraljustice": "Giustizia floreale",
+      "naturalbalance": "Equilibrio naturale",
+      "reforestation": "Riforestazione",
+      "water": "Acqua",
+      "wildcard": "Jolly",
       "climatechange": "Cambiamento climatico",
       "deforestation": "Deforestazione",
       "exploitation": "Sfruttamento",

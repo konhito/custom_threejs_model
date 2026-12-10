@@ -1470,6 +1470,12 @@
     "minionReset": "你翻出了爪牙：{minionName}。生态系统受到了损害。我们需要重新开始。",
     "minion": "爪牙",
     "cardNames": {
+      "education": "教育",
+      "floraljustice": "花卉正义",
+      "naturalbalance": "自然平衡",
+      "reforestation": "重新造林",
+      "water": "水",
+      "wildcard": "万能牌",
       "climatechange": "气候变化",
       "deforestation": "森林砍伐",
       "exploitation": "资源过度开发",

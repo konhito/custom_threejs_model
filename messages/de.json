@@ -1463,6 +1463,12 @@
     "minionReset": "Du hast den Schergen {minionName} aufgedeckt. Das Ökosystem erleidet einen Rückschlag. Wir beginnen von vorn.",
     "minion": "Scherge",
     "cardNames": {
+      "education": "Bildung",
+      "floraljustice": "Blumengerechtigkeit",
+      "naturalbalance": "Natürliches Gleichgewicht",
+      "reforestation": "Wiederaufforstung",
+      "water": "Wasser",
+      "wildcard": "Joker",
       "climatechange": "Klimawandel",
       "deforestation": "Abholzung",
       "exploitation": "Ausbeutung",

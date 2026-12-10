@@ -1482,6 +1482,12 @@
     "minionReset": "Tu as découvert le sbire {minionName}. L’écosystème recule. Nous devons recommencer.",
     "minion": "sbire",
     "cardNames": {
+      "education": "Éducation",
+      "floraljustice": "Justice florale",
+      "naturalbalance": "Équilibre naturel",
+      "reforestation": "Reboisement",
+      "water": "Eau",
+      "wildcard": "Joker",
       "climatechange": "Changement climatique",
       "deforestation": "Déforestation",
       "exploitation": "Exploitation",

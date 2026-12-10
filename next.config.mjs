@@ -356,6 +356,11 @@ const nextConfig = {
   // Redirects
   async redirects() {
     return [
+      {
+        source: '/archive',
+        destination: '/living-archive',
+        permanent: true,
+      },
       // Redirect old paths if needed
       {
         source: '/shop/products',

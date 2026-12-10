@@ -8,7 +8,7 @@ import { ArrowLeft, BookOpen, CreditCard, Download, LockKeyhole, LogIn, LogOut, 
 import { MusicToggleButton } from "./MusicToggleButton";
 import ChapterPdfReader from "./ChapterPdfReader";
 import styles from "./ChapterLibraryDemo.module.css";
-import { chaptersAPI, customerAuthAPI, customerGoogleAuthUrl } from "../lib/api";
+import { chapterAudioUrl, chaptersAPI, customerAuthAPI, customerGoogleAuthUrl } from "../lib/api";
 import { chapterList, chapterNumber, isPurchased } from "../lib/chapterLibraryDemo.mjs";
 
 const countries = ["South Africa", "Nigeria", "Egypt", "Ethiopia", "Morocco", "Tanzania", "Pakistan", "India", "Indonesia", "Malaysia", "Thailand", "China", "USA", "Canada", "Mexico", "Guatemala", "Costa Rica", "Colombia", "Venezuela", "Argentina", "Peru", "Panama", "France", "Germany", "England", "Spain", "Scotland", "Ireland"];
@@ -37,24 +37,25 @@ function HoneyCell({ cell, owned, onOpen }) {
 
 function Reader({ active, pdfUrl, onClose }) {
   const [soundUrl, setSoundUrl] = useState("");
-  const audioUrl = soundUrl;
   const hasSoundtrack = Boolean(active?.audio_url);
   const number = chapterNumber(active);
+  const publicAudio = hasSoundtrack && number >= 1 && number <= 3;
+  const audioUrl = publicAudio ? chapterAudioUrl(number) : soundUrl;
   useEffect(() => {
     let cancelled = false;
     let objectUrl = "";
     setSoundUrl("");
-    if (!hasSoundtrack) return undefined;
+    if (!hasSoundtrack || publicAudio) return undefined;
     chaptersAPI.getAudio(number).then((blob) => {
       if (cancelled) return;
       objectUrl = URL.createObjectURL(blob);
       setSoundUrl(objectUrl);
-    }).catch(() => setSoundUrl(""));
+    }).catch(() => { if (!cancelled) setSoundUrl(""); });
     return () => { cancelled = true; if (objectUrl) URL.revokeObjectURL(objectUrl); };
-  }, [hasSoundtrack, number]);
+  }, [hasSoundtrack, number, publicAudio]);
   return <main className="min-h-screen bg-[#f7f5ef] text-stone-900">
     <section>
-      <header className="sticky top-0 z-10 flex items-center justify-between border-b border-stone-300 bg-[#f7f5ef]/95 px-5 py-4 backdrop-blur sm:px-10"><button onClick={onClose} className="inline-flex min-h-11 items-center gap-2 text-sm font-semibold text-stone-700 hover:text-stone-950"><ArrowLeft size={18}/> Back to library</button><div className="flex items-center gap-2">{soundUrl && <MusicToggleButton src={soundUrl} autoPlay volume={0.12}/>} {pdfUrl && <a href={pdfUrl} download={`${active.title || "chapter"}.pdf`} className="inline-flex min-h-11 items-center gap-2 px-2 text-sm font-semibold text-stone-700 hover:text-stone-950" aria-label="Download chapter PDF"><Download size={17}/><span className="hidden sm:inline">Download PDF</span></a>}<span className="hidden text-xs font-bold uppercase tracking-[.18em] text-amber-700 sm:block">Tomo I · Digital edition</span></div></header>
+      <header className="sticky top-0 z-10 flex items-center justify-between border-b border-stone-300 bg-[#f7f5ef]/95 px-5 py-4 backdrop-blur sm:px-10"><button onClick={onClose} className="inline-flex min-h-11 items-center gap-2 text-sm font-semibold text-stone-700 hover:text-stone-950"><ArrowLeft size={18}/> Back to library</button><div className="flex items-center gap-2">{audioUrl && <MusicToggleButton src={audioUrl} autoPlay volume={0.12}/>} {pdfUrl && <a href={pdfUrl} download={`${active.title || "chapter"}.pdf`} className="inline-flex min-h-11 items-center gap-2 px-2 text-sm font-semibold text-stone-700 hover:text-stone-950" aria-label="Download chapter PDF"><Download size={17}/><span className="hidden sm:inline">Download PDF</span></a>}<span className="hidden text-xs font-bold uppercase tracking-[.18em] text-amber-700 sm:block">Tomo I · Digital edition</span></div></header>
       {pdfUrl ? <ChapterPdfReader file={pdfUrl} title={active.title} summary={active.summary} content={active.content_text} /> : <div className="grid min-h-[50vh] place-items-center p-8 text-center text-stone-500"><BookOpen className="mb-3"/><p>This chapter is being prepared for the digital library.</p></div>}
     </section>
   </main>;
