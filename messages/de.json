@@ -735,77 +735,77 @@
       "name": "Pakistan",
       "flowerName": "Jasmin",
       "scientificName": "Jasminum officinale",
-      "description": "Jasmin ist die Nationalblume Pakistans und symbolisiert Reinheit, Eleganz und Schönheit. Er repräsentiert das reiche kulturelle Erbe und den natürlichen Duft des Landes."
+      "description": "Der Jasmin ist Pakistans Nationalblume und symbolisiert Reinheit, Anmut und Schönheit. Es repräsentiert das reiche kulturelle Erbe und den natürlichen Duft des Landes."
     },
     "peru": {
       "name": "Peru",
       "flowerName": "Cantuta",
       "scientificName": "Cantua buxifolia",
-      "description": "Die Cantuta ist die Nationalblume Perus und symbolisiert die Schönheit und Widerstandsfähigkeit der Andenvölker. Sie steht für die tiefe Verbindung zwischen Natur und Kultur im Hochland."
+      "description": "Die Cantuta ist Perus Nationalblume und symbolisiert die Schönheit und Widerstandsfähigkeit der Andenbevölkerung. Es stellt die Verbindung zwischen Natur und Kultur im Hochland dar."
     },
     "tanzania": {
       "name": "Tansania",
       "flowerName": "Gewürznelke",
       "scientificName": "Syzygium aromaticum",
-      "description": "Die Gewürznelke ist die Nationalblume Tansanias und symbolisiert das reiche Gewürzerbe und den natürlichen Überfluss des Landes. Sie steht für die tiefe Verbindung zwischen den Menschen und dem Land."
+      "description": "Die Gewürznelke ist Tansanias Nationalblume und symbolisiert das reiche Gewürzerbe und den natürlichen Reichtum des Landes. Es stellt die Verbindung zwischen Mensch und Land dar."
     },
     "nicaragua": {
       "name": "Nicaragua",
       "flowerName": "Sacuanjoche",
       "scientificName": "Plumeria rubra",
-      "description": "Die Sacuanjoche ist die Nationalblume Nicaraguas und symbolisiert Schönheit, Anmut und spirituelle Erleuchtung. Sie repräsentiert die tropische Schönheit und den kulturellen Reichtum des Landes."
+      "description": "Der Sacuanjoche ist Nicaraguas Nationalblume und symbolisiert Schönheit, Anmut und spirituelle Erleuchtung. Es repräsentiert die tropische Schönheit und den kulturellen Reichtum des Landes."
     },
     "jamaica": {
       "name": "Jamaika",
       "flowerName": "Pockholz",
       "scientificName": "Guaiacum officinale",
-      "description": "Das Pockholz, auch als Lebensbaum bekannt, ist die Nationalblume Jamaikas und symbolisiert Stärke, Widerstandsfähigkeit und natürliche Schönheit. Es repräsentiert die einzigartige Flora und das kulturelle Erbe der Insel."
+      "description": "Das Lignum Vitae ist Jamaikas Nationalblume und symbolisiert Stärke, Widerstandsfähigkeit und natürliche Schönheit. Es repräsentiert die einzigartige Flora und das kulturelle Erbe der Insel."
     },
     "unitedStates": {
       "name": "Vereinigte Staaten",
       "flowerName": "Rose",
       "scientificName": "Rosa (Hybriden)",
-      "description": "Die Rose ist das offizielle nationale Blumensymbol der Vereinigten Staaten (1986). Seit über 5.000 Jahren, von der antiken römischen und griechischen Mythologie bis zum Rosengarten des Weißen Hauses, ist sie ein weltweites Symbol für Liebe, Schönheit und Gedenken."
+      "description": "Die Rose ist das offizielle nationale Blumenemblem der Vereinigten Staaten (1986). Seit über 5.000 Jahren ist es ein weltweites Symbol für Liebe, Schönheit und Erinnerung – vom antiken Rom und der griechischen Mythologie bis zum Rosengarten des Weißen Hauses."
     },
     "spain": {
       "name": "Spanien",
       "flowerName": "Nelke",
       "scientificName": "Dianthus caryophyllus",
-      "description": "Die Nelke ist die Nationalblume Spaniens und symbolisiert Liebe, Leidenschaft und Schönheit. Sie repräsentiert die lebendige Kultur und die natürliche Anmut des Landes."
+      "description": "Die Nelke ist Spaniens Nationalblume und symbolisiert Liebe, Leidenschaft und Schönheit. Es repräsentiert die lebendige Kultur und natürliche Eleganz des Landes."
     },
     "scotland": {
       "name": "Schottland",
       "flowerName": "Distel",
       "scientificName": "Onopordum acanthium",
-      "description": "Die Distel ist die Nationalblume Schottlands und symbolisiert Widerstandsfähigkeit, Schutz und Nationalstolz. Sie repräsentiert die raue natürliche Schönheit und den unabhängigen Geist des Landes."
+      "description": "Die Distel ist Schottlands Nationalblume und symbolisiert Widerstandskraft, Schutz und Nationalstolz. Es repräsentiert die raue Schönheit und den unabhängigen Geist des Landes."
     },
     "germany": {
       "name": "Deutschland",
       "flowerName": "Kornblume",
       "scientificName": "Centaurea cyanus",
-      "description": "Die Kornblume ist die Nationalblume Deutschlands und symbolisiert Hoffnung, Freiheit und natürliche Schönheit. Sie repräsentiert die tiefe Verbindung des Landes zur Natur und seinem kulturellen Erbe."
+      "description": "Die Kornblume ist Deutschlands Nationalblume und symbolisiert Hoffnung, Freiheit und natürliche Schönheit. Es repräsentiert die Verbindung des Landes zur Natur und zum kulturellen Erbe."
     },
     "usRose": {
       "name": "Vereinigte Staaten",
       "flowerName": "Rose",
       "morphology": {
-        "color": "Ausgedehntes Spektrum (Rot, Rosa, Weiß, Gelb, Flieder usw.)",
-        "shape": "Hochgradig duftend mit komplexer Blütenblattstruktur (5 bis über 60)",
-        "size": "Mehrjährige holzige Sträucher, Klettern oder Schleppen (0,3 bis 3 Meter)",
-        "lifeCycle": "Bewaffnet mit dornigen Stängeln und gefiederten Blättern"
+        "color": "Große Farbpalette (Rot, Rosa, Weiß, Gelb, Lavendel)",
+        "shape": "Stark duftende Blüten mit mehr als 5–60 Blütenblättern",
+        "size": "Verholzender mehrjähriger Strauch mit einer Höhe von 0,3–3 m",
+        "lifeCycle": "Dornige Stängel und gefiederte Blätter"
       },
-      "habitat": "Anpassungsfähig an globale gemäßigte Zonen (Gärten, Parks, Straßenränder); Wildarten kommen auf Wiesen, an Waldrändern und felsigen Hängen der nördlichen Hemisphäre vor.",
-      "distribution": "Heimisch in Asien, Europa, Nordamerika und Nordafrika. Die USA pflanzen jährlich etwa 1,2 Milliarden Schnittrosen; Hauptregionen sind Kalifornien, Oregon und Texas.",
-      "historicalOrigin": "Seit über 5.000 Jahren kultiviert. Von den Römern in Festen und Parfums verwendet, wurde die Rose 1986 durch eine von Präsident Ronald Reagan unterzeichnete Proklamation zum offiziellen nationalen Blumensymbol der USA erklärt. Ihre symbolische Kraft erstreckt sich über die griechische Mythologie (verbunden mit Aphrodite), das Christentum (die Blume der Jungfrau Maria) und die Heraldik (die englischen Rosenkriege).",
-      "nationalStatus": "Offizielles nationales Blumensymbol der USA seit 1986 (Public Law 99-449).",
-      "traditionalUses": "Parfümierung und ätherische Öle (Rosen-Otto, Rosen-Absolue); kulinarische Verwendungen (Rosenwasser, Hagebuttentee, Marmeladen); Ayurveda und westliche Kräutermedizin (Hagebutten sind reich an Vitamin C); Ziergartenbau und Blumenindustrie; und dekorativer Einsatz in Religion und Zeremonien.",
-      "conservationStatus": "Sorten: Nicht gefährdet (NE). Einheimische Wildarten: In den USA gelten mehrere heimische Rosa-Arten auf bundesstaatlicher oder staatlicher Ebene als Arten von besonderem Interesse.",
-      "mainThreats": "Die Rosettenkrankheit (RRD) - ein verheerendes, von Milben übertragenes Virus; klimabedingter Trockenstress; Abhängigkeit von Pestiziden im kommerziellen Anbau; und Lebensraumverlust für einheimische Wildrosen.",
-      "pfnoClassification": "Offizielles nationales Blumensymbol",
-      "relevantPollinator": "Apis mellifera (Europäische Honigbiene) und verschiedene einheimische Bombus (Hummeln). Exzellente Nektarquelle. Zieht auch Käfer, Schwebfliegen und Mauerbienen (Osmia) an.",
-      "cultural": "Die Rose ist das offizielle nationale Blumensymbol der USA (1986). Seit über 5.000 Jahren, von der römischen und griechischen Mythologie bis zu den Rosenkriegen und dem Rosengarten des Weißen Hauses, ist sie ein globales Symbol für Liebe, Schönheit, Leidenschaft und Gedenken.",
-      "conservation": "Während kultivierte Rosen weltweit gedeihen, sind wilde einheimische US-Rosen von der Rosettenkrankheit, Lebensraumverlust und dem Klimawandel bedroht. Nahiara-Messung: 23/25 (Vitalität).",
-      "nahiaraSynthesis": "Die Rose ist im Nahiara-Universum (SAN-F-083,003) mit einer Punktzahl von 23/25 integriert – unter den Top 5 weltweit. Als US-Symbol seit 1986 trägt sie durch 5.000 Jahre in verschiedenen Zivilisationen eine tiefe kulturelle Resonanz. In AquaMundi dient sie als fundamentales Basismodell für die westliche Hemisphäre.",
+      "habitat": "Anpassbar an gemäßigte Zonen weltweit – Gärten, Parks, Straßenränder; heimische Arten auf Wiesen, Waldrändern und felsigen Hängen auf der Nordhalbkugel.",
+      "distribution": "Heimisch in Asien, Europa, Nordamerika und Nordafrika. In den USA werden jährlich etwa 1,2 Milliarden Schnittrosen angebaut; Hauptanbau in Kalifornien, Oregon und Texas.",
+      "historicalOrigin": "Rosen werden seit über 5.000 Jahren kultiviert. Die alten Römer verwendeten sie bei Festen und in der Parfümerie. Im Jahr 1986 unterzeichnete Präsident Ronald Reagan ein Gesetz, das Rosa zum offiziellen nationalen Blumenemblem der Vereinigten Staaten erklärte. Die Symbolkraft der Rose erstreckt sich über die griechische Mythologie (Aphrodite heilig), das Christentum (Blume der Jungfrau Maria) und die Heraldik (die Rosenkriege in England).",
+      "nationalStatus": "Offizielles nationales Blumenemblem der Vereinigten Staaten seit 1986 (Public Law 99-449)",
+      "traditionalUses": "Parfümerie und ätherische Öle (Rose Otto, Rosa Damascena); kulinarische Verwendung (Rosenwasser, Hagebuttentee, Marmeladen); Ayurvedische und westliche Kräutermedizin (Hagebutten reich an Vitamin C); Ziergartenbau und Floristik; religiöse und zeremonielle Dekoration.",
+      "conservationStatus": "Kultivierte Sorten: Nicht bewertet (NE). Wildarten: Mehrere einheimische Rosa-Arten, die in den USA als besorgniserregende Arten auf Landes- oder Bundesebene aufgeführt sind.",
+      "mainThreats": "Rose Rosette Disease (RRD) – ein verheerendes, durch Milben übertragenes Virus; klimabedingter Dürrestress; Pestizidabhängigkeit im kommerziellen Anbau; Lebensraumverlust für einheimische Wildrosenarten.",
+      "pfnoClassification": "Offizielles nationales Blumenemblem",
+      "relevantPollinator": "Apis mellifera (Westliche Honigbiene) und einheimische Bombus-Arten (Hummeln) – Rosen sind wichtige Weidepflanzen für Bienen. Wird auch von Käfern, Schwebfliegen und Einzelbienen (Osmia spp.) bestäubt.",
+      "cultural": "Die Rose ist das offizielle nationale Blumenemblem der Vereinigten Staaten (1986). Seit über 5.000 Jahren ist es ein weltweites Symbol für Liebe, Schönheit, Leidenschaft und Erinnerung – vom antiken Rom und der griechischen Mythologie über die heraldischen Rosenkriege bis hin zu den Rosengärten des Weißen Hauses.",
+      "conservation": "Während Kulturrosen auf der ganzen Welt gedeihen, sind heimische Wildrosenarten in den USA durch die Rosettenkrankheit, den Verlust von Lebensräumen und den Klimawandel bedroht. Nahiara-Maß: 23/25 (Living EcoRoot).",
+      "nahiaraSynthesis": "Rosa integriert sich in das Nahiara-Universum mit dem Code SAN-F-083,003, bewertet mit Stufe 23/25 (Living EcoRoot) im Nahiara-Maß – weltweit auf Platz 5. Seit 1986 ist die Rose das offizielle nationale Blumenemblem der Vereinigten Staaten und hat seit 5.000 Jahren kulturelle Resonanz in allen Zivilisationen. Die Hauptbedrohung – die Rose-Rosetten-Krankheit – unterstreicht die Zerbrechlichkeit, die sich im ikonischen Status verbirgt. Die Rose gilt als Hauptreferenzmodell für die westliche Hemisphäre innerhalb des AquaMundi-Blumensystems.",
       "scorfidon": {
         "SCF-080": {
           "threat": "Rosettenkrankheit",
@@ -823,36 +823,36 @@
       "name": "Spanien",
       "flowerName": "Nelke",
       "botanicalFamily": "Nelkengewächse (Caryophyllaceae)",
-      "commonNames": "Nelke, Gartennelke",
-      "botanicalInfo": "Eine mehrjährige Blütenpflanze, die für ihre gefransten Blütenblätter und ihren süßen, würzigen Duft bekannt ist. Gedeiht hauptsächlich in Spaniens mediterranem Klima.",
-      "flowerDescription": "Die Nelke ist die Nationalblume Spaniens und symbolisiert Leidenschaft, Liebe und den lebendigen Geist der Spanier.",
-      "culturalSignificance": "Nelken stehen im Zentrum der spanischen Kultur, oft in Festen und Stierkämpfen verwendet. Sie repräsentieren tief verwurzelte Traditionen und die künstlerische Seele Spaniens.",
-      "historicalOrigin": "Verwendet im antiken Griechenland und Rom für Kränze (Dianthus bedeutet 'Blume der Götter'). In Spanien ist die rote Nelke eng mit Folklore, Flamenco und religiösen Festen verbunden, wo sie Leidenschaft und Emotionen hervorhebt.",
-      "nationalStatus": "Weitgehend als Spaniens Nationalblume angesehen, tief verankert in der Volkskultur, wenn auch oft ohne absoluten, offiziellen politischen Erlass.",
-      "traditionalUses": "Hauptsächlich dekorativ auf spanischen Festen (insbesondere Karwoche und Flamenco); Handelsschnittblumenindustrie; in der traditionellen Medizin als Tee zur Stresslinderung und gegen Entzündungen.",
-      "habitat": "Mediterrane Gärten, Zierfelder und Kalksteinhänge. Heimisch im Mittelmeerraum von Südeuropa bis Westasien.",
-      "distribution": "Heimisch im Mittelmeerraum. Weltweit als eine der beliebtesten Schnittblumen angebaut, wobei Spanien zu den führenden europäischen Produzenten gehört.",
+      "commonNames": "Nelke, Nelkenrosa, Clavel",
+      "botanicalInfo": "Eine mehrjährige Blütenpflanze, die für ihre gesäumten Blütenblätter und ihren süßen, würzigen Duft bekannt ist. Sie gedeiht im mediterranen Klima Spaniens.",
+      "flowerDescription": "Die Nelke ist Spaniens Nationalblume und symbolisiert Leidenschaft, Liebe und den lebendigen Geist des spanischen Volkes.",
+      "culturalSignificance": "Nelken sind ein zentraler Bestandteil der spanischen Kultur und werden oft bei Festen und Stierkämpfen getragen. Sie repräsentieren die tief verwurzelten Traditionen und die künstlerische Seele Spaniens.",
+      "historicalOrigin": "Die Nelke (Dianthus, was „Blume der Götter“ bedeutet) wurde von den alten Griechen und Römern für Girlanden kultiviert. In Spanien wurde die rote Nelke (Clavel) eng mit Folklore, Flamenco-Tänzen und religiösen Festen in Verbindung gebracht. Es steht für Leidenschaft und Zuneigung in der spanischen Kultur.",
+      "nationalStatus": "Wird weithin als die Nationalblume Spaniens angesehen, obwohl sie eher in der Populärkultur als in einem offiziellen Dekret verwurzelt ist.",
+      "traditionalUses": "Dekorative Verwendung bei spanischen Festen, insbesondere während der Semana Santa und Flamenco-Aufführungen; kommerzielle Schnittblumenindustrie; Die traditionelle Medizin verwendet Tees zur Linderung von Stress und Entzündungen.",
+      "habitat": "Mediterrane Gärten, Zierfelder und felsige Kalksteinhänge; heimisch im Mittelmeerraum von Südeuropa bis Westasien.",
+      "distribution": "Heimisch im Mittelmeerraum. Wird weltweit als eine der beliebtesten Schnittblumen kultiviert. Spanien ist ein bedeutender europäischer Produzent.",
       "morphology": {
-        "color": "Klassisches Rot und Rosa; in Kultursorten oft zweifarbig oder gesprenkelt.",
-        "shape": "Gefranste oder gezackte Blütenränder zu einer vollen, ruffeligen Blüte geformt.",
-        "size": "Durchmesser der Blüte ca. 3 bis 5 cm; die Stängel wachsen 40 bis 80 cm hoch.",
-        "lifeCycle": "Mehrjährig krautig; gedeiht am besten in einem warmen, mediterranen Klima."
+        "color": "Klassische Rot- und Rosatöne, in kultivierten Formen oft zweifarbig oder gesprenkelt",
+        "shape": "Gefranste oder tief gezahnte Blütenblätter, die eine dichte, gekräuselte Blüte bilden",
+        "size": "Blüten mit einem Durchmesser von 3–5 cm; Stängel werden 40–80 cm hoch",
+        "lifeCycle": "Krautige Staude, die in warmen mediterranen Klimazonen üppig blüht"
       },
-      "conservationStatus": "Kultursorten: Nicht gefährdet (LC). Wilde Sorten leiden gebietsweise unter Habitatrückgang.",
-      "mainThreats": "Intensive Landwirtschaft verbraucht lokale Wasserreserven; das Mittelmeerklima leidet zunehmend unter Dürreperioden durch den Klimawandel.",
-      "pfnoClassification": "Nationales Kulturelles Symbol",
-      "relevantPollinator": "Lepidoptera (Schmetterlinge und Motten), speziell durch die tiefen Röhren der Blüte an langrüsselige Insekten angepasst.",
-      "nahiaraSynthesis": "Mit einer Wertung von 19/25 im Nahiara-Universum integriert. Die spanische Nelke repräsentiert in AquaMundi eine lebendige Ausdrucksform der kulturellen Leidenschaft, verbunden mit landwirtschaftlicher Anpassungsfähigkeit an trockenes Klima.",
+      "conservationStatus": "Least Concern (LC) für angebaute Sorten; Einige wildlebende Dianthus-Arten sind lokalen Lebensraumproblemen ausgesetzt.",
+      "mainThreats": "Intensive landwirtschaftliche Praktiken in der kommerziellen Landwirtschaft führen zur Erschöpfung des örtlichen Grundwasserspiegels; Durch den Klimawandel verursachte Dürren im Mittelmeerraum.",
+      "pfnoClassification": "Nationales Kultursymbol",
+      "relevantPollinator": "Lepidoptera (Schmetterlinge und Motten) – die tiefen röhrenförmigen Blüten sind auf langzüngige Bestäuber spezialisiert.",
+      "nahiaraSynthesis": "Dianthus caryophyllus integriert sich in das Nahiara-Universum, bewertet mit 19/25 (stabil) im Nahiara-Maß. Die spanische Nelke ist ein lebendiger Ausdruck menschlicher Emotionen bei AquaMundi und repräsentiert die Schnittstelle zwischen kultureller Leidenschaft und landwirtschaftlicher Widerstandsfähigkeit in trockenen mediterranen Klimazonen.",
       "scorfidon": {
         "SCF-030": {
-          "threat": "Wasserknappheit im Mittelmeerraum",
-          "description": "Zunehmende Dürren bedrohen traditionelle Anbausysteme ohne künstliche Bewässerung.",
-          "guardian": "Wassersparen"
+          "threat": "Wasserknappheit",
+          "description": "Zunehmende Dürren im Mittelmeerraum bedrohen traditionelle unbewässerte Anbaumethoden.",
+          "guardian": "Wasserschutz"
         },
         "SCF-031": {
-          "threat": "Monokulturaler Anbau",
-          "description": "Industrielle Schnittblumenproduktion gefährdet die Erhaltung der genetischen Vielfalt.",
-          "guardian": "Genetische Artenvielfalt"
+          "threat": "Monokultur-Landwirtschaft",
+          "description": "Die industrielle Schnittblumenproduktion schränkt die genetische Vielfalt ein.",
+          "guardian": "Pflanzenvielfalt"
         }
       },
       "cultural": "Die Nelke symbolisiert wahre Liebe, Leidenschaft und Widerstandsfähigkeit. Seit dem 16. Jahrhundert ist es mit dem spanischen Königshaus verbunden und ist heute untrennbar mit Flamenco, Volksfesten und mediterraner Identität verbunden."
@@ -861,36 +861,36 @@
       "name": "Indien",
       "flowerName": "Indischer Lotos",
       "botanicalFamily": "Lotosgewächse (Nelumbonaceae)",
-      "commonNames": "Lotos, Asiatische Seerose, Kamal (कमल), Padma (पद्म)",
-      "botanicalInfo": "Eine mehrjährige, im Wasser lebende Rhizompflanze mit riesigen Blüten. Bekannt für ihre erstaunlichen wasserabweisenden Eigenschaften ('Lotos-Effekt') und die Fähigkeit der Samen, Jahrhunderte lang überlebensfähig zu bleiben.",
-      "flowerDescription": "Seit 1950 Nationalblume Indiens. Sie symbolisiert Reinheit, Erleuchtung und Wiedergeburt. Ihre Eigenschaft, makellos aus schlammigem Wasser emporzusteigen, steht metaphorisch für geistiges Wachstum.",
-      "culturalSignificance": "Zentral in der hinduistischen und buddhistischen Ikonographie. Der Lotos ist mit Göttern wie Vishnu, Brahma und Lakshmi assoziiert; Buddha wird traditionell auf einem Lotos thronend dargestellt.",
-      "historicalOrigin": "Seit vedischen Zeiten (1500 v. Chr.) verehrt. Sie findet sich in Texten wie dem Rigveda und wurde später durch Handelsrouten als architektonisches Muster verbreitet, auch bei den Mogulkaisern, z. B. im Taj Mahal.",
-      "nationalStatus": "Offizielle Nationalblume Indiens, parallel zur Verabschiedung der indischen Verfassung 1950.",
-      "traditionalUses": "Religiöse Zeremonien und Dekorationen; eine wichtige Rolle in der Ayurveda-Medizin. Die ganze Pflanze (Wurzeln, Samen, Blüten) ist zudem ein fester Bestandteil vieler asiatischer Küchen.",
-      "habitat": "Flache, langsame Süßgewässer in tropischen bis ozeanischen Gebieten (Teiche, Sümpfe, Tempelbecken).",
-      "distribution": "Heimisch auf dem indischen Subkontinent, Südostasien und Nordaustralien; in weiten Teilen Asiens kultiviert und bis in den Nahen Osten sowie Amerika verbreitet.",
+      "commonNames": "Heiliger Lotus, Indischer Lotus, Indische Bohne, Kamal (कमल), Padma (पद्म), Tāmarai (தாமரை)",
+      "botanicalInfo": "Eine mehrjährige, rhizomartige Wasserpflanze mit großen, duftenden rosa oder weißen Blüten, die einen Durchmesser von 30 cm erreichen können. Der Lotus verfügt aufgrund seiner superhydrophoben Blattoberfläche über einen bemerkenswerten Selbstreinigungsmechanismus (den „Lotuseffekt“). Seine Samen können über Jahrhunderte hinweg lebensfähig bleiben – ein 1.300 Jahre alter Samen keimte 1994 erfolgreich.",
+      "flowerDescription": "Der Heilige Lotus ist Indiens Nationalblume und wurde 1950 offiziell eingeführt. Er symbolisiert Reinheit, Erleuchtung und Wiedergeburt – er erhebt sich aus schlammigen Gewässern und blüht prächtig, was den Weg von der Dunkelheit zum Licht darstellt. Seine Präsenz in der indischen Zivilisation erstreckt sich über 5.000 Jahre.",
+      "culturalSignificance": "Der im Hinduismus und Buddhismus heilige Lotus ist der Sitz der Gottheiten Lakshmi, Saraswati und Brahma. In der buddhistischen Ikonographie wird der Buddha oft auf einem Lotusthron sitzend dargestellt. Die Blume steht für göttliche Schönheit, Reinheit und spirituelles Erwachen. Es erscheint im Rigveda, der ältesten hinduistischen Schrift, und ist in Kunst, Architektur und Philosophie in ganz Süd- und Südostasien verankert.",
+      "historicalOrigin": "Der Lotus wird auf dem indischen Subkontinent seit der vedischen Zeit (1500 v. Chr.) verehrt. In alten Texten wie dem Rigveda, der Bhagavad Gita und dem Lotus-Sutra wird es als Symbol der Schöpfung und kosmischen Ordnung bezeichnet. Auf den ägyptisch-indischen Handelsrouten verband der Lotus zwei der ältesten Zivilisationen der Welt. Die Mogulkaiser integrierten Lotusmotive in architektonische Meisterwerke, darunter das Taj Mahal.",
+      "nationalStatus": "Offizielle Nationalblume Indiens seit 1950, angenommen zur Zeit der Verfassung",
+      "traditionalUses": "Religiöse Opfergaben und Tempeldekoration; Ayurveda-Medizin (Samen, Rhizome, Blütenblätter für Verdauungs- und Herzheilmittel); Küche (Lotuswurzel/Kamal Kakdi ist ein Grundgemüse; Samen werden geröstet oder in Desserts gegessen); Textilfaser aus Stängeln (Lotusseide); Zieranbau in Tempelbecken und Gärten",
+      "habitat": "Flaches, warmes, stilles oder langsam fließendes Süßwasser – Seen, Teiche, Sümpfe, überflutete Reisfelder und Tempelbecken in tropischen und subtropischen Regionen",
+      "distribution": "Heimisch auf dem indischen Subkontinent, Südostasien und Nordaustralien. Weit verbreitet in Ostasien (China, Japan, Korea, Vietnam) angebaut und in Ägypten, Iran und Teilen Amerikas eingeführt",
       "morphology": {
-        "color": "Blüten von leuchtend rosa bis strahlend weiß, mit einer auffälligen gelben Mitte. Blätter sind bläulich-grün.",
-        "shape": "Große, sternförmige Blüte mit mehr als 20 spiralförmigen Blütenblättern um einen einzigartigen zentraoen Samenstand.",
-        "size": "Blüten erreichen bis zu 30 cm Durchmesser; Blätter bis zu 60 cm Breite.",
-        "lifeCycle": "Mehrjährige krautige Wasserpflanze, Blütezeit im Sommer (Juni bis September)."
+        "color": "Rosa bis weiße Blütenblätter mit goldgelbem Blütenblatt; Die Blätter sind blaugrün, pelzig und superhydrophob",
+        "shape": "Große Einzelblüten, aktinomorph, mit 20–30 spiralförmig angeordneten Blütenblättern; markante flache Samenkapsel (Torus)",
+        "size": "Blüten 15–30 cm Durchmesser; Blätter bis 60 cm; Pflanzenhöhe 100–150 cm über Wasser",
+        "lifeCycle": "Mehrjähriges Wasserkraut mit dicken Rhizomen; blüht von Juni bis September auf der Nordhalbkugel"
       },
-      "conservationStatus": "Nicht gefährdet (LC) weltweit, aber lokal stark dezimiert.",
-      "mainThreats": "Umwandlung von Feuchtgebieten in landwirtschaftliche Nutzflächen, Wasserverschmutzung durch Industrieabwässer, und unregulierte Ernte von Rhizomen/Samen, sowie invasive gebietsfremde Fische.",
-      "pfnoClassification": "Offizielle Staatliche Blume",
-      "relevantPollinator": "Käfer und verschiedene Bienenarten (wie die Asiatische Honigbiene). Die Blüte produziert aktiv Wärme (Thermogenese), um Bestäuber anzuziehen.",
-      "nahiaraSynthesis": "Als Nelumbo nucifera in Nahiara erfasst, mit 22/25 Punkten in der Rangliste. Repräsentiert das tief verwurzelte spirituelle Gedächtnis des östlichen Kulturkreises und bildet wegen seiner extremen Überlebensfähigkeit eines der wichtigsten Referenzmodelle.",
+      "conservationStatus": "Least Concern (LC) – Rote Liste der IUCN",
+      "mainThreats": "Entwässerung und Umwandlung von Feuchtgebieten in die Landwirtschaft; Wasserverschmutzung durch industrielle und landwirtschaftliche Abflüsse; Lebensraumverlust aufgrund der Urbanisierung; Überernte von Rhizomen und Samen in einigen Regionen; Konkurrenz invasiver Wasserarten",
+      "pfnoClassification": "Offizielle Nationalblume",
+      "relevantPollinator": "Coleoptera (Käfer) – Der Lotus nutzt thermogene Kantharophilie und erhöht die Temperatur seiner Blüten, um Käferbestäuber anzulocken. Wird auch von Apis cerana (Asiatische Honigbiene) besucht.",
+      "nahiaraSynthesis": "Nelumbo nucifera integriert sich in das Nahiara-Universum mit dem Code SAN-F-161.001, bewertet mit Stufe 22/25 (Living EcoRoot) im Nahiara-Maßstab und belegt weltweit den 7. Platz. Als offizielle Nationalblume Indiens seit 1950 ist der Heilige Lotus eine der kulturell bedeutendsten Pflanzen der Menschheit und wird im Hinduismus, Buddhismus und in der altägyptischen Zivilisation verehrt. Trotz der Bedrohungen durch den Verlust von Feuchtgebieten und den Klimawandel sichern seine tiefen kulturellen Wurzeln, sein rechtlicher Schutz und sein weitverbreiteter Anbau sein Fortbestehen. Der Lotus dient als Master-Referenzmodell für das AquaMundi-Blumensystem.",
       "scorfidon": {
         "SCF-001": {
-          "threat": "Verlust von Feuchtgebieten",
-          "description": "Unkontrollierte städtische Entwicklung, die die traditionellen Wasserökosysteme und Habitate zerstört.",
-          "guardian": "Wiederherstellung von Lebensräumen"
+          "threat": "Klimawandel",
+          "description": "Steigende Temperaturen und veränderte Monsunmuster bedrohen Feuchtgebietsökosysteme, die für Lotuslebensräume wichtig sind.",
+          "guardian": "Natürliches Gleichgewicht"
         },
         "SCF-002": {
-          "threat": "Wasserverschmutzung",
-          "description": "Verunreinigung durch chemische Einträge in natürliche und religiöse Gewässer.",
-          "guardian": "Filterung und Reinheit"
+          "threat": "Abholzung",
+          "description": "Die Rodung bewaldeter Feuchtgebiete stört die miteinander verbundenen Wassersysteme, die die Lotuspopulationen ernähren.",
+          "guardian": "Wiederaufforstung"
         },
         "SCF-003": {
           "threat": "Ausbeutung",
@@ -914,31 +914,31 @@
       "name": "Pakistan",
       "flowerName": "Jasmin",
       "botanicalFamily": "Ölbaumgewächse (Oleaceae)",
-      "commonNames": "Echter Jasmin, Chambeli, Poet's Jasmine",
-      "botanicalInfo": "Eine sehr stark duftende Kletterpflanze mit sternförmigen, meist weißen Blüten. Er gilt weltweit als einer der wichtigsten Rohstoffe für die Parfümherstellung.",
-      "flowerDescription": "Als stolze Nationalblume Pakistans ist der weiße Jasmin ein Inbegriff von Anmut, Reinheit und ein Sinnbild für die friedliche Ausstrahlung des Landes.",
-      "culturalSignificance": "Jasmin ist fest im nationalen Bewusstsein der Pakistaner verankert. Er findet weitreichend Anwendung bei Feierlichkeiten, religiösen Ritualen und traditionellen Hochzeiten, und hat große poetische Bedeutung in Urdu.",
-      "historicalOrigin": "Er breitete sich bereits in der Antike entlang der Seidenstraße aus dem zentral- und südasiatischen Raum aus. Später kultivierten vor allem mogolische Kaiser ihn intensiv in royalen Palastgärten wegen des außerordentlichen Dufts.",
+      "commonNames": "Gewöhnlicher Jasmin, Dichterjasmin, Chambeli",
+      "botanicalInfo": "Eine duftende Blütenpflanze mit kleinen, weißen, sternförmigen Blüten. Jasmin ist für seinen süßen, berauschenden Duft bekannt und wird in Pakistans Gärten und Parks häufig angebaut.",
+      "flowerDescription": "Der Jasmin ist Pakistans Nationalblume und symbolisiert Reinheit, Anmut und Schönheit. Es repräsentiert das reiche kulturelle Erbe und den natürlichen Duft des Landes.",
+      "culturalSignificance": "Jasmin nimmt in der pakistanischen Kultur einen besonderen Platz ein und wird oft bei religiösen Zeremonien und traditionellen Festen verwendet. Es symbolisiert Liebe, Schönheit und spirituelle Reinheit.",
+      "historicalOrigin": "Jasmin wurde über alte Handelsrouten der Seidenstraße nach Südasien gebracht. Im indischen Mogulreich schmückte es kaiserliche Gärten und wurde bei der Herstellung von Attar (ätherischem Öl) verwendet. In Pakistan erscheint „Chambeli“ in der klassischen Urdu-Dichtung von Mirza Ghalib und Allama Iqbal und symbolisiert spirituelle Sehnsucht.",
       "nationalStatus": "Offizielle Nationalblume Pakistans.",
-      "traditionalUses": "Blumengirlanden und Raumdekoration; Gewinnung von hochwertigem Jasmin-Absolue für Düfte und Kosmetikprodukte; sowie als traditionelles Mittel gegen Stress und Schmerzen in Form von Tee und Salben.",
-      "habitat": "Offenes Grasland, Waldränder und Gärten; gedeiht exzellent an Rankhilfen oder in Sträuchern des südasiatischen Hügellands in mittleren bis höheren Höhenlagen.",
-      "distribution": "Bevorzugt weite Teile Zentralasiens, von Nordpakistan und Nordindien über das Himalaya-Massiv bis tief nach China; heute weltweit als Zierpflanze in warm-gemäßigten Regionen beliebt.",
+      "traditionalUses": "Girlanden für Hochzeiten und religiöse Zeremonien; Herstellung ätherischer Öle; Haarschmuck für Frauen (Gajra); Aufbrühen von Jasmintee; Ayurvedische und Unani-Medizin.",
+      "habitat": "Gärten, Parks, Hecken und Kulturflächen in ganz Pakistan und Südasien; heimisch im Himalaya, im Kaukasus und Westchina in Höhenlagen von 1.500–4.000 m.",
+      "distribution": "Heimisch im Himalaya und angrenzenden Regionen; eingebürgert in Südasien, im Mittelmeerraum und Teilen Amerikas. Pakistan ist ein bedeutender Produzent von ätherischem Jasminöl.",
       "morphology": {
-        "color": "Matiertes, klares Weiß, das nachts stark leuchtet.",
-        "shape": "Zarte, fünfblättrige Sterne, die sich röhrenförmig zur Mitte hin verengen.",
-        "size": "Kletterpflanze, deren Triebe bis zu 10 Meter empor ranken können; Blüten um die 2-3 cm.",
-        "lifeCycle": "Mehrjährige, sommergrüne Kletter- oder Kriechpflanze."
+        "color": "Reinweiße, sternförmige Blüten, bekannt für ihren intensiven Abendduft",
+        "shape": "Die röhrenförmige Basis öffnet sich in fünf (oder mehr) ausgebreitete Blütenblätter",
+        "size": "Blüten 2-3 cm; Der ausladende Kletterstrauch wird bis zu 10 m hoch",
+        "lifeCycle": "Mehrjähriger, sommergrüner Kletterstrauch, der im Sommer stark blüht"
       },
-      "conservationStatus": "Nicht gefährdet.",
-      "mainThreats": "Frühe und allzu radikale Ernte für die parfümverarbeitende Industrie, urbane Überwucherung sowie zunehmender Klimawandel in Südasien.",
-      "pfnoClassification": "Kulturelles und Repräsentatives Wahrzeichen",
-      "relevantPollinator": "Nachtaktive Falter, darunter Schwärmer (Sphingidae), die den Duft wahrnehmen, wenn er abends am intensivsten ist.",
-      "nahiaraSynthesis": "Mit soliden 20/25 in Nahiara verzeichnet. Die Fähigkeit des Jasmin, sich auch auf widrigem Terrain an Hänge zu klammern und gleichzeitig den betörendsten Duft abzusondern, repräsentiert eine sanfte Resilienz.",
+      "conservationStatus": "Least Concern (LC) – Rote Liste der IUCN. Die Wildpopulationen in den Ausläufern des Himalaya sind stabil.",
+      "mainThreats": "Lebensraumverlust in den Ausläufern durch landwirtschaftliche Ausweitung; Klimawandel verändert den Zeitpunkt der Blüte; Übersammlung für die ätherische Ölindustrie.",
+      "pfnoClassification": "Offizielle Nationalblume",
+      "relevantPollinator": "Sphingidae (Sphinxmotten) – werden hauptsächlich nachts von langzüngigen Schwärmern bestäubt, die von ihrem nächtlichen Duft angezogen werden.",
+      "nahiaraSynthesis": "Jasminum officinale integriert sich in das Nahiara-Universum, bewertet mit 20/25 (stabil) im Nahiara-Maß. Als offizielle Nationalblume Pakistans hat Jasmin eine außerordentliche kulturelle Bedeutung in der Urdu-Dichtung und der Sufi-Tradition. Ihr nächtlicher Duft macht sie zu einer der lyrischsten Blumen im AquaMundi-System.",
       "scorfidon": {
         "SCF-060": {
-          "threat": "Urbaner Temperaturanstieg",
-          "description": "Die sogenannten unnatürlichen Hitzeinseln in Städten stören den empfindlichen nächtlichen Rhythmus der Duftabgabe.",
-          "guardian": "Wächter des Mikroklimas"
+          "threat": "Städtische Wärmeinseln",
+          "description": "Steigende Temperaturen in dicht besiedelten Städten beeinträchtigen die nächtliche Duftabgabe.",
+          "guardian": "Kühlende städtische Vordächer"
         },
         "SCF-061": {
           "threat": "Überernte",
@@ -952,21 +952,21 @@
       "name": "Peru",
       "flowerName": "Cantuta",
       "morphology": {
-        "color": "Starke, intensive Rote, Rosa- und Gelbtöne.",
-        "shape": "Röhrenförmige oder glockenförmige hängende große Blüten.",
-        "size": "Ein kräftiger Strauch, der bis zu 3 Meter Höhe erreicht.",
-        "lifeCycle": "Mehrjährig, robust und holzig."
+        "color": "Lebendige Kombinationen aus Rot, Rosa, Gelb und Weiß",
+        "shape": "Hängende röhrenförmige Blüten",
+        "size": "Immergrüner Strauch oder kleiner Baum, 1–3 m hoch",
+        "lifeCycle": "Kleine, eiförmige, leicht behaarte Blätter und gebogene Zweige"
       },
-      "habitat": "Extreme Höhen, häufig kriechend an Felswänden der Anden in bis zu 3800 Metern.",
-      "distribution": "Fast ausschließlich auf die peruanischen und bolivianischen Anden beschränkt.",
-      "historicalOrigin": "Eine heilige Pflanze seit der Zeit der Inka, gewidmet der Sonne.",
-      "nationalStatus": "Der offizielle Nationalblüten-Stolz von Peru (und auch Bolivien).",
-      "traditionalUses": "Wurde für das Waschen und Färben von wertvollen Stoffen sowie für den Inkakönig als alleiniger Schmuck verwendet.",
-      "conservationStatus": "Nicht gefährdet.",
-      "mainThreats": "Verlust von einheimischen Bergwäldern in den Anden aufgrund von massiver menschlicher Überausbeutung.",
-      "pfnoClassification": "Nationale Wahrzeichen",
-      "relevantPollinator": "Hochspezialisierte Anden-Kolibris wie Oreotrochilus melanogaster.",
-      "nahiaraSynthesis": "Werte bei 21/25, wegen der puren Überlebenskraft der Anden-Geschichte in einer harschen Umwelt und wird als eines der stabilsten Kulturdokumente gelistet.",
+      "habitat": "Hochgelegene Anden-Yungas und Nebelwaldränder zwischen 2.000 und 3.500 m über dem Meeresspiegel; wächst an felsigen Hängen, Schluchten und Waldrändern in Peru, Bolivien und Nordchile.",
+      "distribution": "Endemisch in den Anden Südamerikas – vor allem in Peru und Bolivien. Eine heilige Pflanze des Inka-Reiches, die heute in beiden Ländern als nationales Symbol gesetzlich geschützt ist.",
+      "historicalOrigin": "Auf Quechua als „Qantu“ bekannt, war die Cantuta die heiligste Blume des Inka-Reiches. Sie wurde ausschließlich bei Zeremonien zu Ehren von Inti (dem Sonnengott) verwendet und vom Inka-Königshaus getragen. Seine dreifarbigen Blüten (rot, gelb, weiß) spiegeln die Wiphala-Flagge der Anden wider. Es erscheint in alten Tiwanaku-Textilien und Keramiken aus der Zeit zwischen 600 und 1000 n. Chr. Im 19. Jahrhundert übernahmen peruanische Unabhängigkeitshelden die Cantuta als Symbol der Freiheit und der Identität der Anden und festigten ihren Platz als Nationalblume.",
+      "nationalStatus": "Offizielle Nationalblume Perus und Co-Nationalblume Boliviens.",
+      "traditionalUses": "Inka-Ritualopfer für Inti; Hochzeits- und Festgirlanden in Andengemeinden; Färben von Textilien mit Blütenblattpigmenten; traditionelle Andenmedizin gegen Fieber und Entzündungen; Zieranbau in Andenhochlandgärten.",
+      "conservationStatus": "Least Concern (LC) – Rote Liste der IUCN. Allerdings sind einige Hochlandpopulationen durch den Verlust ihres Lebensraums unter Druck geraten.",
+      "mainThreats": "Abholzung von Hochlandwäldern für die Landwirtschaft; Überweidung durch Vieh in Nebelwaldgebieten; Klimawandel verursacht Aufwärtswanderung der Frostgrenzen; illegale Sammlung von Exemplaren für den internationalen Zierpflanzenhandel.",
+      "pfnoClassification": "Offizielle Nationalblume",
+      "relevantPollinator": "Oreotrochilus melanogaster (Schwarzbrüstiger Bergsternkolibri) – ein spezieller Höhenbestäuber, der perfekt an die röhrenförmigen Blüten der Cantuta angepasst ist. Wird auch von Colibri coruscans (funkelnder Veilchenohrkolibri) besucht.",
+      "nahiaraSynthesis": "Cantua buxifolia integriert sich in das Nahiara-Universum, bewertet mit 21/25 (stabil) im Nahiara-Maß. Die Cantuta, die heilige Inka-Blume der Sonne, trägt 3.000 Jahre spirituelles Erbe der Anden in sich und stellt eine der spezialisiertesten ökologischen Beziehungen in AquaMundi dar – eine enge Verbindung mit Kolibris in großen Höhen. Die Cantuta steht als Anden-Seelenreferenz innerhalb des AquaMundi-Blumensystems.",
       "scorfidon": {
         "SCF-120": {
           "threat": "Abholzung der Andenwälder",
@@ -981,21 +981,21 @@
       "name": "Tansania",
       "flowerName": "Gewürznelke",
       "morphology": {
-        "color": "Starkes Karminrot im Reifestadium, hart, ledrig.",
-        "shape": "Geschlossene Blütenknospe in Nagelform.",
-        "size": "Der Baum kann beachtliche 8 bis 15 Meter erreichten.",
-        "lifeCycle": "Immergrüner Baum mit langer Überlebensspanne."
+        "color": "Purpurrote Blütenblätter, die eine cremefarbene Mitte umschließen",
+        "shape": "Kleine, aromatische Blütenknospen",
+        "size": "Immergrüner Baum, 8–15 m hoch",
+        "lifeCycle": "Glänzende, elliptische Blätter und charakteristischer Nelkenduft"
       },
-      "habitat": "Feucht-tropische Bereiche, primär entlang mariner Küstenwinde.",
-      "distribution": "Tansania (Sanzibar) zählt zu den allergrößten Anbaugebieten dieses ostafrikanischen Prunks.",
-      "historicalOrigin": "Eines der wertvollsten Gewürze, das die historischen Gewürzrouten über die Weltmeere prägte.",
-      "nationalStatus": "National blühendes Symbol von Tansania.",
-      "traditionalUses": "Hochgeschätzt auf dem Gewürzmarkt, aber auch stark in der Schmerzbekämpfung im dentalen Medizinbereich zur Anwendung gekommen.",
-      "conservationStatus": "Bisher nicht kritisch beurteilt (NE).",
-      "mainThreats": "Sogenannte \"Sudden-Death-Disease\" der Bäume und massiver Pilzbefall.",
-      "pfnoClassification": "Offizielles Gewürz & Blume",
-      "relevantPollinator": "Spezialisierte tropische afrikanische Bienen.",
-      "nahiaraSynthesis": "Score von 19/25, verankert die wirtschaftliche und landwirtschaftliche Bedeutung von Aroma in AquaMundi.",
+      "habitat": "Tropische, feuchte Küstengebiete mit reichhaltigem Vulkanboden, warmen Temperaturen und hohen Niederschlägen; heimisch auf den Maluku-Inseln (Indonesien); Wird hauptsächlich auf Sansibar, Pemba und dem tansanischen Festland angebaut.",
+      "distribution": "Tansania (hauptsächlich Sansibar und Pemba) produziert etwa 75 % der weltweiten Nelkenproduktion. Weitere Produzenten sind Indonesien, Madagaskar und Sri Lanka.",
+      "historicalOrigin": "Gewürznelken gehörten zu den wertvollsten Gewürzen der Antike – arabische Händler brachten sie ab dem 4. Jahrhundert n. Chr. nach Europa und in den Nahen Osten. Die Portugiesen, Niederländer und schließlich die Briten führten im 16.–19. Jahrhundert Kriege um Sansibars Nelkenmonopol. Sultan Said von Oman führte 1818 den Nelkenanbau auf Sansibar ein und veränderte damit die Wirtschaft der Insel.",
+      "nationalStatus": "Nationales Blumenemblem Tansanias und das prägende Symbol des Gewürzinsel-Erbes Sansibars.",
+      "traditionalUses": "Kulinarische Gewürze (Biryani, Pilau, Eintöpfe); ätherisches Eugenolöl, das in der Zahnheilkunde als natürliches Anästhetikum verwendet wird; traditionelle Swahili-Medizin gegen Zahnschmerzen, Verdauung und Atemwegserkrankungen; Sansibar-Nelkenöl ist ein wichtiger Bestandteil der Parfümerie und des Weihrauchs in Ostafrika.",
+      "conservationStatus": "Von der IUCN nicht als Kulturart bewertet (NE). Wildpopulationen auf den Maluku-Inseln geben Anlass zur Erhaltung der Natur.",
+      "mainThreats": "Anfälligkeit von Monokulturen gegenüber Schädlingen und Krankheiten (Nelkensterbenkrankheit); klimabedingte Niederschlagsveränderungen, die sich auf Sansibars saisonale Muster auswirken; alternde Nelkenbaumpopulationen auf der Insel Pemba; globale Volatilität der Gewürzpreise.",
+      "pfnoClassification": "Kulturelles und wirtschaftliches nationales Symbol",
+      "relevantPollinator": "Apis mellifera (Honigbiene) und Trigona spp. (Stachellose Bienen) – Nelkenblüten produzieren reichlich Nektar, bevor die Knospen geerntet werden. Auf Sansibar sind verwaltete Apis mellifera-Kolonien sowohl für die Nelkenbestäubung als auch für die Honigproduktion unerlässlich.",
+      "nahiaraSynthesis": "Syzygium aromaticum integriert sich in das Nahiara-Universum, bewertet mit 19/25 (stabil) im Nahiara-Maß. Als das Gewürz, das die globalen Handelsrouten und die Kolonialgeschichte prägte, stellt die Gewürznelke von Sansibar eine der wirtschaftlich und historisch einflussreichsten Pflanzen in AquaMundi dar. Die Gewürznelke gilt innerhalb von AquaMundi als Referenz zum Wirtschaftserbe des afrikanischen Kontinents.",
       "scorfidon": {
         "SCF-130": {
           "threat": "Erreger der Krise",
@@ -1010,21 +1010,21 @@
       "name": "Nicaragua",
       "flowerName": "Sacuanjoche",
       "morphology": {
-        "color": "Weiße Petalen umrahmen ein strahlend leuchtendes zitronengelbes Inneres.",
-        "shape": "Makellos geformte Sternblätter in spiraliger Anordnung, dick und wachsartig.",
-        "size": "Blüten von bis zu 10 cm, auf einem breiten Baum von bis zu 8 Meter Höhe.",
-        "lifeCycle": "Wirft während der extremen Trockenzeit der Tropen alle Blätter ab."
+        "color": "Weiß, Rosa, Gelb oder Rot mit einer kontrastierenden warmen gelben Mitte",
+        "shape": "Duftende, wachsartige, windradförmige Blüten",
+        "size": "Blüten 6–10 cm Durchmesser; Baum 5–8 m hoch",
+        "lifeCycle": "Laubbaum mit dicken, saftigen Zweigen"
       },
-      "habitat": "Sonnenexponierten Vulkanhänge sowie pazifische Flachländer.",
-      "distribution": "Weitverbreitet als ikonische Zierde durch Zentralamerika.",
-      "historicalOrigin": "Schon von den indigenen Völkern in vor-kolumbianischer Kultur sehr geschätzt.",
-      "nationalStatus": "Offiziell 1971 als Nationalblume Nicaraguas von der Verfassung geehrt.",
-      "traditionalUses": "Medizin-Rinden, aromatische Zwecke und Tempelschmuck-Geschenke.",
-      "conservationStatus": "Nicht gefährdet.",
-      "mainThreats": "Plagender Rost-Pilz auf den großen Blättern treibt sie oft zum kompletten Blattverlust.",
-      "pfnoClassification": "Wahrzeichen",
-      "relevantPollinator": "Sphinx-Motten, angetrieben vom tiefen Aroma der Nächte, wenngleich er meist auf reinen \"Betrug\" basiert und eigentlich nie süßen Nektar enthält.",
-      "nahiaraSynthesis": "Solide 20er Wertung, festigt die Verbindung aus vulkanischer Kraft und der Subtilität von Duft.",
+      "habitat": "Tropische und subtropische Trockenwälder, Gartenränder und Küstengebiete in ganz Mittelamerika und der Karibik; gedeiht auf gut durchlässigen Böden mit voller Sonne und saisonaler Trockenheit.",
+      "distribution": "Heimisch in Mexiko, Mittelamerika und der Karibik; Im gesamten tropischen Asien, auf den pazifischen Inseln und in Ostafrika weit verbreitet eingebürgert.",
+      "historicalOrigin": "Das Nahuatl-Wort „sacuanjoche“ stammt aus der Zeit vor der spanischen Kolonialisierung. Präkolumbianische mesoamerikanische Völker verwendeten Plumeria in rituellen Opfergaben an Regen- und Fruchtbarkeitsgottheiten. In Nicaragua wurde der Sacuanjoche 1971 offiziell zur Nationalblume erklärt. Er ist nach wie vor tief in der nicaraguanischen Volkspoesie verwurzelt, darunter auch im Werk von Rubén Darío, dem Begründer des Modernismo, der seinen Duft zelebrierte.",
+      "nationalStatus": "Offizielle Nationalblume Nicaraguas seit 1971.",
+      "traditionalUses": "Religiöse Opfergaben und Altarschmuck (Tag der Toten, Karwoche); Parfümerie – Plumeria Absolue wird in tropischen Düften verwendet; Girlanden für Begrüßungszeremonien und Hochzeiten; traditionelle Medizin für Hauterkrankungen, Wundheilung und Fiebersenkung.",
+      "conservationStatus": "Least Concern (LC) – Rote Liste der IUCN. Weltweit weit verbreitet kultiviert und eingebürgert.",
+      "mainThreats": "Plumeria-Rost, verursacht durch den Pilz Coleosporium plumeriae – ein invasiver Krankheitserreger, der seit 2001 weltweit Zier-Plumeria-Populationen vernichtet hat; der Klimawandel verstärkt die Dürre; Landrodung für die Viehzucht.",
+      "pfnoClassification": "Offizielle Nationalblume",
+      "relevantPollinator": "Sphinxmotten (Manduca sexta und Cocytius antaeus) – die Duft-Belohnungs-Mimikry: Sacuanjoche produziert reichlich Duft, aber keinen Nektar, was den Schwärmer täuscht.",
+      "nahiaraSynthesis": "Plumeria rubra integriert sich in das Nahiara-Universum, bewertet mit 20/25 (stabil) im Nahiara-Maß. Der Sacuanjoche von Nicaragua ist ökologisch faszinierend – seine Strategie der Bestäubung durch Täuschung (keinen Nektar produzieren und gleichzeitig nektartragende Blüten nachahmen, um Schwärmer zu täuschen) macht ihn zu einem Meister der floralen Illusion. Kulturell verbindet es das Heilige mit dem Begräbnis und repräsentiert den Lebenszyklus im Herzen des Nahiara-Universums.",
       "scorfidon": {
         "SCF-140": {
           "threat": "Pilzlicher Verfall",
@@ -1039,26 +1039,26 @@
       "name": "Jamaika",
       "flowerName": "Pockholz",
       "botanicalFamily": "Jochblattgewächse (Zygophyllaceae)",
-      "commonNames": "Lebensbaum, Pockholz, Eisenholz",
-      "botanicalInfo": "Ein extrem dichtes, schweres und harzreiches Nutzholz, gekrönt mit malerischen blauen Blüten, das im rauen Küstenklima bestens wächst.",
-      "flowerDescription": "Ein Symbol unerschütterlicher Kraft, gekrönt mit königlicher Blütenzier. Das absolute Identifikationsmerkmal der Nation.",
-      "culturalSignificance": "Jamaikaner spiegeln den Stolz und die extrem schwer beugsame eigene Natur über dieses mächtige Gehölz wider.",
-      "historicalOrigin": "In der alten Hemisphäre für angeblich wundertätige Eigenschaften medizinisch verehrt; zudem ein elementares Holz im klassischen Schiffsbau der frühen Karibik.",
-      "nationalStatus": "Offizielle Nationalblume des Landes Jamaika.",
-      "traditionalUses": "Nutzholz für Bowlingkugeln, Achslager in U-Booten (!), Schiffbau sowie die stark arzneiliche Extraktion.",
-      "habitat": "Stark kalkhaltige Gebiete, Salz und Trockenheit vor der direkten Meeresküste erregen ihn nicht.",
-      "distribution": "Weit verstreut auf karibischen Inseln, aber stark von massiven Exportkampagnen abgebaut.",
+      "commonNames": "Lignum Vitae, Baum des Lebens, Guaiacum",
+      "botanicalInfo": "Ein langsam wachsender immergrüner Baum, der Büschel sternförmiger blauvioletter Blüten hervorbringt. Daraus entsteht eines der dichtesten und härtesten Hölzer der Welt, und sein Harz (Guiak) wird seit Jahrhunderten medizinisch verwendet.",
+      "flowerDescription": "Das Lignum Vitae ist Jamaikas Nationalblume und trägt zarte blauviolette Blüten. Sein Name bedeutet auf Lateinisch „Holz des Lebens“ und spiegelt die legendären medizinischen Eigenschaften des Baumes wider.",
+      "culturalSignificance": "Das Lignum Vitae wurde 1971 zur Nationalblume Jamaikas erklärt und steht für Stärke, Widerstandsfähigkeit und Heilung – Eigenschaften, die in der jamaikanischen Kultur sehr geschätzt werden. Der Baum ist jetzt wegen Überernte geschützt.",
+      "historicalOrigin": "Lignum Vitae („Baum des Lebens“ auf Lateinisch) wurde von Kolumbus entdeckt und im Europa der Renaissance als angebliches Heilmittel gegen Syphilis hoch geschätzt. Nach der Unabhängigkeit 1962 wurde sie zur Nationalblume Jamaikas erklärt.",
+      "nationalStatus": "Offizielle Nationalblume Jamaikas.",
+      "traditionalUses": "Das dichteste bekannte Handelsholz, das früher für Schiffsschraubenwellen, Uhren und Polizeistöcke verwendet wurde; Heilharz zur Behandlung von Arthritis und Husten.",
+      "habitat": "Trockene Küstenwälder, Kalksteinkarst-Buschland und tropische Trockenwälder in der gesamten Karibik; verträgt Salznebel und saisonale Trockenheit.",
+      "distribution": "Heimisch auf den Karibikinseln und an der Nordküste Südamerikas. Auf Jamaika gibt es bedeutende einheimische Bevölkerungsgruppen.",
       "morphology": {
-        "color": "Blüten variieren von hellblau über zart violett fast ins gänzlich Weiße.",
-        "shape": "Fünf markante und etwas verdreht strukturierte Blütenblätter.",
-        "size": "Kleine feine Blüten (2 cm) wachsen an extrem markanten Bäumen von oft über 10 Metern Baumkrone.",
-        "lifeCycle": "Bleibt ewig immergrün, aber extrem langsame Zunahme und Baumstreckung."
+        "color": "Leuchtend blaue bis violette Blüten, die zu blassem Silberweiß verblassen",
+        "shape": "Fünf ausgeprägte, leicht gedrehte Blütenblätter, die einen sternförmigen Cluster bilden",
+        "size": "Blüten 2 cm breit; langsam wachsender kleiner Baum, der eine Höhe von 10 m erreicht",
+        "lifeCycle": "Immergrüner, langsam wachsender Hartholzbaum, der hauptsächlich im Frühling blüht"
       },
-      "conservationStatus": "Weltweit als Stark Gefährdet gekennzeichnet (EN).",
-      "mainThreats": "Jahrhunderte dauernder selektiver Fällung als Wunderholz forderten extreme Populationsrückgänge auf natürliche Waldflächen.",
-      "pfnoClassification": "Natürliches Überleben",
-      "relevantPollinator": "Exotische Insekten und lokale Karibische Bienen schwärmen ihm aus.",
-      "nahiaraSynthesis": "Erzielt die Score der extremen Wehrfähigkeit 20 in Nahiara, es gilt als Schutzschildelement durch das robusteste Holz-Material in der Akte AquaMundi.",
+      "conservationStatus": "Gefährdet (EN) – Rote Liste der IUCN. Durch jahrhundertelange Überernte wegen seines wertvollen Holzes und Harzes dezimiert.",
+      "mainThreats": "Küstenentwicklung und Zerstörung trockener Waldlebensräume; historische Überausbeutung; langsame Wachstumsrate behindert die Erholung der Bevölkerung.",
+      "pfnoClassification": "Offizielle Nationalblume",
+      "relevantPollinator": "Hymenoptera (Bienen) und Lepidoptera (Schmetterlinge) – insbesondere einheimische karibische Solitärbienen.",
+      "nahiaraSynthesis": "Guaiacum officinale integriert sich in das Nahiara-Universum, bewertet mit 20/25 (stabil) im Nahiara-Maß. Jamaikas „Baum des Lebens“ steht für beispiellose botanische Widerstandsfähigkeit und die hohen ökologischen Kosten der historischen Ausbeutung in AquaMundi.",
       "scorfidon": {
         "SCF-150": {
           "threat": "Übertriebene Extraktion",
@@ -1082,26 +1082,26 @@
       "name": "Schottland",
       "flowerName": "Distel",
       "botanicalFamily": "Korbblütler (Asteraceae)",
-      "commonNames": "Eselsdistel, Schottische Distel",
-      "botanicalInfo": "Eine zweijährige krautige Pflanze mit dornigen, silbergrauen Blättern und einer markanten violetten Blütenhülle. Die gesamte Pflanze ist mit scharfen Stacheln bedeckt, die der Abwehr von Pflanzenfressern dienen.",
-      "flowerDescription": "Die Distel wird stolz für ihre raue Schönheit präsentiert und ist ein ikonisches schottisches Blumensymbol, das Verteidigung und unbezwingbaren Mut darstellt.",
-      "culturalSignificance": "Seit dem 15. Jahrhundert ist die 'Distel' ein wichtiges nationales Emblem Schottlands und ein zentrales Symbol für Verteidigung und Tapferkeit. In der schottischen Poesie und Tradition repräsentieren die Dornen der Distel Widerstandsfähigkeit im Angesicht von Widrigkeiten und eine kompromisslose Haltung.",
-      "historicalOrigin": "Der Legende nach versuchte im 13. Jahrhundert während der Herrschaft von Alexander III. eine von König Haakon geführte Invasionsarmee der Norweger, ein schottisches Lager bei Nacht heimlich anzugreifen. Um sich leise zu bewegen, zogen sie ihre Schuhe aus, traten aber in ein Feld voller dorniger Disteln. Ein Soldat schrie vor Schmerz auf, weckte die schottische Armee und ermöglichte es ihnen, der Gefahr zu entkommen. Seitdem wird die Distel als die 'Wächter-Distel' verehrt und erschien ab König James III. von Schottland auf Münzen. Darüber hinaus ist der 'Distelorden' der höchste und älteste Ritterorden Schottlands.",
-      "nationalStatus": "Offizielle Nationale Symbolpflanze von Schottland",
-      "traditionalUses": "Wird primär in Schottland und ganz Europa umfassend als heraldisches Symbol verwendet; hat historische Verwendung als eine Art schützende Grenzvegetation gefunden; ihre getrockneten Blütenköpfe können zum Kardieren von Wolle verwendet werden; in der Volksmedizin besitzt sie zudem eine leichte antibakterielle Wirkung.",
-      "habitat": "Äußerst anpassungsfähig an eher marginales Brachland; wächst kräftig in trockenen Regionen, Bergökosystemen und auf gestörten natürlichen Wiesen.",
-      "distribution": "Gedeiht auf der gesamten Nordhalbkugel und in europäischen Gebieten; besetzt primär in den schottischen Hochländern und Mooren eine einzigartige natürliche und kulturelle Nische; wurde später auch in Teile der gemäßigten Zonen der Welt und Nordamerikas eingeführt und verbreitet.",
+      "commonNames": "Baumwolldistel, schottische Distel, heraldische Distel",
+      "botanicalInfo": "Eine robuste zweijährige Pflanze, die bis zu 2,5 m hoch wird, mit stacheligen, geflügelten Stielen und großen, kugelförmigen Blütenköpfen aus violett-lila Blüten. Sie gedeiht in trockenen, unruhigen Böden im schottischen Tiefland und ist eine wichtige Nektarquelle für Bestäuber.",
+      "flowerDescription": "Die Distel ist Schottlands nationales Emblem und steht für Widerstandsfähigkeit, Trotz und Adel. Unter ihrem stacheligen Äußeren verbirgt sich eine auffällige violette Blüte, ganz wie der wilde Geist des schottischen Volkes.",
+      "culturalSignificance": "Der Legende nach wurde der nächtliche Überfall einer nordischen Armee vereitelt, als ein barfüßiger Wikinger auf eine Distel trat und schrie, um die Schotten zu alarmieren. Es ist seit dem 13. Jahrhundert das königliche Wahrzeichen Schottlands und Teil des Distelordens, der höchsten Auszeichnung des Landes.",
+      "historicalOrigin": "Der Legende nach trat während eines nächtlichen Angriffs der Nordmänner im 13. Jahrhundert (Schlacht von Largs, 1263) ein barfüßiger Wikinger auf eine Distel und schrie auf, um die schlafenden schottischen Clans zu alarmieren. Die Distel wurde später als Wahrzeichen Schottlands übernommen.",
+      "nationalStatus": "Offizielles Nationalwappen Schottlands seit der Herrschaft Alexanders III.",
+      "traditionalUses": "Heraldisches Symbol, das auf Münzen, Wappen und dem Distelorden verwendet wird; historisch in der Kräutermedizin bei Verdauungsproblemen eingesetzt; Die Daunen wurden zum Füllen von Kissen verwendet.",
+      "habitat": "Wiesen, Grasland, gestörter Boden, Straßenränder und Feldränder in ganz Schottland und auf den Britischen Inseln; verträgt karge, steinige Böden.",
+      "distribution": "Heimisch in Europa und Westasien. Weit verbreitet auf der ganzen Welt eingeführt.",
       "morphology": {
-        "color": "Zeigt eine auffällige und lebendige violette Röhrenblüte sowie große silbergraue Blätter auf einem kräftigen Grundstamm.",
-        "shape": "Der Blütenkopf weist eine halbkugelförmige Struktur aus dicht gedrängten violetten Röhren auf, die von einer geometrisch angeordneten, stacheligen Hülle umschlossen sind.",
-        "size": "Blütenkopfgröße beträgt 3 bis 5 cm; während der extrem dornige und dicke Hauptstamm eine beeindruckende Höhe von 1,5 bis hin zu 3 Metern erreichen kann.",
-        "lifeCycle": "Erzeugt einen vollständigen Blütenzyklus alle zwei Jahre (zweijährig) und ist äußerst wetterresistent, wächst üppig in extrem kaltem und regnerischem Klima."
+        "color": "Leuchtend magentafarbene bis violette Blüten, die aus einer silbergrünen Basis hervorgehen",
+        "shape": "Dichter, zusammengesetzter Blütenkopf, geschützt durch beeindruckende, scharfe, stachelige Hochblätter",
+        "size": "Blütenköpfe 3-5 cm; Die Stängel werden 1–2,5 m hoch",
+        "lifeCycle": "Zweijährige krautige Pflanze, die im ersten Jahr eine Rosette bildet und im zweiten Jahr blüht"
       },
-      "conservationStatus": "Nicht gefährdet (LC)",
-      "mainThreats": "Abgesehen vom totalen Habitatverlust aufgrund massiver landschaftlicher Veränderungen oder Grundstücksentwicklungen besitzt diese Pflanze extreme natürliche Widerstandsfähigkeit und nur sehr wenige Überlebensschwächen. Im Gegenteil, sie verhält sich eher wie eine hochanpassungsfähige und widerstandsfähige Pflanze (in einigen eingeführten Gebieten sogar als invasive Art eingestuft).",
-      "pfnoClassification": "Spezifischer Repräsentativer Nationaler Blumenvertreter",
-      "relevantPollinator": "Hummeln und zahlreiche große Schmetterlingsarten mit Vorliebe für Nektarsuche.",
-      "nahiaraSynthesis": "Mit einem hohen Nahiara-Parameterwert von 18/25 im universellen System steht sie als die perfekte Verkörperung einer unnachgiebigen nationalen Seele, die in der Lage ist, extremem Druck in einer feindlichen Umwelt standzuhalten. Sie stellt ein wesentliches Überlebensmodell für die florale Welt dar, das Härte und Unbeugsamkeit symbolisiert.",
+      "conservationStatus": "Geringste Bedenken (LC). Eine äußerst erfolgreiche und anpassungsfähige Pflanze.",
+      "mainThreats": "Habitatmanagementpraktiken, die darauf abzielen, es als landwirtschaftliches Unkraut einzusetzen; intensiver Herbizideinsatz.",
+      "pfnoClassification": "Nationales Emblem",
+      "relevantPollinator": "Bombus (Hummeln) und Lepidoptera (Schmetterlinge) wie der Distelfalter-Schmetterling; eine außergewöhnlich reichhaltige Nektarquelle.",
+      "nahiaraSynthesis": "Onopordum acanthium integriert sich in das Nahiara-Universum, bewertet mit 18/25 (stabil) im Nahiara-Maß. Als Symbol robuster Unabhängigkeit zeigt die Schottische Distel in AquaMundi, wie ein gewöhnliches „Unkraut“ zu einem außergewöhnlichen Kulturwächter werden kann.",
       "scorfidon": {
         "SCF-080": {
           "threat": "Übertriebene Unkrautbekämpfung",
@@ -1129,22 +1129,22 @@
       "botanicalInfo": "Eine in Europa heimische, einjährige Blütenpflanze. Der äußere Ring der Blüte besteht aus vergrößerten, röhren- und trichterförmigen, strahlend blauen Blütenblättern. Dieses in der Natur ziemlich extrem seltene Blau ist atemberaubend intensiv und markant.",
       "flowerDescription": "Bekannt für ihr außergewöhnlich klares 'Kornblumenblau', fungiert sie als Symbol für Eleganz und die Sehnsucht nach freier, uneingeschränkter Natur. Sie dient als spontanes Symbol für Romantik und die unabhängige, befreite florale Natur Deutschlands.",
       "culturalSignificance": "Sie trägt nicht nur eine zutiefst tief verwurzelte Verbindung zu Deutschland und Preußen, sondern hielt auch im Deutschen Kaiserreich des 19. Jahrhunderts große politische Bedeutung. Sie glänzte hell in zahlreichen Werken der deutschen Kunst und Poesie als Repräsentation der Freiheit ohne Unterdrückung – und symbolisiert die widerstandsfähige, reine und romantische Seele Deutschlands.",
-      "historicalOrigin": "Laut Geschichte und Legende suchte Königin Luise von Preußen in den schwersten Zeiten der Napoleonischen Kriege mit ihren Kindern in diesen Blumen Zuflucht und versteckte sich vor der französischen Armee. Während dieser Zeit flocht sie Kränze aus den blauen Blüten für ihren Sohn – den späteren Wilhelm I., der ein vereintes Deutschland formte und dessen erster Kaiser wurde. Seitdem wurde die Kornblume zum unvergesslichen Repräsentanten der Einheit und des unnachgiebigen deutschen und preußischen Seelengeistes. Später wurde ihr markantes Blau zur wichtigen Quelle für die als 'Preußisch Blau' bekannte Farbe.",
-      "nationalStatus": "Bedeutende Kulturelle und Natürliche Repräsentative Blume",
-      "traditionalUses": "Häufig als dekorative und farbgebende Zutat in natürlichen Tees wie verschiedenen Kräutermischungen verwendet; besitzt leichte entzündungshemmende, stressabbauende und beruhigende natürliche Eigenschaften; historisch zur Gewinnung natürlicher Pflanzenfarbstoffe verwandt und großflächig als geschätzte Zierblume für Vorder- und Hintergärten in deutschen Haushalten kultiviert.",
-      "habitat": "Bevorzugt Symbiose-Zustände oder das Wachstum am Rande von landwirtschaftlichen Feldern (wie Weizenfeldern). Breitet sich auf weiten, leicht kargen Flächen und ungenutzten Feldern in ganz Europa aus, wo der Boden eher rau ist.",
-      "distribution": "Ursprünglich vom europäischen Festland bis ins gesamte Mittelmeerraum verbreitet. Ist als zentrale Repräsentation in ganz Deutschland stark verankert. Hat sich mittlerweile weitreichend eingebürgert und bis nach Nordamerika ausgedehnt.",
+      "historicalOrigin": "Die tiefblaue Farbe der Kornblume inspirierte sie zur Nationalblume Deutschlands. In preußischer Tradition versteckte Königin Luise von Preußen (1776–1810) ihre Kinder während des Vormarsches Napoleons in einem Kornfeld und webte Kornblumenkränze, um sie zu beruhigen. Ihr Sohn, der spätere Kaiser Wilhelm I., übernahm die Kornblume als lebenslanges Symbol. Im 20. Jahrhundert wurde die Kornblume sowohl mit der deutschen Romantik als auch mit Arbeiterbewegungen in Verbindung gebracht.",
+      "nationalStatus": "Inoffizielle, aber weithin anerkannte Nationalblume Deutschlands. Historisches Wahrzeichen der preußischen Monarchie und mit der deutschen Romantik verbunden.",
+      "traditionalUses": "Blumentee (Blütentee) für die Gesundheit der Augen und entzündungshemmende Eigenschaften; essbare Blumen in Salaten, Beilagen und Gebäckdekorationen; natürlicher blauer Lebensmittelfarbstoff; traditionelle Braut- und Erntekränze; homöopathisches Arzneimittel gegen Augenerkrankungen (Konjunktivitis).",
+      "habitat": "Traditionell ein Unkraut auf Getreidefeldern (Roggen, Weizen, Gerste) in ganz Mitteleuropa; Heutzutage findet man sie hauptsächlich auf Wildblumenwiesen und Naturschutzwiesen.",
+      "distribution": "Heimisch in Südosteuropa und Südwestasien; Historisch gesehen kam es in ganz Europa als Kornfeldunkraut häufig vor. In landwirtschaftlichen Kontexten mittlerweile selten; Als Zierpflanze und in Wildblumensamenmischungen weltweit verbreitet.",
       "morphology": {
-        "color": "Besitzt eine spektakulär reine, himmelsähnliche, tiefblaue Farbe mit einem leichten violetten Schimmer, die scheinbar magisch und kaum in der natürlichen Welt zu finden ist.",
-        "shape": "Sie besteht aus röhrenförmigen Blüten mit stark gefransten Rändern an der Außenseite, und in der Mitte drängen sich viele kleinere Blüten sternförmig zusammen, was eine runde Krone von markanter Form erzeugt.",
-        "size": "Der aufrechte Stamm wächst in der Regel nicht höher als einen Meter, während die bläulichen, kornähnlichen Blüten etwa drei Zentimeter breit werden.",
-        "lifeCycle": "Sie gedeiht nur für ein flüchtiges Jahr als einjährige Pflanze und gibt jeden Sommer aufs Neue ihre intensiv mystische Blaufärbung frei."
+        "color": "Strahlendes Elektroblau mit violetten Scheibenblüten",
+        "shape": "Zusammengesetzte Blütenköpfe mit gefransten Zungenblüten",
+        "size": "Köpfe 2–4 cm breit; Kraut 20–90 cm hoch",
+        "lifeCycle": "Ein- oder zweijähriges Kraut mit lanzettlichen Blättern und drahtigen Stielen"
       },
-      "conservationStatus": "Nicht gefährdet (LC)",
-      "mainThreats": "Extrem gefährdet durch moderne, massenhafte chemische Insektizide und Herbizide, die den landwirtschaftlichen Raum säubern. Sie wird oft zusammen mit anderen Beikräutern rigoros aus landwirtschaftlichen Flächen 'herausgefegt', wodurch ihr natürlicher Bestand in der Wildnis stark dramatisch zurückgegangen ist und bedroht ist.",
-      "pfnoClassification": "Offizielle und stark vom Volk geschätzte Identifikationsblume",
-      "relevantPollinator": "Ihre Nektarblüten ziehen eine große Menge an Wild- und Honigbienen an, sowie zahlreiche Schmetterlinge, für die sie eine unglaublich attraktive Quelle darstellen.",
-      "nahiaraSynthesis": "Wurde mit beeindruckenden 20 Punkten im Basisranking des großen universalen Bewertungssystems bewertet. Sie gilt dort als absolute Exzellenz-Verkörperung der blauen Flora. Nahiara listet sie als einen von tiefer Stärke und Frieden zeugenden Pfeiler innerhalb ihres weltumspannenden Aufzeichnungsportfolios.",
+      "conservationStatus": "Least Concern (LC) weltweit – Rote Liste der IUCN. Aufgrund des landwirtschaftlichen Wandels wird sie jedoch in vielen europäischen Ländern als gefährdet oder regional ausgestorben eingestuft.",
+      "mainThreats": "Durch den herbizidintensiven Getreideanbau sind die Kornblumenbestände in den deutschen Agrarlandschaften seit 1950 um über 95 % zurückgegangen; Verlust traditioneller landwirtschaftlicher Systeme mit geringem Input; Stickstoffreiche Düngung ermöglicht es konkurrierenden Pflanzen, über Kornblumen hinauszuwachsen.",
+      "pfnoClassification": "Kulturelles nationales Symbol – Indikator für Agrarbiodiversität",
+      "relevantPollinator": "Andrena (Bergbienen) und Bombus lapidarius (Rotschwanzhummel) – hocheffiziente Kornblumenbestäuber. Außerdem Pieris rapae (kleiner weißer Schmetterling) und Apis mellifera.",
+      "nahiaraSynthesis": "Centaurea cyanus integriert sich in das Nahiara-Universum, bewertet mit 19/25 (stabil) im Nahiara-Maß. Die Kornblume ist eine der paradoxsten Blumen von AquaMundi – sie ist als Zierpflanze und Symbol enorm häufig anzutreffen, in ihrem ursprünglichen Lebensraum jedoch praktisch ausgestorben. Ihre Geschichte ist eine perfekte Zusammenfassung der AquaMundi-Mission: eine Blume, die so tief im kulturellen Gedächtnis verankert ist, dass die Gesellschaft sie in Gärten pflegt und gleichzeitig zulässt, dass sie aus den lebendigen Landschaften verschwindet, die ihr Bedeutung verliehen.",
       "scorfidon": {
         "SCF-090": {
           "threat": "Flächendeckende Ausrottung der Ackerränder und Herbizid-Dramatik",

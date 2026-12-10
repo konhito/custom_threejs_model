@@ -735,31 +735,31 @@
       "name": "Pakistan",
       "flowerName": "Jasmine",
       "scientificName": "Jasminum officinale",
-      "description": "The jasmine is Pakistan's national flower, symbolizing purity, grace, and beauty. It represents the country's rich cultural heritage and natural fragrance."
+      "description": "Il gelsomino è il fiore nazionale del Pakistan, simboleggia la purezza, la grazia e la bellezza. Rappresenta il ricco patrimonio culturale e la fragranza naturale del paese."
     },
     "peru": {
       "name": "Peru",
       "flowerName": "Cantuta",
       "scientificName": "Cantua buxifolia",
-      "description": "The cantuta is Peru's national flower, symbolizing the beauty and resilience of the Andean people. It represents the connection between nature and culture in the highlands."
+      "description": "La cantuta è il fiore nazionale del Perù, simboleggia la bellezza e la resilienza del popolo andino. Rappresenta la connessione tra natura e cultura negli altopiani."
     },
     "tanzania": {
       "name": "Tanzania",
       "flowerName": "Clove",
       "scientificName": "Syzygium aromaticum",
-      "description": "The clove is Tanzania's national flower, symbolizing the country's rich spice heritage and natural abundance. It represents the connection between people and the land."
+      "description": "Il chiodo di garofano è il fiore nazionale della Tanzania, che simboleggia il ricco patrimonio di spezie e l'abbondanza naturale del paese. Rappresenta la connessione tra le persone e la terra."
     },
     "nicaragua": {
       "name": "Nicaragua",
       "flowerName": "Sacuanjoche",
       "scientificName": "Plumeria rubra",
-      "description": "The sacuanjoche is Nicaragua's national flower, symbolizing beauty, grace, and spiritual enlightenment. It represents the country's tropical beauty and cultural richness."
+      "description": "Il sacuanjoche è il fiore nazionale del Nicaragua, che simboleggia la bellezza, la grazia e l'illuminazione spirituale. Rappresenta la bellezza tropicale e la ricchezza culturale del paese."
     },
     "jamaica": {
       "name": "Jamaica",
       "flowerName": "Lignum Vitae",
       "scientificName": "Guaiacum officinale",
-      "description": "The Lignum Vitae is Jamaica's national flower, symbolizing strength, resilience, and natural beauty. It represents the island's unique flora and cultural heritage."
+      "description": "Il Lignum Vitae è il fiore nazionale della Giamaica, simboleggia la forza, la resilienza e la bellezza naturale. Rappresenta la flora e il patrimonio culturale unici dell'isola."
     },
     "unitedStates": {
       "name": "United States",
@@ -771,36 +771,36 @@
       "name": "Spain",
       "flowerName": "Carnation",
       "scientificName": "Dianthus caryophyllus",
-      "description": "Il garofano è il fiore nazionale della Spagna, simboleggia l'amore, la passione e la bellezza. It represents the country's vibrant culture and natural elegance."
+      "description": "Il garofano è il fiore nazionale della Spagna, simboleggia l'amore, la passione e la bellezza. Rappresenta la vivace cultura e l'eleganza naturale del paese."
     },
     "scotland": {
       "name": "Scotland",
       "flowerName": "Thistle",
       "scientificName": "Onopordum acanthium",
-      "description": "The thistle is Scotland's national flower, symbolizing resilience, protection, and national pride. It represents the country's rugged beauty and independent spirit."
+      "description": "Il cardo è il fiore nazionale della Scozia, simboleggia la resilienza, la protezione e l'orgoglio nazionale. Rappresenta la bellezza selvaggia e lo spirito indipendente del paese."
     },
     "germany": {
       "name": "Germany",
       "flowerName": "Cornflower",
       "scientificName": "Centaurea cyanus",
-      "description": "Il fiordaliso è il fiore nazionale della Germania e simboleggia la speranza, la libertà e la bellezza naturale. It represents the country's connection to nature and cultural heritage."
+      "description": "Il fiordaliso è il fiore nazionale della Germania e simboleggia la speranza, la libertà e la bellezza naturale. Rappresenta il legame del paese con la natura e il patrimonio culturale."
     },
     "usRose": {
       "name": "Stati Uniti",
       "flowerName": "Rosa",
       "morphology": {
-        "color": "Wide chromatic range (red, pink, white, yellow, lavender)",
+        "color": "Ampia gamma cromatica (rosso, rosa, bianco, giallo, lavanda)",
         "shape": "Fiori molto profumati con 5–60+ petali",
         "size": "Arbusto legnoso perenne alto 0,3–3 m",
         "lifeCycle": "Fusti spinosi e foglie pennate composte"
       },
       "habitat": "Adattabile alle zone temperate di tutto il mondo: giardini, parchi, bordi stradali; specie autoctone nei prati, ai margini delle foreste e sui pendii rocciosi dell'emisfero settentrionale.",
       "distribution": "Originario dell'Asia, Europa, Nord America e Nord Africa. Negli Stati Uniti si coltivano circa 1,2 miliardi di rose recise all’anno; coltivazione principale in California, Oregon e Texas.",
-      "historicalOrigin": "Le rose vengono coltivate da oltre 5.000 anni. Ancient Romans used them in festivals and perfumery. In 1986, President Ronald Reagan signed legislation designating Rosa as the official national floral emblem of the United States. Il potere simbolico della rosa abbraccia la mitologia greca (sacra ad Afrodite), il cristianesimo (il fiore della Vergine Maria) e l'araldica (la guerra delle rose in Inghilterra).",
+      "historicalOrigin": "Le rose vengono coltivate da oltre 5.000 anni. Gli antichi romani li usavano nelle feste e in profumeria. Nel 1986, il presidente Ronald Reagan firmò la legislazione che designava la rosa come emblema floreale nazionale ufficiale degli Stati Uniti. Il potere simbolico della rosa abbraccia la mitologia greca (sacra ad Afrodite), il cristianesimo (il fiore della Vergine Maria) e l'araldica (la guerra delle rose in Inghilterra).",
       "nationalStatus": "Emblema floreale nazionale ufficiale degli Stati Uniti dal 1986 (Legge Pubblica 99-449)",
-      "traditionalUses": "Perfumery and essential oils (rose otto, rosa damascena); usi culinari (acqua di rose, tè alla rosa canina, marmellate); Ayurvedic and Western herbal medicine (rose hips rich in Vitamin C); orticoltura e floristica ornamentale; decorazione religiosa e cerimoniale.",
-      "conservationStatus": "Varietà coltivate: Non Valutate (NE). Wild species: several native Rosa species listed as state or federal Species of Concern in the USA.",
-      "mainThreats": "Rose Rosette Disease (RRD) — a devastating mite-transmitted virus; stress da siccità causato dal clima; dipendenza dai pesticidi nella coltivazione commerciale; perdita di habitat per le specie autoctone di rose selvatiche.",
+      "traditionalUses": "Profumeria e oli essenziali (rosa otto, rosa damascena); usi culinari (acqua di rose, tè alla rosa canina, marmellate); Fitoterapia ayurvedica e occidentale (rosa canina ricca di vitamina C); orticoltura e floristica ornamentale; decorazione religiosa e cerimoniale.",
+      "conservationStatus": "Varietà coltivate: Non Valutate (NE). Specie selvatiche: diverse specie autoctone di Rosa elencate come specie di interesse statale o federale negli Stati Uniti.",
+      "mainThreats": "Malattia delle rose rosette (RRD): un virus devastante trasmesso dagli acari; stress da siccità causato dal clima; dipendenza dai pesticidi nella coltivazione commerciale; perdita di habitat per le specie autoctone di rose selvatiche.",
       "pfnoClassification": "Emblema floreale nazionale ufficiale",
       "relevantPollinator": "Apis mellifera (ape occidentale) e specie autoctone di Bombus (bombi): le rose sono piante chiave per il pascolo delle api. Impollinato anche da coleotteri, sirfidi e api solitarie (Osmia spp.)",
       "cultural": "La rosa è l'emblema floreale nazionale ufficiale degli Stati Uniti (1986). È un simbolo globale di amore, bellezza, passione e ricordo da oltre 5.000 anni: dall'antica Roma e la mitologia greca, alle guerre araldiche delle rose, ai roseti della Casa Bianca.",
@@ -819,28 +819,28 @@
       "nationalStatus": "Ampiamente considerato il fiore nazionale della Spagna, sebbene profondamente radicato nella cultura popolare piuttosto che in un decreto ufficiale assoluto.",
       "traditionalUses": "Uso ornamentale nelle feste spagnole, in particolare durante la Semana Santa e gli spettacoli di flamenco; industria commerciale dei fiori recisi; la medicina tradizionale utilizza nelle tisane per alleviare lo stress e l'infiammazione.",
       "habitat": "Giardini mediterranei, campi ornamentali e pendii rocciosi calcarei; originario del bacino del Mediterraneo dall'Europa meridionale all'Asia occidentale.",
-      "distribution": "Originario della regione mediterranea. Cultivated globally as one of the world's most popular cut flowers. La Spagna è un importante produttore europeo.",
+      "distribution": "Originario della regione mediterranea. Coltivato in tutto il mondo come uno dei fiori recisi più popolari al mondo. La Spagna è un importante produttore europeo.",
       "morphology": {
-        "color": "Classic reds and pinks, often bi-colored or speckled in cultivated forms",
+        "color": "Rossi e rosa classici, spesso bicolori o maculati nelle forme coltivate",
         "shape": "Petali sfrangiati o profondamente dentati che formano un fiore denso e increspato",
         "size": "Fiorisce 3–5 cm di diametro; gli steli crescono alti 40–80 cm",
         "lifeCycle": "Pianta erbacea perenne che fiorisce abbondantemente nei caldi climi mediterranei"
       },
       "conservationStatus": "Least Concern (LC) per le varietà coltivate; alcune specie selvatiche di Dianthus devono affrontare pressioni sull'habitat locale.",
-      "mainThreats": "Pratiche agricole intensive nell’agricoltura commerciale che impoveriscono le falde acquifere locali; climate-change induced droughts in the Mediterranean basin.",
-      "pfnoClassification": "National Cultural Symbol",
-      "relevantPollinator": "Lepidoptera (butterflies and moths) — the deep tubular flowers are specialized for long-tongued pollinators.",
+      "mainThreats": "Pratiche agricole intensive nell’agricoltura commerciale che impoveriscono le falde acquifere locali; siccità indotte dai cambiamenti climatici nel bacino del Mediterraneo.",
+      "pfnoClassification": "Simbolo culturale nazionale",
+      "relevantPollinator": "Lepidotteri (farfalle e falene): i fiori tubolari profondi sono specializzati per gli impollinatori dalla lingua lunga.",
       "nahiaraSynthesis": "Dianthus caryophyllus si integra nell'universo Nahiara valutato 19/25 (Stabile) nella Misura Nahiara. Il garofano spagnolo è una vibrante espressione delle emozioni umane all’interno di AquaMundi, rappresentando l’intersezione tra passione culturale e resilienza agricola negli aridi climi mediterranei.",
       "scorfidon": {
         "SCF-030": {
-          "threat": "Water Scarcity",
+          "threat": "Scarsità d'acqua",
           "description": "L’intensificarsi della siccità nel Mediterraneo minaccia i tradizionali metodi di coltivazione non irrigati.",
-          "guardian": "Water Conservation"
+          "guardian": "Conservazione dell'acqua"
         },
         "SCF-031": {
-          "threat": "Monoculture Farming",
+          "threat": "Agricoltura monoculturale",
           "description": "La produzione industriale di fiori recisi limita la diversità genetica.",
-          "guardian": "Crop Diversity"
+          "guardian": "Diversità delle colture"
         }
       },
       "cultural": "Il garofano simboleggia il vero amore, la passione e la resilienza. Dal XVI secolo è legato ai reali spagnoli e oggi è inseparabile dal flamenco, dalle feste popolari e dall'identità mediterranea."
@@ -852,7 +852,7 @@
       "commonNames": "Loto sacro, loto indiano, fagiolo dell'India, Kamal (कमल), Padma (पद्म), Tāmarai (தாமரை)",
       "botanicalInfo": "Pianta rizomatosa perenne acquatica con grandi fiori profumati, rosa o bianchi, che possono raggiungere i 30 cm di diametro. Il loto possiede un notevole meccanismo di autopulizia (l'effetto loto) grazie alla superficie fogliare superidrofobica. I suoi semi possono rimanere vitali per secoli: un seme vecchio di 1.300 anni è stato germinato con successo nel 1994.",
       "flowerDescription": "Il Loto Sacro è il fiore nazionale dell'India, adottato ufficialmente nel 1950. Simboleggia la purezza, l'illuminazione e la rinascita: sorge dalle acque fangose per fiorire magnificamente, rappresentando il viaggio dall'oscurità alla luce. La sua presenza nella civiltà indiana dura da oltre 5.000 anni.",
-      "culturalSignificance": "Sacred in Hinduism and Buddhism, the lotus is the seat of deities Lakshmi, Saraswati, and Brahma. Nell'iconografia buddista, il Buddha è spesso raffigurato seduto su un trono di loto. The flower represents divine beauty, purity, and spiritual awakening. Appare nel Rigveda, la più antica scrittura indù, ed è intrecciato nell'arte, nell'architettura e nella filosofia del sud e del sud-est asiatico.",
+      "culturalSignificance": "Sacro nell'Induismo e nel Buddismo, il loto è la sede delle divinità Lakshmi, Saraswati e Brahma. Nell'iconografia buddista, il Buddha è spesso raffigurato seduto su un trono di loto. Il fiore rappresenta la bellezza divina, la purezza e il risveglio spirituale. Appare nel Rigveda, la più antica scrittura indù, ed è intrecciato nell'arte, nell'architettura e nella filosofia del sud e del sud-est asiatico.",
       "historicalOrigin": "Il loto è venerato nel subcontinente indiano sin dal periodo vedico (1500 a.C.). Testi antichi tra cui il Rigveda, la Bhagavad Gita e il Sutra del Loto lo fanno riferimento come simbolo della creazione e dell'ordine cosmico. Nelle rotte commerciali egiziano-indiane, il loto collegava due delle civiltà più antiche del mondo. Gli imperatori Moghul incorporarono motivi di loto in capolavori architettonici tra cui il Taj Mahal.",
       "nationalStatus": "Fiore nazionale ufficiale dell'India dal 1950, adottato al momento della Costituzione",
       "traditionalUses": "Offerte religiose e decorazioni del tempio; Medicina ayurvedica (semi, rizomi, petali utilizzati per rimedi digestivi e cardiaci); cucina (la radice di loto/kamal kakdi è un ortaggio base; i semi vengono consumati arrostiti o nei dessert); fibra tessile da steli (seta di loto); coltivazione ornamentale nelle vasche e nei giardini dei templi",
@@ -866,34 +866,34 @@
       },
       "conservationStatus": "Minima preoccupazione (LC): Lista rossa IUCN",
       "mainThreats": "Drenaggio e conversione delle zone umide per l'agricoltura; inquinamento dell'acqua dovuto al deflusso industriale e agricolo; perdita di habitat dovuta all'urbanizzazione; raccolta eccessiva di rizomi e semi in alcune regioni; competizione tra specie acquatiche invasive",
-      "pfnoClassification": "Official National Flower",
+      "pfnoClassification": "Fiore nazionale ufficiale",
       "relevantPollinator": "Coleotteri (coleotteri): il loto utilizza la cantarofilia termogenica, aumentando la temperatura dei fiori per attirare gli impollinatori degli scarafaggi. Visitato anche da Apis cerana (ape asiatica).",
       "nahiaraSynthesis": "Nelumbo nucifera si integra nell'universo Nahiara con il codice SAN-F-161.001, valutato al livello 22/25 (Living EcoRoot) nella Misura Nahiara — classificandosi al 7° posto a livello globale. Essendo il fiore nazionale ufficiale dell'India dal 1950, il loto sacro è una delle piante culturalmente più significative dell'umanità, venerato nell'induismo, nel buddismo e nell'antica civiltà egiziana. Nonostante le minacce derivanti dalla perdita delle zone umide e dal cambiamento climatico, le sue profonde radici culturali, la protezione legale e la coltivazione diffusa ne garantiscono la persistenza. Il loto funge da modello di riferimento principale per il sistema floreale AquaMundi.",
       "scorfidon": {
         "SCF-001": {
-          "threat": "Climate Change",
+          "threat": "Cambiamento climatico",
           "description": "L’aumento delle temperature e l’alterazione dei modelli monsonici minacciano gli ecosistemi delle zone umide essenziali per gli habitat del loto.",
-          "guardian": "Natural Balance"
+          "guardian": "Equilibrio naturale"
         },
         "SCF-002": {
-          "threat": "Deforestation",
+          "threat": "Deforestazione",
           "description": "L’abbattimento delle zone umide boscose interrompe i sistemi idrici interconnessi che sostengono le popolazioni di loto.",
-          "guardian": "Reforestation"
+          "guardian": "Riforestazione"
         },
         "SCF-003": {
-          "threat": "Exploitation",
+          "threat": "Sfruttamento",
           "description": "Raccolta eccessiva di rizomi e semi di loto per scopi commerciali; turismo incontrollato nei sacri laghi di loto.",
-          "guardian": "Floral Justice"
+          "guardian": "Giustizia floreale"
         },
         "SCF-004": {
-          "threat": "Ignorance",
+          "threat": "Ignoranza",
           "description": "Le popolazioni urbane perdono il legame con gli ecosistemi tradizionali delle zone umide e con il significato culturale della coltivazione del loto.",
-          "guardian": "Education"
+          "guardian": "Istruzione"
         },
         "SCF-005": {
-          "threat": "Intentional Fire",
+          "threat": "Fuoco intenzionale",
           "description": "L’incendio deliberato dei margini delle zone umide per la conversione della terra distrugge le banche dei semi di loto e le reti di rizomi.",
-          "guardian": "Water"
+          "guardian": "Acqua"
         }
       },
       "cultural": "Sacro nell'Induismo e nel Buddismo, il loto rappresenta la bellezza divina, la purezza e il risveglio spirituale. Sorge dalle acque fangose ​​per fiorire magnificamente, simboleggiando il viaggio dall'oscurità alla luce."
@@ -904,7 +904,7 @@
       "botanicalFamily": "Oleaceae",
       "commonNames": "Gelsomino Comune, Gelsomino del Poeta, Chambeli",
       "botanicalInfo": "Una pianta da fiore profumata con piccoli fiori bianchi a forma di stella. Conosciuto per il suo profumo dolce e inebriante, il gelsomino è ampiamente coltivato nei giardini e nei parchi del Pakistan.",
-      "flowerDescription": "The jasmine is Pakistan's national flower, symbolizing purity, grace, and beauty. It represents the country's rich cultural heritage and natural fragrance.",
+      "flowerDescription": "Il gelsomino è il fiore nazionale del Pakistan, simboleggia la purezza, la grazia e la bellezza. Rappresenta il ricco patrimonio culturale e la fragranza naturale del paese.",
       "culturalSignificance": "Il gelsomino occupa un posto speciale nella cultura pakistana, spesso utilizzato nelle cerimonie religiose e nelle celebrazioni tradizionali. Simboleggia l'amore, la bellezza e la purezza spirituale.",
       "historicalOrigin": "Il gelsomino è stato portato nell’Asia meridionale lungo le antiche rotte commerciali della Via della Seta. Nell'India Moghul adornava i giardini imperiali e veniva utilizzato nella produzione di attar (olio essenziale). In Pakistan, \"Chambeli\" appare nella poesia classica urdu di Mirza Ghalib e Allama Iqbal, a simboleggiare il desiderio spirituale.",
       "nationalStatus": "Fiore nazionale ufficiale del Pakistan.",
@@ -919,19 +919,19 @@
       },
       "conservationStatus": "Minima preoccupazione (LC): Lista rossa IUCN. Le popolazioni selvatiche ai piedi dell'Himalaya sono stabili.",
       "mainThreats": "Perdita di habitat nelle zone pedemontane a causa dell'espansione agricola; il cambiamento climatico che altera i tempi di fioritura; raccolta eccessiva per l’industria degli oli essenziali.",
-      "pfnoClassification": "Official National Flower",
+      "pfnoClassification": "Fiore nazionale ufficiale",
       "relevantPollinator": "Sphingidae (falene Sfinge) - impollinate principalmente di notte da falene-falco dalla lingua lunga attratte dalla sua fragranza notturna.",
       "nahiaraSynthesis": "Il Jasminum officinale si integra nell'universo Nahiara valutato 20/25 (Stabile) nella Misura Nahiara. Essendo il fiore nazionale ufficiale del Pakistan, il gelsomino ha uno straordinario peso culturale nella poesia urdu e nella tradizione sufi. Il suo profumo notturno lo rende uno dei fiori liricamente più potenti del sistema AquaMundi.",
       "scorfidon": {
         "SCF-060": {
-          "threat": "Urban Heat Islands",
+          "threat": "Isole di calore urbane",
           "description": "L’aumento delle temperature nelle città densamente popolate interferisce con il rilascio notturno degli odori.",
-          "guardian": "Cooling Urban Canopies"
+          "guardian": "Raffreddamento delle pensiline urbane"
         },
         "SCF-061": {
-          "threat": "Over-harvesting",
+          "threat": "Raccolta eccessiva",
           "description": "La raccolta non regolamentata di fiori selvatici per gli oli essenziali riduce la formazione naturale dei semi.",
-          "guardian": "Sustainable Harvesting"
+          "guardian": "Raccolta sostenibile"
         }
       },
       "cultural": "Il gelsomino occupa un posto speciale nella cultura pakistana, spesso utilizzato nelle cerimonie religiose e nelle celebrazioni tradizionali. Simboleggia la purezza, la grazia, la bellezza e la purezza spirituale."
@@ -941,7 +941,7 @@
       "flowerName": "Cantuta",
       "morphology": {
         "color": "Combinazioni vivaci di rosso, rosa, giallo e bianco",
-        "shape": "Pendulous tubular flowers",
+        "shape": "Fiori tubolari penduli",
         "size": "Arbusto o piccolo albero sempreverde alto 1-3 m",
         "lifeCycle": "Foglie piccole, ovate, leggermente pelose e rami arcuati"
       },
@@ -952,7 +952,7 @@
       "traditionalUses": "Offerte rituali Inca a Inti; ghirlande nuziali e festive nelle comunità andine; tintura di tessuti mediante pigmenti di petali; medicina tradizionale andina per la febbre e l'infiammazione; coltivazione ornamentale nei giardini degli altipiani andini.",
       "conservationStatus": "Minima preoccupazione (LC): Lista rossa IUCN. Tuttavia, alcune popolazioni degli altipiani sono sotto pressione a causa della perdita di habitat.",
       "mainThreats": "Deforestazione ad alta quota per l'agricoltura; pascolo eccessivo da parte del bestiame nelle zone della foresta nebbiosa; il cambiamento climatico che causa la migrazione verso l'alto delle linee di gelo; raccolta illegale di esemplari per il commercio internazionale di piante ornamentali.",
-      "pfnoClassification": "Official National Flower",
+      "pfnoClassification": "Fiore nazionale ufficiale",
       "relevantPollinator": "Oreotrochilus melanogaster (Colibrì stella di collina dal petto nero) - uno specialista impollinatore d'alta quota perfettamente adattato ai fiori tubolari della cantuta. Visitato anche dai Colibri coruscans (colibrì scintillante dalle orecchie viola).",
       "cultural": "La cantuta è il fiore nazionale del Perù, simboleggia la bellezza e la resilienza del popolo andino. Rappresenta la connessione tra natura e cultura negli altopiani.",
       "conservation": "La cantuta è il fiore nazionale del Perù dal forte significato culturale. Misura Nahiara: 21/25 (Stabile).",
@@ -996,7 +996,7 @@
       "traditionalUses": "Offerte religiose e decorazione dell'altare (Giorno dei Morti, Settimana Santa); profumeria: l'assoluta di plumeria viene utilizzata nelle fragranze tropicali; ghirlande per l'accoglienza di cerimonie e matrimoni; medicina tradizionale per le malattie della pelle, la guarigione delle ferite e la riduzione della febbre.",
       "conservationStatus": "Minima preoccupazione (LC): Lista rossa IUCN. Ampiamente coltivato e naturalizzato a livello globale.",
       "mainThreats": "Ruggine della plumeria causata dal fungo Coleosporium plumeriae, un agente patogeno invasivo che ha devastato le popolazioni di plumeria ornamentali a livello globale dal 2001; il cambiamento climatico intensifica la siccità; disboscamento dei terreni per l’allevamento del bestiame.",
-      "pfnoClassification": "Official National Flower",
+      "pfnoClassification": "Fiore nazionale ufficiale",
       "relevantPollinator": "Falene sfinge (Manduca sexta e Cocytius antaeus) - il mimetismo della ricompensa della fragranza: sacuanjoche produce un profumo abbondante ma senza nettare, ingannando le falene falco.",
       "cultural": "Il sacuanjoche è il fiore nazionale del Nicaragua, che simboleggia la bellezza, la grazia e l'illuminazione spirituale. Rappresenta la bellezza tropicale e la ricchezza culturale del paese.",
       "conservation": "Il sacuanjoche è il fiore nazionale del Nicaragua dal forte significato culturale. Misura Nahiara: 20/25 (Stabile).",
@@ -1023,19 +1023,19 @@
       },
       "conservationStatus": "In pericolo di estinzione (EN) - Lista rossa IUCN. Decimato da secoli di sfruttamento eccessivo del suo prezioso legname e della sua resina.",
       "mainThreats": "Sviluppo costiero e distruzione degli habitat forestali secchi; eccessivo sfruttamento storico; il lento tasso di crescita ostacola la ripresa della popolazione.",
-      "pfnoClassification": "Official National Flower",
+      "pfnoClassification": "Fiore nazionale ufficiale",
       "relevantPollinator": "Imenotteri (api) e lepidotteri (farfalle): in particolare api solitarie native dei Caraibi.",
       "nahiaraSynthesis": "Guaiacum officinale si integra nell'universo Nahiara valutato 20/25 (Stabile) nella Misura Nahiara. L'\"Albero della vita\" della Giamaica rappresenta una resilienza botanica senza precedenti e il pesante costo ecologico dello sfruttamento storico in AquaMundi.",
       "scorfidon": {
         "SCF-100": {
-          "threat": "Timber Poaching",
+          "threat": "Bracconaggio del legname",
           "description": "Disboscamento illegale di alberi maturi per l'intaglio e prodotti specializzati in legno ad alta densità.",
-          "guardian": "Forest Patrols"
+          "guardian": "Pattuglie forestali"
         },
         "SCF-101": {
-          "threat": "Coastal Development",
+          "threat": "Sviluppo costiero",
           "description": "Hotel e infrastrutture distruggono il suo habitat costiero roccioso e secco nativo.",
-          "guardian": "Protected Coastlines"
+          "guardian": "Coste protette"
         }
       },
       "cultural": "Il lignum vitae è il fiore nazionale della Giamaica, simboleggia la forza, la resistenza e il patrimonio naturale dell'isola."
@@ -1061,17 +1061,17 @@
       },
       "conservationStatus": "Minima preoccupazione (LC). Una pianta di grande successo e adattabile.",
       "mainThreats": "Pratiche di gestione dell'habitat che la prendono di mira come un'erbaccia agricola; uso intensivo di erbicidi.",
-      "pfnoClassification": "National Emblem",
+      "pfnoClassification": "Emblema nazionale",
       "relevantPollinator": "Bombus (bombi) e lepidotteri (farfalle) come la farfalla Painted Lady; una fonte di nettare eccezionalmente ricca.",
       "nahiaraSynthesis": "Onopordum acanthium si integra nell'universo Nahiara valutato 18/25 (Stabile) nella Misura Nahiara. Simbolo di forte indipendenza, il cardo scozzese in AquaMundi dimostra come una comune \"erbaccia\" possa diventare uno straordinario guardiano culturale.",
       "scorfidon": {
         "SCF-110": {
-          "threat": "Herbicide Campaigns",
+          "threat": "Campagne sugli erbicidi",
           "description": "Vigorosi programmi di eradicazione agricola che prendono di mira la pianta come erba nociva.",
-          "guardian": "Pollinator Margins"
+          "guardian": "Margini degli impollinatori"
         },
         "SCF-111": {
-          "threat": "Habitat Homogenization",
+          "threat": "Omogeneizzazione dell'habitat",
           "description": "Conversione di pascoli magri in moderni campi agricoli uniformi.",
           "guardian": "Rewilding"
         }
@@ -1116,7 +1116,7 @@
       "traditionalUses": "Produzione di sciroppo d'acero (il Canada produce circa il 70% dello sciroppo d'acero mondiale dalla linfa dell'acero da zucchero); legname: l'acero duro è apprezzato per mobili, pavimenti e strumenti musicali; I popoli indigeni usavano l'acero in medicina e come fonte di cibo molto prima del contatto europeo; ornamento culturale e decorazione del festival.",
       "conservationStatus": "Minima preoccupazione (LC): Lista rossa IUCN. Le popolazioni di aceri da zucchero devono affrontare la pressione dei cambiamenti climatici e delle piogge acide nel Canada orientale.",
       "mainThreats": "Il cambiamento climatico sposta la zona di produzione dello sciroppo d’acero verso nord; le piogge acide che impoveriscono i nutrienti del suolo nelle foreste orientali; parassiti invasivi (coleottero asiatico dal corno lungo, falena spugnosa); lo sviluppo urbano invade l’habitat forestale.",
-      "pfnoClassification": "National Cultural Symbol",
+      "pfnoClassification": "Simbolo culturale nazionale",
       "relevantPollinator": "Apis mellifera (ape) e Bombus spp. (bombi) - i fiori dell'acero producono abbondante nettare all'inizio della primavera, vitale per le colonie svernanti. Importante anche per le api muratrici autoctone (Osmia spp.).",
       "cultural": "La foglia d'acero è il simbolo nazionale che definisce il Canada e rappresenta la terra e la sua gente. È stato adottato sulla bandiera nazionale nel 1965 e simboleggia l'identità canadese da oltre 300 anni.",
       "conservation": "L'acero è il simbolo nazionale del Canada con una forte eredità culturale ed ecologica. Misura Nahiara: 20/25 (Stabile).",
@@ -1143,17 +1143,17 @@
       },
       "conservationStatus": "Least Concern (LC) a livello globale: Lista Rossa IUCN. Tuttavia, il Cape Floral Kingdom (bioma di Fynbos) è un hotspot di biodiversità globale con molte specie correlate in pericolo.",
       "mainThreats": "Piante aliene invasive che soffocano l’habitat di Fynbos; regimi antincendio inappropriati; espansione urbana; il cambiamento climatico che altera i modelli delle precipitazioni nel Capo; raccolta eccessiva per il commercio di fiori recisi.",
-      "pfnoClassification": "Official National Flower",
+      "pfnoClassification": "Fiore nazionale ufficiale",
       "relevantPollinator": "Uccelli dello zucchero (Promerops cafer) e uccelli solari (Nectarinia spp.): la King Protea è impollinata principalmente dagli uccelli. Visitato anche dalle api mellifere del Capo (Apis mellifera capensis).",
       "nahiaraSynthesis": "Protea cynaroides si integra nell'universo Nahiara, valutato 21/25 (Stabile) nella Misura Nahiara. Il Re Protea è un simbolo del Regno Floreale del Capo, uno dei sei regni vegetali del mondo e il più diversificato dal punto di vista botanico. Essendo il fiore nazionale del Sudafrica, unisce antichi lignaggi evolutivi e moderni imperativi di conservazione.",
       "scorfidon": {
         "SCF-040": {
-          "threat": "Invasive Alien Plants",
+          "threat": "Piante aliene invasive",
           "description": "Alberi invasivi a crescita rapida come pini e bargigli competono con la Protea per l'acqua e la luce.",
-          "guardian": "Habitat Restoration"
+          "guardian": "Restauro dell'habitat"
         },
         "SCF-041": {
-          "threat": "Unnatural Fire Regimes",
+          "threat": "Regimi di fuoco innaturali",
           "description": "Gli incendi che bruciano troppo frequentemente impediscono alla Protea a crescita lenta di raggiungere la maturità.",
           "guardian": "Gestione ecologica degli incendi"
         }
@@ -1185,14 +1185,14 @@
       "nahiaraSynthesis": "Cattleya trianae si integra nell'universo Nahiara, valutato 20/25 (Stabile) nella Misura Nahiara. L'orchidea di Natale della Colombia è uno dei fiori nazionali più squisitamente belli di AquaMundi. Essendo una specie di foresta nebulosa, funge da indicatore sentinella della salute dell’ecosistema andino: il suo declino rispecchia la più ampia crisi della biodiversità montana tropicale.",
       "scorfidon": {
         "SCF-050": {
-          "threat": "Deforestation",
+          "threat": "Deforestazione",
           "description": "La perdita dell'habitat primario della foresta pluviale rimuove gli alberi ospiti da cui dipendono queste epifite.",
-          "guardian": "Cloud Forest Conservation"
+          "guardian": "Conservazione della foresta nebulosa"
         },
         "SCF-051": {
-          "threat": "Illegal Collection",
+          "threat": "Raccolta illegale",
           "description": "Bracconaggio di esemplari selvatici per il commercio orticolo al mercato nero.",
-          "guardian": "Ethical Cultivation"
+          "guardian": "Coltivazione etica"
         }
       }
     },
@@ -1217,19 +1217,19 @@
       },
       "conservationStatus": "Minima preoccupazione (LC): Lista rossa IUCN. Le popolazioni sono stabili in tutto il bacino del Plata.",
       "mainThreats": "Il drenaggio delle zone umide e la canalizzazione dei fiumi interrompono gli habitat ripariali; urbanizzazione delle rive del fiume Río de la Plata; inondazioni e cicli di siccità causati dal clima che influiscono sull’insediamento delle piantine.",
-      "pfnoClassification": "Official National Flower",
+      "pfnoClassification": "Fiore nazionale ufficiale",
       "relevantPollinator": "Trochilidae (colibrì) - impollinati principalmente dallo smeraldo dal ventre scintillante (Chlorostilbon lucidus) e dal colibrì dorato (Hylocharis chrysura). Visitato anche dalle grandi api Xylocopa.",
       "nahiaraSynthesis": "Erythrina crista-galli si integra nell'universo Nahiara, valutata 19/25 (Stabile) nella Misura Nahiara. Il ceibo argentino unisce la mitologia indigena Guaraní e l'identità nazionale moderna. Essendo un albero delle zone umide, è un indicatore della salute dell'ecosistema del Río de la Plata e una specie fondamentale per i corridoi migratori dei colibrì.",
       "scorfidon": {
         "SCF-070": {
-          "threat": "Riverbank Erosion",
+          "threat": "Erosione delle sponde del fiume",
           "description": "L'alterazione dei flussi fluviali lungo il delta del Paraná destabilizza l'habitat naturale della foresta a galleria del ceibo.",
-          "guardian": "Riparian Restoration"
+          "guardian": "Restauro ripariale"
         },
         "SCF-071": {
-          "threat": "Urban Expansion",
+          "threat": "Espansione urbana",
           "description": "Lo sgombero delle zone umide limita l'areale naturale dell'albero.",
-          "guardian": "Wetland Protection"
+          "guardian": "Protezione delle zone umide"
         }
       }
     },
@@ -1259,14 +1259,14 @@
       "nahiaraSynthesis": "Nymphaea caerulea si integra nell'universo Nahiara, valutata 21/25 (Stabile) nella Misura Nahiara. Il loto blu egiziano è uno dei fiori sacri più antichi della civiltà umana, un simbolo che collega la mitologia faraonica della creazione alla moderna scienza botanica. I suoi composti alcaloidi e il simbolismo divino lo rendono unico nel catalogo AquaMundi.",
       "scorfidon": {
         "SCF-080": {
-          "threat": "Loss of Flooding Cycles",
+          "threat": "Perdita di cicli di allagamento",
           "description": "Lo sbarramento del Nilo ha eliminato le inondazioni annuali che hanno ringiovanito naturalmente gli habitat.",
-          "guardian": "Hydrological Restoration"
+          "guardian": "Ripristino idrologico"
         },
         "SCF-081": {
-          "threat": "Water Pollution",
+          "threat": "Inquinamento idrico",
           "description": "Il deflusso agricolo e i rifiuti industriali avvelenano gli ambienti di acque poco profonde.",
-          "guardian": "River Purification"
+          "guardian": "Purificazione del fiume"
         }
       }
     },
@@ -1291,19 +1291,19 @@
       },
       "conservationStatus": "Minima preoccupazione (LC): Lista rossa IUCN. Ampiamente coltivato; stabili le popolazioni selvatiche nell’Asia tropicale.",
       "mainThreats": "Nessuna minaccia significativa per la conservazione delle popolazioni coltivate. Perdita di habitat selvatici nelle foreste tropicali; la domanda di composti sintetici profumati al gelsomino riduce gli incentivi alla coltivazione.",
-      "pfnoClassification": "Official National Flower",
+      "pfnoClassification": "Fiore nazionale ufficiale",
       "relevantPollinator": "Falene Sfinge (Sphingidae) di notte; Apis cerana (ape asiatica) e Trigona spp. (api senza pungiglione) durante il giorno. L'intensa fragranza notturna è un adattamento evolutivo all'impollinazione delle tarme.",
       "nahiaraSynthesis": "Il Jasminum sambac si integra nell'universo Nahiara, valutato 20/25 (Stabile) nella Misura Nahiara. Il Melati Putih indonesiano è uno dei fiori più culturalmente radicati nel sud-est asiatico: inseparabile dalla cerimonia nuziale giavanese, dalla spiritualità islamica e dall'identità indonesiana in migliaia di isole.",
       "scorfidon": {
         "SCF-090": {
-          "threat": "Chemical Farming",
+          "threat": "Agricoltura chimica",
           "description": "La moderna dipendenza dai prodotti chimici agricoli danneggia le popolazioni locali di insetti legati al fiore.",
-          "guardian": "Traditional Agriculture"
+          "guardian": "Agricoltura tradizionale"
         },
         "SCF-091": {
-          "threat": "Cultural Disconnection",
+          "threat": "Disconnessione culturale",
           "description": "Le generazioni più giovani si allontanano dalle cerimonie tradizionali che utilizzano i fiori.",
-          "guardian": "Cultural Education"
+          "guardian": "Educazione culturale"
         }
       }
     },
@@ -1328,19 +1328,19 @@
       },
       "conservationStatus": "Least Concern (LC): Lista Rossa IUCN per le specie coltivate. Diverse specie selvatiche di dalia endemiche degli altopiani messicani sono in fase di valutazione.",
       "mainThreats": "Perdita di habitat nei prati degli altipiani messicani a causa dell'espansione agricola; raccolta illegale di specie selvatiche rare; i cambiamenti climatici che colpiscono gli habitat ad alta quota e gli ecosistemi delle foreste nebulose; pressione di ibridazione sui pool genetici selvatici provenienti da esemplari coltivati.",
-      "pfnoClassification": "Official National Flower",
+      "pfnoClassification": "Fiore nazionale ufficiale",
       "relevantPollinator": "Bombus spp. (bombi) e Apis mellifera (api mellifere): il capolino composito aperto è una delle strutture più accessibili per gli impollinatori generalisti. Ampiamente visitato anche da farfalle (Papilio, Danaus), sirfidi (Syrphidae) e coleotteri.",
       "nahiaraSynthesis": "Dahlia pinnata si integra nell'universo Nahiara, valutata 21/25 (Stabile) nella Misura Nahiara. La dalia del Messico è il punto di origine di uno dei gruppi di fiori coltivati ​​più diversificati al mondo: dai giardini dei templi aztechi all'industria orticola globale. Essendo il centro della diversità genetica delle dalie del Messico, le popolazioni selvatiche sono una biblioteca genetica vivente essenziale per la futura selezione, conservazione e scienza botanica.",
       "scorfidon": {
         "SCF-160": {
-          "threat": "Tuber Poaching",
+          "threat": "Bracconaggio dei tuberi",
           "description": "La raccolta di tuberi messicani selvatici da parte di appassionati mette a rischio le variazioni genetiche originali.",
-          "guardian": "Gene Bank Protection"
+          "guardian": "Protezione della banca genetica"
         },
         "SCF-161": {
-          "threat": "Highland Degradation",
+          "threat": "Degrado degli altipiani",
           "description": "Conversione di foreste montane di pini e querce in terreni agricoli commerciali.",
-          "guardian": "Sustainable Land Use"
+          "guardian": "Uso sostenibile del territorio"
         }
       }
     }
