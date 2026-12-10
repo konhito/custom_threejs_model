@@ -1,7 +1,7 @@
 "use client";
 
 import dynamic from "next/dynamic";
-import { useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import Snowfall from "react-snowfall";
 import Navigation from "./Navigation";
 import PollinatorConference from "./PollinatorConference";
@@ -9,6 +9,7 @@ import ImageGallery from "./ImageGallery";
 import { BentoDemo } from "./BentoDemo";
 import CurvedLoop from "./CurvedLoop";
 import FieldOutro from "./FieldOutro";
+import PageLoader from "./PageLoader";
 import { MusicToggleButton } from "./MusicToggleButton";
 import { useTranslation } from "../lib/useTranslation";
 import styles from "./ExperienceIntro.module.css";
@@ -17,11 +18,46 @@ const IntroCanvas = dynamic(() => import("./ExperienceIntroGLB"), { ssr: false }
 const Globe = dynamic(() => import("./Globe"), { ssr: false });
 
 export default function ExperienceIntro() {
-  const [showCinematic, setShowCinematic] = useState(false);
+  const [showCinematic, setShowCinematic] = useState(null);
+  const [cinematicReady, setCinematicReady] = useState(false);
+  const [mountainReady, setMountainReady] = useState(false);
+  const [fontsReady, setFontsReady] = useState(false);
+  const [opened, setOpened] = useState(false);
   const [progress, setProgress] = useState(0);
   const [globeVisible, setGlobeVisible] = useState(false);
   const globeSectionRef = useRef(null);
   const { t, isLoading: translationsLoading } = useTranslation();
+  const markCinematicReady = useCallback(() => setCinematicReady(true), []);
+
+  useEffect(() => {
+    if (opened) return;
+    const timeout = window.setTimeout(() => setOpened(true), 12000);
+    return () => window.clearTimeout(timeout);
+  }, [opened]);
+  useEffect(() => {
+    if (opened || showCinematic !== false) return;
+    let active = true;
+    const mountain = new Image();
+    mountain.src = "/experience/mountain-mobile.webp";
+    const settle = () => { if (active) setMountainReady(true); };
+    mountain.decode().then(settle, settle);
+    return () => { active = false; };
+  }, [opened, showCinematic]);
+  useEffect(() => {
+    if (opened || translationsLoading) return;
+    let active = true;
+    Promise.allSettled([
+      document.fonts.load('2rem "Agustina Signature"', t("home.brandName")),
+      document.fonts.load('600 3rem "Cormorant Garamond"', `${t("home.heroTitle")} ${t("home.heroTitleLine2")}`),
+      document.fonts.load('italic 1.2rem "Cormorant Garamond"', t("home.heroSubtitle")),
+    ]).then(() => { if (active) setFontsReady(true); });
+    return () => { active = false; };
+  }, [opened, t, translationsLoading]);
+  useEffect(() => {
+    if (!translationsLoading && fontsReady && (showCinematic ? cinematicReady : showCinematic === false && mountainReady)) {
+      setOpened(true);
+    }
+  }, [cinematicReady, fontsReady, mountainReady, showCinematic, translationsLoading]);
   useEffect(() => {
     const desktop = window.matchMedia("(width > 700px) and (height > 500px)");
     const update = () => setShowCinematic(desktop.matches);
@@ -64,6 +100,7 @@ export default function ExperienceIntro() {
   const sceneOpacity = globeVisible ? 0 : 1 - sceneFade;
   return (
     <>
+      <PageLoader isLoading={!opened} />
       {showCinematic && <div className={styles.snow} aria-hidden="true" style={{ opacity: (1 - snowFade) * sceneOpacity }}>
         <Snowfall snowflakeCount={150} color="#dceaf4" radius={[0.25, 1.35]} speed={[0.12, 0.55]} wind={[-0.15, 0.2]} />
       </div>}
@@ -73,7 +110,7 @@ export default function ExperienceIntro() {
       </div>
       <main id="main-content" tabIndex={-1}>
       <section className={styles.experience}>
-        {showCinematic && <div className={styles.canvas} style={{ opacity: sceneOpacity }}><IntroCanvas /></div>}
+        {showCinematic && <div className={styles.canvas} style={{ opacity: sceneOpacity }}><IntroCanvas onReady={markCinematicReady} /></div>}
         <header className={styles.chrome} style={showCinematic ? { opacity: sceneOpacity } : undefined}>
           {!translationsLoading && <a href="/" className={styles.wordmark} aria-label={t("nav.homeAriaLabel")}>
             {t("home.brandName")}

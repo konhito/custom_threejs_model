@@ -8,10 +8,14 @@ import { KTX2Loader } from "three/examples/jsm/loaders/KTX2Loader.js";
 
 function SceneAsset({ onReady }) {
   const { gl, set, size, scene } = useThree();
-  const [asset, setAsset] = useState(null);
+  const [asset, setAsset] = useState();
+  const [backgroundReady, setBackgroundReady] = useState(false);
 
   useEffect(() => {
     let disposed = false;
+    let titleTexture;
+    setAsset(undefined);
+    setBackgroundReady(false);
     const loader = new GLTFLoader();
     const ktx2 = new KTX2Loader()
       .setTranscoderPath("/basis/")
@@ -21,6 +25,11 @@ function SceneAsset({ onReady }) {
       if (disposed) return texture.dispose();
       texture.colorSpace = THREE.SRGBColorSpace;
       scene.background = texture;
+      setBackgroundReady(true);
+    }, undefined, (error) => {
+      if (disposed) return;
+      console.error("AquaMundi Andes background failed to load", error);
+      setBackgroundReady(true);
     });
     loader.load("/experience/andes_c-Dtj79C6i.glb", (gltf) => {
       if (disposed) return;
@@ -63,19 +72,19 @@ function SceneAsset({ onReady }) {
         sprite.userData.titleAnchor = titleNode;
         gltf.scene.add(sprite);
         gltf.__titleSprite = sprite;
-        gltf.__titleTexture = texture;
+        titleTexture = texture;
       }
-      onReady?.();
       setAsset(gltf);
     }, undefined, (error) => {
+      if (disposed) return;
       console.error("AquaMundi Andes scene failed to load", error);
-      onReady?.();
+      setAsset(null);
     });
     return () => {
       disposed = true;
       if (scene.background?.isTexture) scene.background.dispose();
       scene.background = null;
-      if (asset?.__titleTexture) asset.__titleTexture.dispose();
+      titleTexture?.dispose();
       ktx2.dispose();
     };
   }, [gl, scene]);
@@ -92,6 +101,10 @@ function SceneAsset({ onReady }) {
     camera.updateProjectionMatrix();
     set({ camera });
   }, [asset, set, size.width, size.height]);
+
+  useEffect(() => {
+    if (asset !== undefined && backgroundReady) onReady?.();
+  }, [asset, backgroundReady, onReady]);
 
   useFrame((_, delta) => {
     if (!asset) return;
