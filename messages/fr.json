@@ -970,7 +970,9 @@
           "description": "Guerriers de feu sombres de morts infernales ardentes de flammes sans de loi réduisant ses domaines sauvages grandioses.",
           "guardian": "Gardien D'Une Vague Pure Submergente Du Sursaut et Équilibre Absolu Miracle des Terres des Océans. "
         }
-      }
+      },
+      "cultural": "La cantuta est la fleur nationale du Pérou, symbolisant la beauté et la résilience du peuple andin. Il représente le lien entre la nature et la culture des hauts plateaux.",
+      "conservation": "La cantuta est la fleur nationale du Pérou avec une forte signification culturelle. Mesure Nahiara : 21 / 25 (Stable)."
     },
     "tanzaniaClove": {
       "name": "Tansanie",
@@ -997,7 +999,9 @@
           "description": "Les maladies liées aux champignons déciment et ravagent fréqemment le cœur économique des plantations tout entières.",
           "guardian": "Protecteur Phytosanitaire Des Racines"
         }
-      }
+      },
+      "cultural": "Le clou de girofle est la fleur nationale de la Tanzanie, symbolisant le riche patrimoine épicé et l'abondance naturelle du pays. Il représente le lien entre les gens et la terre.",
+      "conservation": "Le clou de girofle est la fleur nationale de Tanzanie et revêt une importance économique et culturelle. Mesure Nahiara : 19/25 (Stable)."
     },
     "nicaraguaSacuanjoche": {
       "name": "Nicaragua",
@@ -1024,7 +1028,9 @@
           "description": "L'implacable rouille, due à des champignons tenaces, s'attaque furieusement à l'ampleur fabuleuse du feuillage et finit par décimer une majorité impitoyable de ses tissus vitaux lors des cycles critiques.",
           "guardian": "Veilleur Assidu Des Canopées Phytosanitaires Saines Et Combattant Antimycotique Protecteur"
         }
-      }
+      },
+      "cultural": "Le sacuanjoche est la fleur nationale du Nicaragua, symbolisant la beauté, la grâce et l'illumination spirituelle. Il représente la beauté tropicale et la richesse culturelle du pays.",
+      "conservation": "Le sacuanjoche est la fleur nationale du Nicaragua avec une forte signification culturelle. Mesure Nahiara : 20 / 25 (Stable)."
     },
     "jamaicaLignum": {
       "name": "Jamaïque",
@@ -1055,6 +1061,16 @@
           "threat": "Fléaux D'Exploitations Sans D’Ames De Cupidité Criminelle De La Folie Destructrices",
           "description": "Exactions sans pures aucunes pitié aux lourds d'immenses pur d’écarts des effrénées industrielles folies de massacres s'accaparant tout avec un but affreux sombre aux d’épuisements intolérables de ces miraculeuses beauté floristiques pur sans espoir ! ",
           "guardian": "Protecteurs Sans Peur Du Renouveau Des Sanctuaires Immortels Divins Protégés De Justice Inexorable ! "
+        },
+        "SCF-100": {
+          "threat": "Braconnage du bois",
+          "description": "Exploitation illégale d'arbres matures destinés à la sculpture et à des produits spécialisés en bois à haute densité.",
+          "guardian": "Patrouilles forestières"
+        },
+        "SCF-101": {
+          "threat": "Développement côtier",
+          "description": "Hôtels et infrastructures détruisant son habitat côtier rocheux et sec.",
+          "guardian": "Littoraux protégés"
         }
       }
     },
@@ -1087,6 +1103,16 @@
           "threat": "Fléaux D'Exploitations Sans D’Ames De Cupidité Criminelle De La Folie Destructrices",
           "description": "Exactions sans pures aucunes pitié aux lourds d'immenses pur d’écarts des effrénées l'éradications pure formidables sans pures gloire de pur considérations funestes de pure ! ",
           "guardian": "Protecteurs Sans Peur Du Renouveau Des Sanctuaires Immortels Divins Protégés De Justice Inexorable ! "
+        },
+        "SCF-110": {
+          "threat": "Campagnes d'herbicides",
+          "description": "Programmes agricoles vigoureux d’éradication ciblant la plante en tant que mauvaise herbe nuisible.",
+          "guardian": "Marges des pollinisateurs"
+        },
+        "SCF-111": {
+          "threat": "Homogénéisation de l'habitat",
+          "description": "Conversion de pâturages grossiers en champs agricoles modernes et uniformes.",
+          "guardian": "Réensauvagement"
         }
       }
     },
@@ -1119,6 +1145,252 @@
           "threat": "Fléaux D'Exploitations Sans D’Ames De Cupidité Criminelle De La Folie Destructrices",
           "description": "Exactions sans pures aucunes pitié aux lourds d'immenses pur d’écarts des effrénées industrielles folies de massacres ! ",
           "guardian": "Protecteurs Sans Peur Du Renouveau Des Sanctuaires Immortels Divins Protégés De Justice Inexorable ! "
+        }
+      },
+      "cultural": "Le bleuet est la fleur nationale de l'Allemagne, symbolisant la simplicité, la modestie et la campagne allemande. Elle était historiquement associée à la culture prussienne.",
+      "conservation": "Le bleuet est la fleur nationale de l'Allemagne. Mesure Nahiara : 19/25 (Stable)."
+    },
+    "canadaMaple": {
+      "name": "Canada",
+      "flowerName": "Feuille d'érable",
+      "morphology": {
+        "color": "Vert en été, devenant rouge vif, orange et doré en automne",
+        "shape": "Feuille palmée distinctive à 5 lobes",
+        "size": "Arbre à feuilles caduques de 20 à 40 m de haut",
+        "lifeCycle": "Écorce grise sillonnée et graines ailées appariées (samares)"
+      },
+      "habitat": "Forêts tempérées décidues et mixtes de l'est de l'Amérique du Nord ; prospère dans des sols bien drainés et fertiles avec des hivers froids et des étés chauds et humides — de la Nouvelle-Écosse au Manitoba et au sud jusqu'aux Appalaches.",
+      "distribution": "Originaire de l'est de l'Amérique du Nord; l'érable à sucre (Acer saccharum) est le principal érable au Canada. Dix espèces d’érables indigènes poussent partout au Canada, de la Colombie-Britannique à la Nouvelle-Écosse.",
+      "historicalOrigin": "La feuille d'érable est devenue un symbole de l'identité canadienne dès 1700. Les Canadiens français l'ont adoptée comme emblème au XIXe siècle. Il apparaît sur les pièces de monnaie canadiennes depuis 1876 et est devenu l'emblème central du drapeau canadien le 15 février 1965, remplaçant l'Union Jack et la fleur de lys française par un symbole typiquement canadien.",
+      "nationalStatus": "Symbole national du Canada — figure en bonne place sur le drapeau national depuis 1965.",
+      "traditionalUses": "Production de sirop d'érable (le Canada produit environ 70 % du sirop d'érable mondial à partir de la sève d'érable à sucre) ; bois d'œuvre : l'érable dur est apprécié pour la fabrication de meubles, de revêtements de sol et d'instruments de musique ; Les peuples autochtones utilisaient l’érable à des fins médicinales et comme source de nourriture bien avant l’arrivée des Européens. ornement culturel et décoration de festival.",
+      "conservationStatus": "Préoccupation mineure (LC) — Liste rouge de l'UICN. Les populations d’érable à sucre sont confrontées aux pressions du changement climatique et des pluies acides dans l’est du Canada.",
+      "mainThreats": "Les changements climatiques déplacent l’aire de production du sirop d’érable vers le nord ; les pluies acides épuisent les éléments nutritifs du sol dans les forêts de l'Est ; ravageurs envahissants (longicorne asiatique, papillon spongieux); développement urbain empiétant sur l’habitat forestier.",
+      "pfnoClassification": "Symbole culturel national",
+      "relevantPollinator": "Apis mellifera (abeille domestique) et Bombus spp. (bourdons) – les fleurs d’érable produisent un nectar abondant au début du printemps, vital pour les colonies hivernantes. Également important pour les abeilles maçonnes indigènes (Osmia spp.).",
+      "cultural": "La feuille d'érable est le symbole national déterminant du Canada, représentant la terre et ses habitants. Il a été adopté sur le drapeau national en 1965 et symbolise l'identité canadienne depuis plus de 300 ans.",
+      "conservation": "L'érable est le symbole national du Canada avec un fort héritage culturel et écologique. Mesure Nahiara : 20 / 25 (Stable).",
+      "nahiaraSynthesis": "Acer saccharum s'intègre dans l'univers Nahiara, évalué à 20/25 (Stable) dans la Mesure Nahiara. La feuille d'érable du Canada est l'un des symboles nationaux les plus immédiatement reconnus au monde. Sa profondeur culturelle – des traditions autochtones au drapeau national – et son rôle écologique en tant que producteur d’arbres forestiers clés et de sirop d’érable en font une espèce phare d’AquaMundi."
+    },
+    "southAfricaProtea": {
+      "name": "Afrique du Sud",
+      "flowerName": "Roi Protéa",
+      "botanicalFamily": "Protéacées",
+      "commonNames": "King Protea, Giant Protea, Honeypot",
+      "botanicalInfo": "Arbuste ligneux aux tiges épaisses et aux grandes feuilles vert foncé brillantes. Les capitules sont énormes, en forme de bol et entourés de bractées.",
+      "flowerDescription": "Le King Protea est la fleur nationale de l'Afrique du Sud, symbolisant la diversité et le courage. Il possède le plus gros capitule du genre.",
+      "culturalSignificance": "Il représente la beauté et la résilience de la terre. Son nom vient du dieu grec Protée en raison des nombreuses formes et couleurs des fleurs.",
+      "historicalOrigin": "Le roi Protea fait partie du royaume floral du Cap depuis des millions d’années. Elle a été officiellement déclarée fleur nationale de l'Afrique du Sud en 1976. Le genre Protea a été nommé par Carl Linnaeus d'après le dieu grec Proteus – qui pouvait changer de forme – reflétant l'extraordinaire variété au sein de la famille. La fleur figure sur les armoiries sud-africaines et sur l'insigne de l'équipe de cricket Proteas.",
+      "nationalStatus": "Fleur nationale officielle de l'Afrique du Sud depuis 1976 ; figure sur les pièces de monnaie et l'insigne de l'équipe nationale de cricket.",
+      "traditionalUses": "Fleur ornementale dans l’industrie mondiale des fleurs coupées ; Clé de voûte de l’écosystème du Fynbos pour les pollinisateurs locaux ; les graines consommées historiquement par les peuples autochtones ; le miel produit à partir du nectar de protéa est une spécialité du Cap.",
+      "habitat": "Arbustes de Fynbos sur sols acides et pauvres en nutriments dans les régions montagneuses et côtières du sud-ouest du Cap.",
+      "distribution": "Endémique de la région floristique du Cap en Afrique du Sud. Cultivée commercialement comme fleur coupée dans le monde entier, notamment en Australie, à Hawaï et en Israël.",
+      "morphology": {
+        "color": "Les bractées vont du rose pâle au pourpre foncé ; la masse centrale de la fleur est blanc argenté à rose",
+        "shape": "Énorme capitule composite en forme de bol à globe entouré de bractées rigides en forme de pétales",
+        "size": "Capitules de 12 à 30 cm de diamètre ; arbuste ligneux atteignant 1 à 2 m de haut",
+        "lifeCycle": "Arbuste ligneux à feuilles persistantes adapté pour survivre et se régénérer après les incendies de forêt"
+      },
+      "conservationStatus": "Préoccupation mineure (LC) à l’échelle mondiale – Liste rouge de l’UICN. Cependant, le Royaume Floral du Cap (biome Fynbos) est un hotspot mondial de biodiversité avec de nombreuses espèces apparentées menacées.",
+      "mainThreats": "Plantes exotiques envahissantes étouffant l’habitat du Fynbos ; régimes d'incendie inappropriés ; l'étalement urbain; le changement climatique modifiant les régimes de précipitations au Cap ; surcollecte pour le commerce des fleurs coupées.",
+      "pfnoClassification": "Fleur nationale officielle",
+      "relevantPollinator": "Sugarbirds (Promerops cafer) et sunbirds (Nectarinia spp.) – le King Protea est principalement pollinisé par les oiseaux. Également visité par les abeilles mellifères du Cap (Apis mellifera capensis).",
+      "nahiaraSynthesis": "Protea cynaroides s'intègre dans l'univers Nahiara, évalué à 21/25 (Stable) dans la Mesure Nahiara. Le King Protea est un symbole du royaume floral du Cap, l'un des six règnes végétaux du monde et le plus diversifié sur le plan botanique. En tant que fleur nationale de l'Afrique du Sud, elle fait le lien entre les anciennes lignées évolutives et les impératifs modernes de conservation.",
+      "scorfidon": {
+        "SCF-040": {
+          "threat": "Plantes exotiques envahissantes",
+          "description": "Les arbres envahissants à croissance rapide comme les pins et les caroncules surpassent le Protea pour l’eau et la lumière.",
+          "guardian": "Restauration de l'habitat"
+        },
+        "SCF-041": {
+          "threat": "Régimes d'incendie contre nature",
+          "description": "Des incendies trop fréquents empêchent le Protea, à croissance lente, d'atteindre sa maturité.",
+          "guardian": "Gestion écologique des incendies"
+        }
+      }
+    },
+    "colombiaOrchid": {
+      "name": "Colombie",
+      "flowerName": "Cattleya Trianae",
+      "botanicalFamily": "Orchidacées",
+      "commonNames": "Orchidée de Noël, Flor de Mayo",
+      "botanicalInfo": "Une orchidée épiphyte qui pousse sur les arbres des forêts nuageuses des Andes. Il produit de grandes fleurs parfumées.",
+      "flowerDescription": "L'orchidée Cattleya trianae est la fleur nationale de Colombie, choisie pour sa beauté et parce que les couleurs de son labelle (jaune, bleu et rouge) correspondent au drapeau colombien.",
+      "culturalSignificance": "Nommé d'après le botaniste colombien Jerónimo Triana, il représente la riche biodiversité de la Colombie, qui possède le plus d'espèces d'orchidées au monde.",
+      "historicalOrigin": "Déclarée fleur nationale de la Colombie le 16 octobre 1936. Nommée en l'honneur du Dr José Jerónimo Triana, un botaniste colombien pionnier du XIXe siècle. Le Cattleya trianae est également connu sous le nom d'orchidée de Noël (Orquídea de Navidad) car elle fleurit en décembre. La Colombie abrite plus de 4 000 espèces d'orchidées, soit plus que tout autre pays.",
+      "nationalStatus": "Fleur nationale officielle de la Colombie depuis 1936.",
+      "traditionalUses": "Culture ornementale et fleuristerie haut de gamme ; attraction écotouristique dans les forêts de nuages ​​; médecine traditionnelle par les communautés autochtones andines; salons et expositions internationaux d'orchidées.",
+      "habitat": "Forêts nuageuses andines et forêts de basse montagne ; pousse comme épiphyte sur les branches des arbres à des altitudes de 800 à 1 500 m.",
+      "distribution": "Endémique de Colombie, on le trouve principalement dans les départements de Magdalena, Cauca et Huila.",
+      "morphology": {
+        "color": "Pétales rose lilas doux avec une lèvre frangée spectaculaire présentant des marques violet foncé, jaune et rouge",
+        "shape": "Grande orchidée classique de forme zygomorphe avec trois sépales, deux larges pétales et une lèvre centrale ébouriffée frappante",
+        "size": "Fleurs de 15 à 20 cm de diamètre ; la plante forme des touffes atteignant 50 cm de haut",
+        "lifeCycle": "Plante vivace épiphyte à floraison majoritaire en hiver (vers décembre)"
+      },
+      "conservationStatus": "En danger (EN) — Liste rouge de l'UICN. Son habitat de forêt nuageuse est gravement menacé et les populations sauvages ont fortement diminué en raison d'une surexploitation.",
+      "mainThreats": "Déforestation des forêts nébuleuses andines pour l'agriculture et l'élevage de bétail ; collecte illégale pour le commerce des orchidées ; le changement climatique modifiant les microclimats des forêts nuageuses ; perte d'habitat due aux programmes d'éradication de la culture de la coca.",
+      "pfnoClassification": "Fleur nationale officielle — Espèces en voie de disparition",
+      "relevantPollinator": "Eulaema spp. (abeilles orchidées) - abeilles à longues langues qui sont les principaux pollinisateurs des orchidées Cattleya, collectant les composés parfumés des fleurs.",
+      "nahiaraSynthesis": "Cattleya trianae s'intègre dans l'univers Nahiara, évalué à 20/25 (Stable) dans la Mesure Nahiara. L'orchidée de Noël de Colombie est l'une des plus belles fleurs nationales d'AquaMundi. En tant qu’espèce de forêt nuageuse, elle sert d’indicateur sentinelle de la santé de l’écosystème andin – son déclin reflète la crise plus large de la biodiversité tropicale des montagnes.",
+      "scorfidon": {
+        "SCF-050": {
+          "threat": "Déforestation",
+          "description": "La perte de l'habitat primaire de la forêt nuageuse supprime les arbres hôtes dont dépendent ces épiphytes.",
+          "guardian": "Conservation de la forêt nuageuse"
+        },
+        "SCF-051": {
+          "threat": "Collecte illégale",
+          "description": "Braconnage de spécimens sauvages pour le commerce horticole au marché noir.",
+          "guardian": "Culture éthique"
+        }
+      }
+    },
+    "argentinaCeibo": {
+      "name": "Argentine",
+      "flowerName": "Ceibo",
+      "botanicalFamily": "Fabacées",
+      "commonNames": "Arbre corail Cockspur, Ceibo, Seibo",
+      "botanicalInfo": "Arbre à feuilles caduques atteignant 5 à 10 m, le ceibo produit de superbes fleurs rouge corail en forme de griffes en grappes. Il prospère le long des berges des rivières et des zones humides du bassin du Río de la Plata et est également l'arbre national de l'Uruguay.",
+      "flowerDescription": "Le ceibo est la fleur nationale de l'Argentine, déclarée en 1942. Ses fleurs pourpres vifs symbolisent la force, le courage et l'esprit passionné du peuple argentin.",
+      "culturalSignificance": "La légende raconte qu'Anaí, une femme guarani qui fut brûlée vive mais transformée en arbre ceibo, ses fleurs rouges représentant son esprit éternel. L’arbre est profondément ancré dans le folklore et l’identité argentins.",
+      "historicalOrigin": "Le ceibo a été déclaré fleur nationale de l'Argentine le 2 décembre 1942 par le décret présidentiel n° 138.974. C'est aussi l'arbre national de l'Uruguay (depuis 1966). Le peuple Guaraní a intégré le ceibo dans ses traditions orales bien avant la colonisation européenne. Le nom guarani « seibo » est antérieur au contact espagnol.",
+      "nationalStatus": "Fleur nationale officielle de l'Argentine depuis 1942 ; aussi l'arbre national de l'Uruguay.",
+      "traditionalUses": "Médecine traditionnelle guarani (écorce pour les affections cutanées) ; arbre ornemental le long des berges et des places ; bois utilisé pour la construction légère; fleurs riches en nectar importantes pour les colibris et les abeilles indigènes.",
+      "habitat": "Forêts galeries, zones humides et zones riveraines inondées saisonnièrement le long des fleuves Paraná, Uruguay et Paraguay.",
+      "distribution": "Originaire du bassin du Río de la Plata qui s'étend sur l'Argentine, l'Uruguay, le Brésil et le Paraguay. Largement planté comme arbre de rue ornemental dans le monde entier.",
+      "morphology": {
+        "color": "Carmin vibrant à rouge cramoisi",
+        "shape": "Fleurs zygomorphes distinctives en forme de griffes avec un grand pétale standard enveloppant la quille",
+        "size": "Fleurs de 5 cm de long en grandes grappes retombantes ; l'arbre à feuilles caduques atteint 5 à 10 m de haut",
+        "lifeCycle": "Arbre ligneux à feuilles caduques au tronc tordu et irrégulier qui fleurit au printemps et en été"
+      },
+      "conservationStatus": "Préoccupation mineure (LC) — Liste rouge de l'UICN. Les populations sont stables dans tout le bassin de la Plata.",
+      "mainThreats": "Le drainage des zones humides et la canalisation des rivières perturbent les habitats riverains ; urbanisation des rives du Río de la Plata ; Les cycles d’inondations et de sécheresse dus au climat affectent l’établissement des semis.",
+      "pfnoClassification": "Fleur nationale officielle",
+      "relevantPollinator": "Trochilidae (colibris) — principalement pollinisés par l'émeraude à ventre scintillant (Chlorostilbon lucidus) et le colibri doré (Hylocharis chrysura). Également visité par les grandes abeilles Xylocopa.",
+      "nahiaraSynthesis": "Erythrina crista-galli s'intègre dans l'univers Nahiara, évaluée à 19/25 (Stable) dans la Mesure Nahiara. Le ceibo argentin fait le lien entre la mythologie indigène guarani et l'identité nationale moderne. En tant qu'arbre des zones humides, c'est un indicateur de la santé de l'écosystème du Río de la Plata et une espèce clé pour les couloirs de migration des colibris.",
+      "scorfidon": {
+        "SCF-070": {
+          "threat": "Érosion des berges",
+          "description": "La modification du débit de la rivière le long du delta du Paraná déstabilise l'habitat naturel de la forêt-galerie du ceibo.",
+          "guardian": "Restauration riveraine"
+        },
+        "SCF-071": {
+          "threat": "Expansion urbaine",
+          "description": "Le défrichement des zones humides restreint l'aire de répartition naturelle de l'arbre.",
+          "guardian": "Protection des zones humides"
+        }
+      }
+    },
+    "egyptLotus": {
+      "name": "Egypte",
+      "flowerName": "Lotus Bleu",
+      "botanicalFamily": "Nymphéacées",
+      "commonNames": "Lotus bleu, nénuphar égyptien bleu, nénuphar bleu sacré",
+      "botanicalInfo": "Plante vivace aquatique aux feuilles flottantes et aux fleurs bleues en forme d'étoile qui s'élèvent au-dessus de la surface de l'eau. Il contient des alcaloïdes psychoactifs légers et était utilisé dans les cérémonies et la médecine égyptiennes anciennes.",
+      "flowerDescription": "Le lotus bleu, également connu sous le nom de nénuphar bleu, est la fleur emblématique de l'Égypte. Vénéré depuis l’Antiquité, il symbolise la création, la renaissance et le soleil : il s’épanouit à l’aube et se ferme au crépuscule.",
+      "culturalSignificance": "Sacré pour les anciens Égyptiens, le Lotus Bleu apparaît largement dans l’art des temples, les peintures des tombes et les hiéroglyphes. Il était associé au dieu solaire Ra et au mythe de la création, où le premier lotus émergeait des eaux primordiales.",
+      "historicalOrigin": "Le Lotus Bleu est sacré en Égypte depuis plus de 5 000 ans. Il apparaît dans les premiers textes hiéroglyphiques et peintures funéraires de l’Ancien Empire. Dans la cosmologie égyptienne, le mythe de la création décrit le premier lever de soleil émergeant d'un lotus flottant sur les eaux primordiales. La fleur était utilisée lors des cérémonies religieuses par les pharaons et représentée dans la tombe de Toutankhamon.",
+      "nationalStatus": "Fleur nationale emblématique de l'Égypte ; Symbole reconnu par l'UNESCO de la civilisation égyptienne antique.",
+      "traditionalUses": "Utilisation cérémoniale ancienne : pétales trempés dans du vin ou de l'eau comme doux relaxant dans le rituel pharaonique ; décoration des temples et offrandes aux dieux ; représenté dans l'art du papyrus et les hiéroglyphes ; utilisation moderne comme plante ornementale de jardin aquatique; recherche sur les alcaloïdes psychoactifs (nuciférine, apomorphine).",
+      "habitat": "Habitats d'eau douce peu profonds, lents ou stagnants – historiquement les marges d'inondation du Nil et des marais du delta.",
+      "distribution": "Originaire du système fluvial du Nil et de l’Afrique de l’Est au sens large. Il a largement disparu de son aire de répartition historique dans le bas Nil en raison de la gestion moderne de l'eau, bien qu'il survit dans des étangs contrôlés.",
+      "morphology": {
+        "color": "Pétales frappants pâles à bleu ciel, passant au blanc au centre, avec des étamines jaune doré brillant",
+        "shape": "Fleur radiale en forme d'étoile qui s'élève de 10 à 15 cm au-dessus de la surface de l'eau ; les feuilles sont flottantes, rondes et dentelées",
+        "size": "Fleurs de 10 à 15 cm de diamètre ; feuilles flottantes jusqu'à 40 cm de diamètre",
+        "lifeCycle": "Herbe aquatique vivace; on le sait, il ouvre ses fleurs le matin et les ferme au crépuscule"
+      },
+      "conservationStatus": "Quasi menacé (NT) — Liste rouge de l’UICN. Les populations sauvages du delta du Nil ont considérablement diminué en raison de la pollution et de la perte d'habitat.",
+      "mainThreats": "Pollution du Nil et ruissellement de produits chimiques agricoles détruisant les habitats aquatiques ; le drainage des zones humides du delta du Nil pour l'agriculture et le développement urbain ; le changement climatique réduisant les cycles de crue du Nil qui ont historiquement régénéré les habitats de lotus ; prélèvement excessif auprès des populations sauvages.",
+      "pfnoClassification": "Symbole culturel national — Fleur sacrée historique",
+      "relevantPollinator": "Scarabées (Scarabaeidae) – le Lotus bleu pratique la pollinisation thermogénique par les coléoptères, chauffant ses fleurs pour attirer les pollinisateurs, tout comme le Lotus sacré. Également pollinisé par Apis mellifera.",
+      "nahiaraSynthesis": "Nymphaea caerulea s'intègre dans l'univers Nahiara, évalué à 21/25 (Stable) dans la Mesure Nahiara. Le lotus bleu d'Égypte est l'une des plus anciennes fleurs sacrées de la civilisation humaine – un symbole qui relie la mythologie de la création pharaonique à la science botanique moderne. Ses composés alcaloïdes et sa symbolique divine le rendent unique dans le catalogue AquaMundi.",
+      "scorfidon": {
+        "SCF-080": {
+          "threat": "Perte des cycles d'inondation",
+          "description": "La construction de barrages sur le Nil a éliminé les inondations annuelles qui rajeunissaient naturellement les habitats.",
+          "guardian": "Restauration hydrologique"
+        },
+        "SCF-081": {
+          "threat": "Pollution de l'eau",
+          "description": "Le ruissellement agricole et les déchets industriels empoisonnent les eaux peu profondes.",
+          "guardian": "Purification de la rivière"
+        }
+      }
+    },
+    "indonesiaJasmine": {
+      "name": "Indonésie",
+      "flowerName": "Melati Putih",
+      "botanicalFamily": "Oléacées",
+      "commonNames": "Jasmin d'Arabie, Melati Putih",
+      "botanicalInfo": "Un petit arbuste à feuilles persistantes produisant des grappes de fleurs blanches cireuses intensément parfumées. Il fleurit toute l'année dans le climat tropical de l'Indonésie et est largement cultivé pour la parfumerie, le thé et les cérémonies.",
+      "flowerDescription": "Le Melati Putih (jasmin blanc) est la fleur nationale de l'Indonésie, symbolisant la pureté, la grâce et la simplicité. Elle est profondément ancrée dans les traditions et la vie quotidienne du peuple indonésien.",
+      "culturalSignificance": "Les guirlandes de jasmin sont incontournables dans les mariages javanais et sundanais, drapant les mariés. La fleur est offerte lors de cérémonies spirituelles et orne les espaces sacrés, représentant la sincérité et la dévotion éternelle.",
+      "historicalOrigin": "Melati Putih a été officiellement déclarée l'une des trois fleurs nationales de l'Indonésie le 5 juillet 1990 par décret présidentiel. Dans la culture de la cour javanaise, le jasmin est utilisé lors des cérémonies royales depuis plus de 1 000 ans. Le parfum du melati est utilisé pour oindre les palais du sultan à Yogyakarta et Solo.",
+      "nationalStatus": "L'une des trois fleurs nationales officielles de l'Indonésie (depuis 1990) — aux côtés de Moon Orchid et Giant Padma.",
+      "traditionalUses": "Guirlandes de mariage (ronce melati) drapant la mariée ; Offrandes rituelles javanaises et balinaises ; le thé au jasmin (teh melati) — le thé le plus populaire en Indonésie ; production d'absolu de jasmin naturel pour la parfumerie ; protection spirituelle en Kejawen (mysticisme javanais).",
+      "habitat": "Jardins tropicaux des plaines, cours de village et parcelles agricoles à travers l'archipel indonésien ; prospère dans une humidité élevée et une chaleur constante.",
+      "distribution": "Originaire d'Asie tropicale (probablement l'est de l'Himalaya ou le Bhoutan) ; introduit et naturalisé dans toute l'Indonésie il y a des siècles. Largement cultivé à Java pour les industries du thé et des huiles essentielles.",
+      "morphology": {
+        "color": "Fleurs d'un blanc pur et brillant, intensément aromatiques, qui jaunissent à mesure qu'elles se fanent",
+        "shape": "Forme de plateau (en forme de tube se terminant par des lobes plats étalés), généralement de 5 à 9 pétales lobés disposés en petites grappes",
+        "size": "Fleurs de 2,5 cm de diamètre ; petit arbuste brouillant à feuilles persistantes atteignant 0,5 à 3 m de haut",
+        "lifeCycle": "Arbuste tropical à feuilles persistantes qui fleurit continuellement tout au long de l'année"
+      },
+      "conservationStatus": "Préoccupation mineure (LC) — Liste rouge de l'UICN. Largement cultivé; les populations sauvages en Asie tropicale sont stables.",
+      "mainThreats": "Aucune menace significative pour la conservation des populations cultivées. Perte d'habitats sauvages dans les forêts tropicales ; la demande de composés synthétiques parfumés au jasmin réduit les incitations à la culture.",
+      "pfnoClassification": "Fleur nationale officielle",
+      "relevantPollinator": "Papillons Sphinx (Sphingidae) la nuit ; Apis cerana (abeille asiatique) et Trigona spp. (abeilles sans dard) pendant la journée. Le parfum nocturne intense est une adaptation évolutive pour la pollinisation des papillons de nuit.",
+      "nahiaraSynthesis": "Jasminum sambac s'intègre dans l'univers Nahiara, évalué à 20/25 (Stable) dans la Mesure Nahiara. Le Melati Putih d'Indonésie est l'une des fleurs les plus ancrées culturellement en Asie du Sud-Est – indissociable de la cérémonie de mariage javanaise, de la spiritualité islamique et de l'identité indonésienne à travers des milliers d'îles.",
+      "scorfidon": {
+        "SCF-090": {
+          "threat": "Agriculture chimique",
+          "description": "La dépendance moderne aux produits chimiques agricoles nuit aux populations locales d’insectes liées à la fleur.",
+          "guardian": "Agriculture traditionnelle"
+        },
+        "SCF-091": {
+          "threat": "Déconnexion culturelle",
+          "description": "Les jeunes générations s'éloignent des cérémonies traditionnelles utilisant les fleurs.",
+          "guardian": "Éducation culturelle"
+        }
+      }
+    },
+    "mexicoDahlia": {
+      "name": "Mexique",
+      "flowerName": "Dahlia",
+      "botanicalFamily": "Astéracées",
+      "commonNames": "Dahlia, Dahlia penné, Acocoxochitl",
+      "botanicalInfo": "Plante vivace tubéreuse de la famille des Astéracées avec plus de 40 espèces et des milliers de cultivars. Les fleurs vont des minuscules pompons aux fleurs en assiette dépassant 30 cm de diamètre, dans toutes les couleurs sauf le vrai bleu.",
+      "flowerDescription": "Le Dahlia est la fleur nationale du Mexique, déclarée en 1963. Originaire des hauts plateaux du Mexique et d'Amérique centrale, il éblouit par une gamme extraordinaire de couleurs, de formes et de tailles.",
+      "culturalSignificance": "Les Aztèques cultivaient les dahlias pour la nourriture, la médecine et les cérémonies bien avant l’arrivée des Européens. Les tiges creuses servaient de conduites d’eau. Aujourd'hui, la fleur est un fier symbole du patrimoine botanique et de la biodiversité mexicains.",
+      "historicalOrigin": "Les Aztèques appelaient le dahlia « Acocotli » ou « Cocoxochitl » (fleur à tige creuse) et le cultivaient pour la conduite d'eau, la nourriture et les médicaments. Les botanistes espagnols l'ont introduit en Europe au XVIIIe siècle. Il doit son nom au botaniste suédois Anders Dahl. Le Mexique l'a déclarée fleur nationale le 13 mai 1963.",
+      "nationalStatus": "Fleur nationale officielle du Mexique depuis 1963. Le Mexique est le centre d'origine et de diversité génétique de toutes les espèces de dahlia.",
+      "traditionalUses": "Source de nourriture aztèque (tubercules consommés) ; tiges creuses utilisées comme pailles et conduites d'eau; médecine traditionnelle pour traiter la fièvre et les affections cutanées ; plante de jardin ornementale dans le monde entier ; Décoration du Jour des Morts (Día de Muertos) aux côtés de soucis.",
+      "habitat": "Plateaux mexicains de haute altitude et prairies de montagne entre 1 500 et 3 500 m ; les sols volcaniques des forêts nuageuses de pins et de chênes d'Oaxaca, de Guerrero et du Chiapas ; à l'origine une plante de prairie de haute altitude qui prospère dans des sols volcaniques frais, bien drainés et riches en nutriments.",
+      "distribution": "Originaire du Mexique et d’Amérique centrale – le centre d’origine et de diversité génétique de plus de 40 espèces de dahlias sauvages. Aujourd'hui cultivé dans le monde entier dans les climats tempérés. Il existe plus de 20 000 cultivars de dahlia enregistrés dans le monde, tous dérivés d'espèces sauvages mexicaines.",
+      "morphology": {
+        "color": "Une diversité extraordinaire couvrant toutes les couleurs sauf le vrai bleu (blanc, jaune, orange, rouge, rose, violet, bicolore).",
+        "shape": "Capitule composite (capitule) avec des fleurons disques centraux entourés de fleurons ligulés.",
+        "size": "Fleurs allant des pompons de 2 cm aux fleurs d'assiette > 30 cm ; vivace tubéreuse de 0,3–2,5 m de haut.",
+        "lifeCycle": "Plante herbacée tubéreuse vivace ; meurt en hiver et repousse au printemps."
+      },
+      "conservationStatus": "Préoccupation mineure (LC) — Liste rouge de l'UICN pour les espèces cultivées. Plusieurs espèces sauvages de Dahlia endémiques des hautes terres mexicaines sont en cours d'évaluation.",
+      "mainThreats": "Perte d'habitat dans les prairies des hautes terres mexicaines due à l'expansion agricole ; collecte illégale d'espèces sauvages rares; le changement climatique affectant les habitats de haute altitude et les écosystèmes de forêts nuageuses ; pression d'hybridation sur les pools génétiques sauvages issus des échappées cultivées.",
+      "pfnoClassification": "Fleur nationale officielle",
+      "relevantPollinator": "Bombus spp. (bourdons) et Apis mellifera (abeilles domestiques) – le capitule composite ouvert est l’une des structures les plus accessibles pour les pollinisateurs généralistes. Également largement visité par les papillons (Papilio, Danaus), les syrphes (Syrphidae) et les coléoptères.",
+      "nahiaraSynthesis": "Dahlia pinnata s'intègre dans l'univers Nahiara, évalué à 21/25 (Stable) dans la Mesure Nahiara. Le dahlia du Mexique est à l'origine de l'un des groupes de fleurs cultivées les plus diversifiées au monde, des jardins des temples aztèques à l'industrie horticole mondiale. En tant que centre de diversité génétique des dahlias au Mexique, les populations sauvages constituent une bibliothèque génétique vivante essentielle à la sélection, à la conservation et à la science botanique futures.",
+      "scorfidon": {
+        "SCF-160": {
+          "threat": "Braconnage de tubercules",
+          "description": "La collecte de tubercules sauvages mexicains par des passionnés menace les variations génétiques originales.",
+          "guardian": "Protection de la banque de gènes"
+        },
+        "SCF-161": {
+          "threat": "Dégradation des hautes terres",
+          "description": "Conversion des forêts de pins et de chênes montagnards en terres agricoles commerciales.",
+          "guardian": "Utilisation durable des terres"
         }
       }
     }

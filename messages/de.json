@@ -890,6 +890,21 @@
           "threat": "Wasserverschmutzung",
           "description": "Verunreinigung durch chemische Einträge in natürliche und religiöse Gewässer.",
           "guardian": "Filterung und Reinheit"
+        },
+        "SCF-003": {
+          "threat": "Ausbeutung",
+          "description": "Überernte von Lotus-Rhizomen und -Samen für kommerzielle Zwecke; unkontrollierter Tourismus an den heiligen Lotusseen.",
+          "guardian": "Blumengerechtigkeit"
+        },
+        "SCF-004": {
+          "threat": "Unwissenheit",
+          "description": "Die städtische Bevölkerung verliert den Kontakt zu traditionellen Feuchtgebietsökosystemen und der kulturellen Bedeutung des Lotusanbaus.",
+          "guardian": "Bildung"
+        },
+        "SCF-005": {
+          "threat": "Absichtlicher Brand",
+          "description": "Das absichtliche Abbrennen von Feuchtgebietsrändern zur Landumwandlung zerstört Lotussamenbanken und Rhizomnetzwerke.",
+          "guardian": "Wasser"
         }
       }
     },
@@ -922,6 +937,11 @@
           "threat": "Urbaner Temperaturanstieg",
           "description": "Die sogenannten unnatürlichen Hitzeinseln in Städten stören den empfindlichen nächtlichen Rhythmus der Duftabgabe.",
           "guardian": "Wächter des Mikroklimas"
+        },
+        "SCF-061": {
+          "threat": "Überernte",
+          "description": "Das unkontrollierte Pflücken von Wildblumen zur Gewinnung ätherischer Öle verringert die natürliche Samenbildung.",
+          "guardian": "Nachhaltige Ernte"
         }
       }
     },
@@ -950,7 +970,9 @@
           "description": "Verdrängung nativer Schutzräume im Hochland.",
           "guardian": "Andine Regeneratoren"
         }
-      }
+      },
+      "cultural": "Die Cantuta ist Perus Nationalblume und symbolisiert die Schönheit und Widerstandsfähigkeit der Andenbevölkerung. Es stellt die Verbindung zwischen Natur und Kultur im Hochland dar.",
+      "conservation": "Die Cantuta ist Perus Nationalblume mit großer kultureller Bedeutung. Nahiara-Maß: 21/25 (stabil)."
     },
     "tanzaniaClove": {
       "name": "Tansania",
@@ -977,7 +999,9 @@
           "description": "Pilz-Krankheiten rauben den Plantagen oft ganze Lebensgrundlagen.",
           "guardian": "Hüter der Wurzelgesundheit"
         }
-      }
+      },
+      "cultural": "Die Gewürznelke ist Tansanias Nationalblume und symbolisiert das reiche Gewürzerbe und den natürlichen Reichtum des Landes. Es stellt die Verbindung zwischen Mensch und Land dar.",
+      "conservation": "Die Gewürznelke ist Tansanias Nationalblume mit wirtschaftlicher und kultureller Bedeutung. Nahiara-Maß: 19/25 (stabil)."
     },
     "nicaraguaSacuanjoche": {
       "name": "Nicaragua",
@@ -1004,7 +1028,9 @@
           "description": "Aggressiver Rostpilz zerstört alljährlich die Blätterkapazitäten der Kulturen.",
           "guardian": "Pilzfeindlicher Wächter der Trockenheit"
         }
-      }
+      },
+      "cultural": "Der Sacuanjoche ist Nicaraguas Nationalblume und symbolisiert Schönheit, Anmut und spirituelle Erleuchtung. Es repräsentiert die tropische Schönheit und den kulturellen Reichtum des Landes.",
+      "conservation": "Der Sacuanjoche ist Nicaraguas Nationalblume mit großer kultureller Bedeutung. Nahiara-Maß: 20/25 (stabil)."
     },
     "jamaicaLignum": {
       "name": "Jamaika",
@@ -1035,6 +1061,16 @@
           "threat": "Übertriebene Extraktion",
           "description": "Die hohe, dauerhafte Ausbeutung ließ starke natürliche Verknappung entstehen.",
           "guardian": "Wächter des alten Küstenholzes"
+        },
+        "SCF-100": {
+          "threat": "Holzwilderei",
+          "description": "Illegale Abholzung alter Bäume für Schnitzereien und spezielle Holzprodukte mit hoher Dichte.",
+          "guardian": "Waldpatrouillen"
+        },
+        "SCF-101": {
+          "threat": "Küstenentwicklung",
+          "description": "Hotels und Infrastruktur zerstören den natürlichen Lebensraum der felsigen, trockenen Küste.",
+          "guardian": "Geschützte Küsten"
         }
       }
     },
@@ -1067,6 +1103,16 @@
           "threat": "Übertriebene Unkrautbekämpfung",
           "description": "Ihre starke Fortpflanzungsfähigkeit und manchmal invasiven Merkmale außerhalb ihres heimischen Habitats führen zu ihrer weitverbreiteten blinden Ausrottung, wobei ihr Wert als effektive Nahrungsquelle im natürlichen Ökosystem oft übersehen wird.",
           "guardian": "Umsetzung gesetzlicher Schutzmaßnahmen zur Erhaltung der Vielfalt und zum Schutz nützlicher Pflanzen"
+        },
+        "SCF-110": {
+          "threat": "Herbizidkampagnen",
+          "description": "Energische landwirtschaftliche Tilgungsprogramme, die auf die Pflanze als schädliches Unkraut abzielen.",
+          "guardian": "Bestäuberränder"
+        },
+        "SCF-111": {
+          "threat": "Homogenisierung des Lebensraums",
+          "description": "Umwandlung von Magerweiden in einheitliche moderne landwirtschaftliche Felder.",
+          "guardian": "Wiederaufbau"
         }
       }
     },
@@ -1099,6 +1145,252 @@
           "threat": "Flächendeckende Ausrottung der Ackerränder und Herbizid-Dramatik",
           "description": "Massive chemische Säuberungen und die unkontrollierten landwirtschaftlichen Reinigungsbestrebungen für eine unkrautfreie Monokultur sind zur absoluten Hauptgefährdung dieser Pflanze herangewachsen.",
           "guardian": "Förderung vielseitigen Schutzes, Reduktion giftiger chemischer Ausrottungspraktiken und das konsequente Bewahren von Acker-Schutzstreifen."
+        }
+      },
+      "cultural": "Die Kornblume ist Deutschlands Nationalblume und symbolisiert Einfachheit, Bescheidenheit und die deutsche Landschaft. Es war historisch mit der preußischen Kultur verbunden.",
+      "conservation": "Die Kornblume ist Deutschlands Nationalblume. Nahiara-Maß: 19/25 (stabil)."
+    },
+    "canadaMaple": {
+      "name": "Kanada",
+      "flowerName": "Ahornblatt",
+      "morphology": {
+        "color": "Grün im Sommer, im Herbst leuchtend rot, orange und gold",
+        "shape": "Markantes 5-lappiges handförmiges Blatt",
+        "size": "Laubbaum, 20–40 m hoch",
+        "lifeCycle": "Grau gefurchte Rinde und gepaarte geflügelte Samen (Samaras)"
+      },
+      "habitat": "Gemäßigte Laub- und Mischwälder im Osten Nordamerikas; gedeiht auf gut durchlässigen, fruchtbaren Böden mit kalten Wintern und warmen, feuchten Sommern – von Nova Scotia bis Manitoba und südlich durch die Appalachen.",
+      "distribution": "Heimisch im Osten Nordamerikas; Der Zuckerahorn (Acer saccharum) ist der wichtigste Ahorn in Kanada. Zehn einheimische Ahornarten wachsen in ganz Kanada von British Columbia bis Nova Scotia.",
+      "historicalOrigin": "Das Ahornblatt wurde bereits im 18. Jahrhundert zum Symbol der kanadischen Identität. Französische Kanadier übernahmen es im 19. Jahrhundert als Emblem. Es erschien seit 1876 auf kanadischen Münzen und wurde am 15. Februar 1965 zum zentralen Emblem der kanadischen Flagge – es ersetzte den Union Jack und die französische Lilie durch ein einzigartiges kanadisches Symbol.",
+      "nationalStatus": "Nationales Symbol Kanadas – seit 1965 prominent auf der Nationalflagge abgebildet.",
+      "traditionalUses": "Ahornsirupproduktion (Kanada produziert etwa 70 % des weltweiten Ahornsirups aus Zuckerahornsaft); Holz – Hartahorn wird für Möbel, Fußböden und Musikinstrumente geschätzt; Indigene Völker verwendeten Ahorn lange vor dem Kontakt mit Europäern als Medizin und als Nahrungsquelle. kulturelle Verzierung und Festivaldekoration.",
+      "conservationStatus": "Least Concern (LC) – Rote Liste der IUCN. Die Zuckerahornpopulationen sind im Osten Kanadas durch den Klimawandel und den sauren Regen unter Druck geraten.",
+      "mainThreats": "Der Klimawandel verschiebt das Ahornsirup-Produktionsgebiet nach Norden; saurer Regen raubt den Böden in den östlichen Wäldern Nährstoffe; invasive Schädlinge (Asiatischer Laubholzbockkäfer, Schwammmotte); Stadtentwicklung, die in den Waldlebensraum eingreift.",
+      "pfnoClassification": "Nationales Kultursymbol",
+      "relevantPollinator": "Apis mellifera (Honigbiene) und Bombus spp. (Hummeln) – Ahornblüten produzieren im zeitigen Frühjahr reichlich Nektar, der für die Überwinterung von Völkern unerlässlich ist. Auch wichtig für einheimische Mauerbienen (Osmia spp.).",
+      "cultural": "Das Ahornblatt ist Kanadas prägendes Nationalsymbol und repräsentiert das Land und seine Leute. Es wurde 1965 in die Nationalflagge aufgenommen und symbolisiert seit über 300 Jahren die kanadische Identität.",
+      "conservation": "Der Ahorn ist Kanadas Nationalsymbol mit einem starken kulturellen und ökologischen Erbe. Nahiara-Maß: 20/25 (stabil).",
+      "nahiaraSynthesis": "Acer saccharum integriert sich in das Nahiara-Universum und wird im Nahiara-Maß mit 20/25 (stabil) bewertet. Kanadas Ahornblatt ist eines der bekanntesten Nationalsymbole der Welt. Seine kulturelle Tiefe – von indigenen Traditionen bis zur Nationalflagge – und seine ökologische Rolle als Schlüsselwaldbaum und Ahornsirupproduzent machen ihn zu einer Ankerart in AquaMundi."
+    },
+    "southAfricaProtea": {
+      "name": "Südafrika",
+      "flowerName": "König Protea",
+      "botanicalFamily": "Proteaceae",
+      "commonNames": "Königsprotea, Riesenprotea, Honeypot",
+      "botanicalInfo": "Ein verholzender Strauch mit dicken Stielen und großen, dunkelgrünen, glänzenden Blättern. Die Blütenköpfe sind riesig, schalenförmig und von Hochblättern umgeben.",
+      "flowerDescription": "Die Königsprotea ist Südafrikas Nationalblume und symbolisiert Vielfalt und Mut. Sie hat den größten Blütenkopf der Gattung.",
+      "culturalSignificance": "Es repräsentiert die Schönheit und Widerstandsfähigkeit des Landes. Der Name stammt vom griechischen Gott Proteus wegen der vielen Formen und Farben der Blüten.",
+      "historicalOrigin": "Die Königsprotea ist seit Millionen von Jahren Teil des Cape Floral Kingdom. Sie wurde 1976 offiziell zur Nationalblume Südafrikas erklärt. Die Gattung Protea wurde von Carl Linnaeus nach dem griechischen Gott Proteus benannt, der seine Form ändern konnte, was die außergewöhnliche Vielfalt innerhalb der Familie widerspiegelt. Die Blume ist auf dem südafrikanischen Wappen und dem Abzeichen der Proteas-Cricketmannschaft zu sehen.",
+      "nationalStatus": "Offizielle Nationalblume Südafrikas seit 1976; Merkmale auf Münzen und dem Abzeichen der Cricket-Nationalmannschaft.",
+      "traditionalUses": "Zierblumen in der globalen Schnittblumenindustrie; Grundstein des Fynbos-Ökosystems für lokale Bestäuber; Samen, die in der Vergangenheit von indigenen Völkern gegessen wurden; Aus Protea-Nektar hergestellter Honig ist eine Kapspezialität.",
+      "habitat": "Fynbos-Buschland auf sauren, nährstoffarmen Böden in Berg- und Küstenregionen des südwestlichen Kaps.",
+      "distribution": "Endemisch in der Cape Floristic Region in Südafrika. Wird weltweit kommerziell als Schnittblume angebaut, insbesondere in Australien, Hawaii und Israel.",
+      "morphology": {
+        "color": "Die Hochblätter reichen von blassrosa bis tiefrot; Die zentrale Blütenmasse ist silbrig-weiß bis rosa",
+        "shape": "Riesiger, schalen- bis kugelförmiger, zusammengesetzter Blütenkopf, umgeben von steifen, blütenblattartigen Hochblättern",
+        "size": "Blütenköpfe 12–30 cm breit; Der verholzende Strauch wird 1–2 m hoch",
+        "lifeCycle": "Immergrüner, verholzender Strauch, der an das Überleben und die Regeneration nach Waldbränden angepasst ist"
+      },
+      "conservationStatus": "Least Concern (LC) weltweit – Rote Liste der IUCN. Allerdings ist das Cape Floral Kingdom (Fynbos-Biom) ein globaler Biodiversitäts-Hotspot, in dem viele verwandte Arten bedroht sind.",
+      "mainThreats": "Invasive gebietsfremde Pflanzen ersticken den Lebensraum des Fynbos; unangemessene Feuerregime; Zersiedelung; der Klimawandel verändert die Niederschlagsmuster am Kap; Übersammlung für den Schnittblumenhandel.",
+      "pfnoClassification": "Offizielle Nationalblume",
+      "relevantPollinator": "Zuckervögel (Promerops cafer) und Nektarvögel (Nectarinia spp.) – die Königsprotea wird hauptsächlich von Vögeln bestäubt. Wird auch von Kaphonigbienen (Apis mellifera capensis) besucht.",
+      "nahiaraSynthesis": "Protea cynaroides integriert sich in das Nahiara-Universum, bewertet mit 21/25 (stabil) im Nahiara-Maß. Die Königsprotea ist ein Symbol des Cape Floral Kingdom, eines der sechs Pflanzenreiche der Welt und das botanisch vielfältigste. Als Südafrikas Nationalblume verbindet sie alte evolutionäre Abstammungslinien mit modernen Naturschutzanforderungen.",
+      "scorfidon": {
+        "SCF-040": {
+          "threat": "Invasive fremde Pflanzen",
+          "description": "Schnell wachsende invasive Bäume wie Kiefern und Akazien verdrängen die Protea um Wasser und Licht.",
+          "guardian": "Wiederherstellung des Lebensraums"
+        },
+        "SCF-041": {
+          "threat": "Unnatürliche Feuerregime",
+          "description": "Zu häufig brennende Brände verhindern, dass die langsam wachsende Protea ihre Reife erreicht.",
+          "guardian": "Ökologisches Brandmanagement"
+        }
+      }
+    },
+    "colombiaOrchid": {
+      "name": "Kolumbien",
+      "flowerName": "Cattleya trianae",
+      "botanicalFamily": "Orchideengewächse",
+      "commonNames": "Weihnachtsorchidee, Flor de Mayo",
+      "botanicalInfo": "Eine epiphytische Orchidee, die auf Bäumen in den Nebelwäldern der Anden wächst. Sie bringt große, duftende Blüten hervor.",
+      "flowerDescription": "Die Cattleya trianae-Orchidee ist die Nationalblume Kolumbiens. Sie wurde aufgrund ihrer Schönheit ausgewählt und weil die Farben ihrer Lippe (Gelb, Blau und Rot) zur kolumbianischen Flagge passen.",
+      "culturalSignificance": "Benannt nach dem kolumbianischen Botaniker Jerónimo Triana, repräsentiert es die reiche Artenvielfalt Kolumbiens, das die meisten Orchideenarten der Welt beherbergt.",
+      "historicalOrigin": "Am 16. Oktober 1936 zur Nationalblume Kolumbiens erklärt. Benannt zu Ehren von Dr. José Jerónimo Triana, einem bahnbrechenden kolumbianischen Botaniker des 19. Jahrhunderts. Die Cattleya trianae ist auch als Weihnachtsorchidee (Orquídea de Navidad) bekannt, da sie im Dezember blüht. In Kolumbien gibt es über 4.000 Orchideenarten – mehr als in jedem anderen Land.",
+      "nationalStatus": "Offizielle Nationalblume Kolumbiens seit 1936.",
+      "traditionalUses": "Zierpflanzenbau und hochwertige Floristik; Ökotourismus-Attraktion in Nebelwäldern; traditionelle Medizin durch indigene Andengemeinschaften; Internationale Orchideenschauen und Ausstellungen.",
+      "habitat": "Andennebelwälder und untere Bergwälder; wächst als Epiphyt auf Ästen in Höhenlagen von 800–1.500 m.",
+      "distribution": "Endemisch in Kolumbien, kommt hauptsächlich in den Departements Magdalena, Cauca und Huila vor.",
+      "morphology": {
+        "color": "Zarte lila-rosa Blütenblätter mit einer spektakulären Fransenlippe mit tiefvioletten, gelben und roten Markierungen",
+        "shape": "Große klassische zygomorphe Orchideenform mit drei Kelchblättern, zwei breiten Blütenblättern und einer markanten zentralen gerüschten Lippe",
+        "size": "Blüten 15-20 cm breit; Die Pflanze bildet bis zu 50 cm hohe Horste",
+        "lifeCycle": "Epiphytische Staude, die überwiegend im Winter blüht (ca. Dezember)"
+      },
+      "conservationStatus": "Gefährdet (EN) – Rote Liste der IUCN. Sein Lebensraum im Nebelwald ist stark bedroht und die Wildpopulationen sind aufgrund übermäßiger Sammlung stark zurückgegangen.",
+      "mainThreats": "Abholzung der Nebelwälder der Anden für Landwirtschaft und Viehzucht; illegale Sammlung für den Orchideenhandel; Klimawandel verändert das Mikroklima der Nebelwälder; Lebensraumverlust durch Programme zur Ausrottung des Kokaanbaus.",
+      "pfnoClassification": "Offizielle Nationalblume – Gefährdete Arten",
+      "relevantPollinator": "Eulaema spp. (Orchideenbienen) – langzüngige Bienen, die die Hauptbestäuber der Cattleya-Orchideen sind und Duftstoffe aus den Blüten sammeln.",
+      "nahiaraSynthesis": "Cattleya trianae integriert sich in das Nahiara-Universum und wird im Nahiara-Maß mit 20/25 (stabil) bewertet. Die kolumbianische Weihnachtsorchidee ist eine der schönsten Nationalblumen in AquaMundi. Als Nebelwaldart dient er als Wächterindikator für die Gesundheit des Andenökosystems – sein Rückgang spiegelt die umfassendere Krise der tropischen Bergbiodiversität wider.",
+      "scorfidon": {
+        "SCF-050": {
+          "threat": "Abholzung",
+          "description": "Durch den Verlust des primären Nebelwaldlebensraums werden die Wirtsbäume entfernt, von denen diese Epiphyten abhängig sind.",
+          "guardian": "Schutz des Nebelwaldes"
+        },
+        "SCF-051": {
+          "threat": "Illegale Sammlung",
+          "description": "Wilderei wilder Exemplare für den Schwarzmarkt im Gartenbau.",
+          "guardian": "Ethischer Anbau"
+        }
+      }
+    },
+    "argentinaCeibo": {
+      "name": "Argentinien",
+      "flowerName": "Ceibo",
+      "botanicalFamily": "Fabaceae",
+      "commonNames": "Cockspur-Korallenbaum, Ceibo, Seibo",
+      "botanicalInfo": "Der Ceibo ist ein Laubbaum, der eine Höhe von 5–10 m erreicht und auffällige korallenrote, klauenförmige Blüten in Büscheln bildet. Er gedeiht an Flussufern und Feuchtgebieten im gesamten Becken des Río de la Plata und ist außerdem der Nationalbaum Uruguays.",
+      "flowerDescription": "Der Ceibo ist Argentiniens Nationalblume und wurde 1942 erklärt. Seine leuchtend purpurroten Blüten symbolisieren die Stärke, den Mut und den leidenschaftlichen Geist des argentinischen Volkes.",
+      "culturalSignificance": "Die Legende erzählt von Anaí, einer Guaraní-Frau, die auf dem Scheiterhaufen verbrannt, aber in einen Ceibo-Baum verwandelt wurde, dessen rote Blüten ihren unsterblichen Geist symbolisieren. Der Baum ist tief mit der argentinischen Folklore und Identität verbunden.",
+      "historicalOrigin": "Der Ceibo wurde am 2. Dezember 1942 durch Präsidialdekret Nr. 138.974 zur Nationalblume Argentiniens erklärt. Es ist auch der Nationalbaum Uruguays (seit 1966). Das Volk der Guaraní hat den Ceibo schon lange vor der europäischen Kolonisierung in seine mündlichen Überlieferungen integriert. Der Guaraní-Name „Seibo“ geht auf den spanischen Kontakt zurück.",
+      "nationalStatus": "Offizielle Nationalblume Argentiniens seit 1942; auch der Nationalbaum Uruguays.",
+      "traditionalUses": "Traditionelle Guaraní-Medizin (Rinde gegen Hauterkrankungen); Zierbaum entlang von Flussufern und Plätzen; Holz für den Leichtbau; Nektarreiche Blüten, wichtig für Kolibris und einheimische Bienen.",
+      "habitat": "Galeriewälder, Feuchtgebiete und saisonal überflutete Uferzonen entlang der Flüsse Paraná, Uruguay und Paraguay.",
+      "distribution": "Heimisch im Einzugsgebiet des Río de la Plata, das Argentinien, Uruguay, Brasilien und Paraguay umfasst. Weltweit weit verbreitet als dekorativer Straßenbaum gepflanzt.",
+      "morphology": {
+        "color": "Leuchtendes Karminrot bis Purpurrot",
+        "shape": "Markante klauenartige, zygomorphe Blüten mit einem großen Standardblütenblatt, das den Kiel umhüllt",
+        "size": "Blüten 5 cm lang in großen, herabhängenden Trauben; Laubbaum wird 5–10 m hoch",
+        "lifeCycle": "Laubabwerfender, verholzender Baum mit einem gedrehten, unregelmäßigen Stamm, der im Frühling und Sommer blüht"
+      },
+      "conservationStatus": "Least Concern (LC) – Rote Liste der IUCN. Die Populationen sind im gesamten Plata-Becken stabil.",
+      "mainThreats": "Die Entwässerung von Feuchtgebieten und die Kanalisierung von Flüssen beeinträchtigen die Uferlebensräume. Urbanisierung der Flussufer des Río de la Plata; Klimabedingte Überschwemmungen und Dürrezyklen beeinträchtigen die Keimlingsbildung.",
+      "pfnoClassification": "Offizielle Nationalblume",
+      "relevantPollinator": "Trochilidae (Kolibris) – werden hauptsächlich vom Glitzerbauch-Smaragd (Chlorostilbon lucidus) und dem Goldkolibri (Hylocharis chrysura) bestäubt. Wird auch von großen Xylocopa-Bienen besucht.",
+      "nahiaraSynthesis": "Erythrina crista-galli integriert sich in das Nahiara-Universum und wird im Nahiara-Maß mit 19/25 (stabil) bewertet. Argentiniens Ceibo verbindet die Mythologie der indigenen Guaraní mit der modernen nationalen Identität. Als Feuchtgebietsbaum ist er ein Indikator für die Gesundheit des Ökosystems Río de la Plata und eine Schlüsselart für die Migrationskorridore von Kolibris.",
+      "scorfidon": {
+        "SCF-070": {
+          "threat": "Flussufererosion",
+          "description": "Veränderte Flussflüsse entlang des Paraná-Deltas destabilisieren den natürlichen Lebensraum des Ceibo-Galeriewaldes.",
+          "guardian": "Ufersanierung"
+        },
+        "SCF-071": {
+          "threat": "Stadterweiterung",
+          "description": "Durch die Rodung von Feuchtgebieten wird das natürliche Verbreitungsgebiet des Baumes eingeschränkt.",
+          "guardian": "Schutz von Feuchtgebieten"
+        }
+      }
+    },
+    "egyptLotus": {
+      "name": "Ägypten",
+      "flowerName": "Blauer Lotus",
+      "botanicalFamily": "Nymphaeaceae",
+      "commonNames": "Blauer Lotus, blaue ägyptische Seerose, heilige blaue Lilie",
+      "botanicalInfo": "Eine Wasserstaude mit schwimmenden Blättern und sternförmigen blauen Blüten, die über die Wasseroberfläche ragen. Es enthält milde psychoaktive Alkaloide und wurde in altägyptischen Zeremonien und in der Medizin verwendet.",
+      "flowerDescription": "Der Blaue Lotus, auch Blaue Seerose genannt, ist die ikonische Blume Ägyptens. Es wird seit der Antike verehrt und symbolisiert Schöpfung, Wiedergeburt und die Sonne – sie blüht im Morgengrauen und geht in der Abenddämmerung unter.",
+      "culturalSignificance": "Der Blaue Lotus war den alten Ägyptern heilig und kommt häufig in Tempelkunst, Grabmalereien und Hieroglyphen vor. Es wurde mit dem Sonnengott Ra und dem Schöpfungsmythos in Verbindung gebracht, in dem der erste Lotus aus Urgewässern auftauchte.",
+      "historicalOrigin": "Der Blaue Lotus ist in Ägypten seit über 5.000 Jahren heilig. Es erscheint in den frühesten Hieroglyphentexten und Grabmalereien aus dem Alten Reich. In der ägyptischen Kosmologie beschreibt der Schöpfungsmythos den ersten Sonnenaufgang, der aus einer Lotusblume hervorgeht, die auf Urgewässern schwimmt. Die Blume wurde von Pharaonen bei religiösen Zeremonien verwendet und im Grab von Tutanchamun abgebildet.",
+      "nationalStatus": "Ikonische Nationalblume Ägyptens; Von der UNESCO anerkanntes Symbol der altägyptischen Zivilisation.",
+      "traditionalUses": "Antike zeremonielle Verwendung – in Wein oder Wasser getränkte Blütenblätter als mildes Entspannungsmittel bei pharaonischen Ritualen; Tempeldekoration und Opfergabe an die Götter; dargestellt in Papyruskunst und Hieroglyphen; moderne Verwendung als Zierwassergartenpflanze; Erforschung psychoaktiver Alkaloide (Nuciferin, Apomorphin).",
+      "habitat": "Flache, träge oder stehende Süßwasserlebensräume – historisch gesehen die Überschwemmungsränder des Nils und der Delta-Sumpfgebiete.",
+      "distribution": "Heimisch im Nilsystem und im weiteren Osten Afrikas. Aufgrund der modernen Wasserbewirtschaftung wurde es aus seinem historischen Verbreitungsgebiet im unteren Nil weitgehend ausgerottet, überlebt jedoch in kontrollierten Teichen.",
+      "morphology": {
+        "color": "Auffällige blass- bis himmelblaue Blütenblätter, die in der Mitte weiß werden, mit leuchtend goldgelben Staubgefäßen",
+        "shape": "Sternförmige, strahlenförmige Blüte, die 10–15 cm über die Wasseroberfläche ragt; Die Blätter sind schwimmend, rund und gekerbt",
+        "size": "Blüten 10-15 cm breit; Schwimmblätter mit einem Durchmesser von bis zu 40 cm",
+        "lifeCycle": "Mehrjähriges Wasserkraut; Bekanntermaßen öffnet er seine Blüten morgens und schließt sie in der Abenddämmerung"
+      },
+      "conservationStatus": "Nahezu gefährdet (NT) – Rote Liste der IUCN. Die Wildpopulationen im Nildelta sind aufgrund von Umweltverschmutzung und Lebensraumverlust dramatisch zurückgegangen.",
+      "mainThreats": "Nilverschmutzung und landwirtschaftliche Chemikalienabflüsse zerstören aquatische Lebensräume; Trockenlegung von Feuchtgebieten im Nildelta für Landwirtschaft und Stadtentwicklung; der Klimawandel verringert die Überschwemmungszyklen des Nils, die in der Vergangenheit zur Regeneration von Lotuslebensräumen führten; Übersammlung aus Wildpopulationen.",
+      "pfnoClassification": "Nationales Kultursymbol – historische heilige Blume",
+      "relevantPollinator": "Skarabäuskäfer (Scarabaeidae) – Der Blaue Lotus praktiziert die thermogene Käferbestäubung, indem er seine Blüten erhitzt, um Bestäuber anzulocken, genau wie der Heilige Lotus. Wird auch von Apis mellifera bestäubt.",
+      "nahiaraSynthesis": "Nymphaea caerulea integriert sich in das Nahiara-Universum und wird im Nahiara-Maß mit 21/25 (stabil) bewertet. Der Blaue Lotus Ägyptens ist eine der ältesten heiligen Blumen der menschlichen Zivilisation – ein Symbol, das die pharaonische Schöpfungsmythologie mit der modernen botanischen Wissenschaft verbindet. Seine Alkaloidverbindungen und seine göttliche Symbolik machen es einzigartig im AquaMundi-Katalog.",
+      "scorfidon": {
+        "SCF-080": {
+          "threat": "Verlust von Überschwemmungszyklen",
+          "description": "Durch die Stauung des Nils wurden die jährlichen Überschwemmungen beseitigt, die zu einer natürlichen Verjüngung der Lebensräume führten.",
+          "guardian": "Hydrologische Wiederherstellung"
+        },
+        "SCF-081": {
+          "threat": "Wasserverschmutzung",
+          "description": "Landwirtschaftliche Abwässer und Industrieabfälle vergiften Flachwasserumgebungen.",
+          "guardian": "Flussreinigung"
+        }
+      }
+    },
+    "indonesiaJasmine": {
+      "name": "Indonesien",
+      "flowerName": "Melati Putih",
+      "botanicalFamily": "Oleaceae",
+      "commonNames": "Arabischer Jasmin, Melati Putih",
+      "botanicalInfo": "Ein kleiner immergrüner Strauch, der Büschel intensiv duftender, wachsartiger weißer Blüten bildet. Sie blüht das ganze Jahr über im tropischen Klima Indonesiens und wird häufig für Parfümerie-, Tee- und Zeremonienzwecke angebaut.",
+      "flowerDescription": "Der Melati Putih (Weißer Jasmin) ist Indonesiens Nationalblume und symbolisiert Reinheit, Anmut und Einfachheit. Es ist tief in den Traditionen und im täglichen Leben des indonesischen Volkes verankert.",
+      "culturalSignificance": "Jasmingirlanden sind bei javanischen und sundanesischen Hochzeiten unverzichtbar und bedecken Braut und Bräutigam. Die Blume wird in spirituellen Zeremonien geopfert und schmückt heilige Räume und symbolisiert Aufrichtigkeit und ewige Hingabe.",
+      "historicalOrigin": "Melati Putih wurde am 5. Juli 1990 per Präsidialdekret offiziell zu einer der drei Nationalblumen Indonesiens erklärt. In der javanischen Hofkultur wird Jasmin seit über 1.000 Jahren bei königlichen Zeremonien verwendet. Der Duft von Melati wird zur Salbung der Sultanspaläste in Yogyakarta und Solo verwendet.",
+      "nationalStatus": "Eine der drei offiziellen Nationalblumen Indonesiens (seit 1990) – neben Mondorchidee und Riesenpadma.",
+      "traditionalUses": "Hochzeitsgirlanden (ronce melati), die die Braut behängen; Javanische und balinesische Ritualopfer; Jasmintee (teh melati) – der beliebteste Tee in Indonesien; Herstellung von natürlichem Jasmin-Absolue für die Parfümerie; spiritueller Schutz in Kejawen (javanische Mystik).",
+      "habitat": "Tropische Tieflandgärten, Dorfhöfe und landwirtschaftliche Grundstücke im gesamten indonesischen Archipel; gedeiht bei hoher Luftfeuchtigkeit und konstanter Wärme.",
+      "distribution": "Heimisch im tropischen Asien (wahrscheinlich im östlichen Himalaya oder Bhutan); vor Jahrhunderten in ganz Indonesien eingeführt und eingebürgert. Wird in Java in großem Umfang für die Tee- und ätherische Ölindustrie angebaut.",
+      "morphology": {
+        "color": "Rein strahlend weiße, intensiv aromatische Blüten, die beim Verblühen gelb werden",
+        "shape": "Salverform (röhrenförmig mit flachen, ausgebreiteten Lappen endend), normalerweise 5-9-lappige Blütenblätter, die in kleinen Büscheln angeordnet sind",
+        "size": "Blüten 2,5 cm breit; kleiner immergrüner Kletterstrauch, der 0,5–3 m hoch wird",
+        "lifeCycle": "Immergrüner tropischer Strauch, der das ganze Jahr über ununterbrochen blüht"
+      },
+      "conservationStatus": "Least Concern (LC) – Rote Liste der IUCN. Weit verbreitet; Wildpopulationen im tropischen Asien stabil.",
+      "mainThreats": "Keine nennenswerte Erhaltungsgefahr für Kulturpopulationen. Verlust wilder Lebensräume in tropischen Wäldern; Die Nachfrage nach synthetischen Jasmin-Duftstoffen verringert die Anreize für den Anbau.",
+      "pfnoClassification": "Offizielle Nationalblume",
+      "relevantPollinator": "Sphinxmotten (Sphingidae) in der Nacht; Apis cerana (Asiatische Honigbiene) und Trigona spp. (stachellose Bienen) tagsüber. Der intensive Nachtduft ist eine evolutionäre Anpassung zur Mottenbestäubung.",
+      "nahiaraSynthesis": "Jasminum sambac integriert sich in das Nahiara-Universum und wird im Nahiara-Maßstab mit 20/25 (stabil) bewertet. Indonesiens Melati Putih ist eine der kulturell am stärksten verwurzelten Blumen Südostasiens – untrennbar mit der javanischen Hochzeitszeremonie, der islamischen Spiritualität und der indonesischen Identität auf Tausenden von Inseln verbunden.",
+      "scorfidon": {
+        "SCF-090": {
+          "threat": "Chemische Landwirtschaft",
+          "description": "Die moderne Abhängigkeit von Agrarchemikalien schadet den lokalen Insektenpopulationen, die an die Blume gebunden sind.",
+          "guardian": "Traditionelle Landwirtschaft"
+        },
+        "SCF-091": {
+          "threat": "Kulturelle Trennung",
+          "description": "Jüngere Generationen entfernen sich von traditionellen Zeremonien, bei denen Blumen verwendet werden.",
+          "guardian": "Kulturelle Bildung"
+        }
+      }
+    },
+    "mexicoDahlia": {
+      "name": "Mexiko",
+      "flowerName": "Dahlie",
+      "botanicalFamily": "Asteraceae",
+      "commonNames": "Dahlie, gefiederte Dahlie, Acocoxochitl",
+      "botanicalInfo": "Eine mehrjährige Knollenpflanze aus der Familie der Korbblütler (Asteraceae) mit über 40 Arten und Tausenden von Sorten. Die Blüten reichen von winzigen Pompons bis hin zu Tellerblüten mit einem Durchmesser von mehr als 30 cm und sind in allen Farben außer echtem Blau erhältlich.",
+      "flowerDescription": "Die Dahlie ist die Nationalblume Mexikos und wurde 1963 erklärt. Sie stammt aus dem Hochland von Mexiko und Mittelamerika und besticht durch eine außergewöhnliche Vielfalt an Farben, Formen und Größen.",
+      "culturalSignificance": "Die Azteken kultivierten Dahlien als Nahrungsmittel, als Medizin und für Zeremonien, lange bevor sie mit Europa in Berührung kamen. Die hohlen Stiele wurden als Wasserpfeifen verwendet. Heute ist die Blume ein stolzes Symbol des mexikanischen botanischen Erbes und der Artenvielfalt.",
+      "historicalOrigin": "Die Azteken nannten die Dahlie „Acocotli“ oder „Cocoxochitl“ (Blume mit hohlem Stiel) und kultivierten sie für die Herstellung von Wasserleitungen, Nahrungsmitteln und Medikamenten. Spanische Botaniker brachten es im 18. Jahrhundert nach Europa. Es wurde nach dem schwedischen Botaniker Anders Dahl benannt. Mexiko erklärte sie am 13. Mai 1963 zur Nationalblume.",
+      "nationalStatus": "Offizielle Nationalblume Mexikos seit 1963. Mexiko ist das Ursprungszentrum und die genetische Vielfalt aller Dahlienarten.",
+      "traditionalUses": "Aztekische Nahrungsquelle (gefressene Knollen); hohle Stiele, die als Trinkhalme und Wasserpfeifen verwendet werden; traditionelle Medizin zur Behandlung von Fieber und Hauterkrankungen; Ziergartenpflanze weltweit; Dekoration zum Tag der Toten (Día de Muertos) neben Ringelblumen.",
+      "habitat": "Hochgelegenes mexikanisches Hochland und Bergwiesen zwischen 1.500 und 3.500 m; vulkanische Böden in Kiefern-Eichen-Nebelwäldern von Oaxaca, Guerrero und Chiapas; ursprünglich eine hochgelegene Wiesenpflanze, die auf kühlen, gut durchlässigen und nährstoffreichen Vulkanböden gedeiht.",
+      "distribution": "Heimisch in Mexiko und Mittelamerika – dem Zentrum des Ursprungs und der genetischen Vielfalt aller über 40 wilden Dahlienarten. Wird heute weltweit in gemäßigten Klimazonen angebaut. Weltweit gibt es über 20.000 registrierte Dahliensorten, die alle von mexikanischen Wildarten abstammen.",
+      "morphology": {
+        "color": "Außergewöhnliche Vielfalt, die alle Farben außer echtem Blau umfasst (Weiß, Gelb, Orange, Rot, Rosa, Lila, zweifarbig).",
+        "shape": "Zusammengesetzter Blütenkopf (Capitulum) mit zentralen Scheibenblüten, umgeben von Zungenblüten.",
+        "size": "Blüten von 2 cm großen Pompons bis zu Tellerblüten >30 cm; Knollenartige Staude, 0,3–2,5 m hoch.",
+        "lifeCycle": "Staude, krautige Knollenpflanze; stirbt im Winter ab und treibt im Frühjahr neu aus."
+      },
+      "conservationStatus": "Least Concern (LC) – Rote Liste der IUCN für Kulturarten. Mehrere wilde Dahlienarten, die im mexikanischen Hochland endemisch sind, werden derzeit geprüft.",
+      "mainThreats": "Lebensraumverlust in mexikanischen Hochlandwiesen durch landwirtschaftliche Expansion; illegale Sammlung seltener Wildarten; Klimawandel, der sich auf hochgelegene Lebensräume und Nebelwaldökosysteme auswirkt; Hybridisierungsdruck auf wilde Genpools durch kultivierte Triebe.",
+      "pfnoClassification": "Offizielle Nationalblume",
+      "relevantPollinator": "Bombus spp. (Hummeln) und Apis mellifera (Honigbienen) – der offene Korbblütenkopf ist eine der am besten zugänglichen Strukturen für allgemeine Bestäuber. Auch von Schmetterlingen (Papilio, Danaus), Schwebfliegen (Syrphidae) und Käfern häufig besucht.",
+      "nahiaraSynthesis": "Dahlia pinnata integriert sich in das Nahiara-Universum und wird im Nahiara-Maß mit 21/25 (stabil) bewertet. Mexikos Dahlie ist der Ursprungsort einer der vielfältigsten Kulturblumengruppen der Welt – von aztekischen Tempelgärten bis hin zur globalen Gartenbauindustrie. Als Mexikos Zentrum der genetischen Vielfalt der Dahlien stellen Wildpopulationen eine lebendige genetische Bibliothek dar, die für zukünftige Züchtung, Erhaltung und botanische Wissenschaft unerlässlich ist.",
+      "scorfidon": {
+        "SCF-160": {
+          "threat": "Knollenwilderei",
+          "description": "Das Sammeln wilder mexikanischer Knollen durch Liebhaber gefährdet ursprüngliche genetische Variationen.",
+          "guardian": "Schutz der Genbank"
+        },
+        "SCF-161": {
+          "threat": "Hochlandzerstörung",
+          "description": "Umwandlung montaner Kiefern- und Eichenwälder in kommerzielle Agrarflächen.",
+          "guardian": "Nachhaltige Landnutzung"
         }
       }
     }
