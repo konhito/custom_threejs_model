@@ -607,6 +607,20 @@ const GlowingOrb = ({ className, color = "blue", delay = 0, size = "md" }) => {
   );
 };
 
+function localizedField(t, flower, field, fallback) {
+  const detailKey = `flowerProfiles.profiles.${flower.translationKey}.${field}`;
+  const detail = t(detailKey);
+  if (detail && detail !== detailKey) return detail;
+
+  const fieldKey = `countries.${flower.translationKey}.${field}`;
+  const value = t(fieldKey);
+  if (!value || value === fieldKey) return fallback;
+  if (typeof value === "object") {
+    return Object.values(value).filter((part) => typeof part === "string").join(" · ") || fallback;
+  }
+  return value;
+}
+
 // Flower 3D Model Viewer Component
 function Flower3DViewer({ flower, t, isActive = false }) {
   const flowerCanvasRef = useRef(null);
@@ -614,19 +628,7 @@ function Flower3DViewer({ flower, t, isActive = false }) {
   const [flowerError, setFlowerError] = useState(null);
   const [isMounted, setIsMounted] = useState(false);
 
-  // Translation helper — uses the same pattern as Globe.js:
-  // countries.<translationKey>.<fieldName>, fallback to raw flower data
-  const tField = (fieldName, fallback) => {
-    if (!flower.translationKey) return fallback;
-    const key = `countries.${flower.translationKey}.${fieldName}`;
-    const translated = t(key);
-    // If next-intl returns the key itself (untranslated), fall back to English data
-    if (!translated || translated === key) return fallback;
-    // Some locale files store rich objects (e.g., morphology breakdown).
-    // This view expects plain text, so keep fallback string to avoid React child errors.
-    if (typeof translated === "object") return fallback;
-    return translated;
-  };
+  const tField = (field, fallback) => localizedField(t, flower, field, fallback);
 
   useEffect(() => {
     setIsMounted(true);
@@ -842,13 +844,13 @@ function Flower3DViewer({ flower, t, isActive = false }) {
               className="text-3xl lg:text-4xl font-bold text-gray-900"
               style={{ fontFamily: '"Cormorant Garamond", serif' }}
             >
-              {flower.commonName}
+              {tField('flowerName', flower.commonName)}
             </h2>
             <p className="text-sm text-gray-600 italic">
               <em>{flower.scientificName}</em>
             </p>
             <p className="text-xs text-gray-500 mt-1">
-              {flower.country}
+              {tField('name', flower.country)}
             </p>
           </div>
         </div>
@@ -1041,14 +1043,14 @@ function Flower3DViewer({ flower, t, isActive = false }) {
                     <div className="flex items-center justify-between mb-2">
                       <div className="flex items-center gap-2">
                         <span className="text-xs font-mono text-gray-400">{entry.code}</span>
-                        <span className="text-sm font-bold text-gray-800">{entry.threat}</span>
+                        <span className="text-sm font-bold text-gray-800">{tField(`scorfidon.${entry.code}.threat`, entry.threat)}</span>
                       </div>
-                      <span className="text-xs font-bold text-red-600">{entry.impact} petals</span>
+                      <span className="text-xs font-bold text-red-600">{entry.impact} {t('flowerProfiles.ui.petals')}</span>
                     </div>
-                    <p className="text-xs text-gray-600 mb-2">{entry.description}</p>
+                    <p className="text-xs text-gray-600 mb-2">{tField(`scorfidon.${entry.code}.description`, entry.description)}</p>
                     <div className="flex items-center gap-2 bg-emerald-50 rounded-lg px-3 py-2 border border-emerald-100">
-                      <span className="text-xs text-emerald-700">🛡️ {entry.guardian}</span>
-                      <span className="text-xs font-bold text-emerald-600 ml-auto">+{entry.guardianPower} petals</span>
+                      <span className="text-xs text-emerald-700">🛡️ {tField(`scorfidon.${entry.code}.guardian`, entry.guardian)}</span>
+                      <span className="text-xs font-bold text-emerald-600 ml-auto">+{entry.guardianPower} {t('flowerProfiles.ui.petals')}</span>
                     </div>
                   </div>
                 ))}
@@ -1110,10 +1112,11 @@ export default function FlowersPage() {
     const query = normalizeCatalogSearch(searchQuery);
     if (!query) return null;
     return FLOWERS_DATA.filter((flower) =>
-      [flower.sanCode, flower.scientificName, flower.commonName, flower.country]
+      [flower.sanCode, flower.scientificName, flower.commonName, flower.country,
+        localizedField(t, flower, "flowerName", flower.commonName), localizedField(t, flower, "name", flower.country)]
         .some(value => normalizeCatalogSearch(value).includes(query))
     );
-  }, [searchQuery]);
+  }, [searchQuery, t]);
 
   if (isLoading) {
     return (
@@ -1301,7 +1304,7 @@ export default function FlowersPage() {
               </div>
               {filteredFlowers !== null && (
                 <p role="status" className="text-center text-sm text-gray-600 mt-3">
-                  {filteredFlowers.length} {filteredFlowers.length === 1 ? 'flower' : 'flowers'} found
+                  {t(filteredFlowers.length === 1 ? 'flowerProfiles.ui.resultOne' : 'flowerProfiles.ui.resultMany', { count: filteredFlowers.length })}
                 </p>
               )}
             </motion.div>

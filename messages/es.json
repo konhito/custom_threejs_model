@@ -842,7 +842,8 @@
           "description": "La producción industrial de flores cortadas limita la diversidad genética.",
           "guardian": "Diversidad de Cultivos"
         }
-      }
+      },
+      "cultural": "El clavel simboliza el amor verdadero, la pasión y la resiliencia. Desde el siglo XVI ha estado vinculado a la realeza española y hoy es inseparable del flamenco, las fiestas populares y la identidad mediterránea."
     },
     "indiaLotus": {
       "name": "India",
@@ -894,7 +895,8 @@
           "description": "La quema deliberada de los márgenes húmedos para apropiación territorial arrasa los bancos de almacenamiento de semillas y el entramado rizomático originario de la zona.",
           "guardian": "Agua"
         }
-      }
+      },
+      "cultural": "Sagrado en el hinduismo y el budismo, el loto representa la belleza divina, la pureza y el despertar espiritual. Se eleva desde aguas turbias para florecer magníficamente, simbolizando el viaje de la oscuridad a la luz."
     },
     "pakistanJasmine": {
       "name": "Pakistán",
@@ -931,7 +933,8 @@
           "description": "Arranque despiadado salvaje inescrupuloso y devastador rapaz ciego mutilante siega aniquilación incontrolado mermando recolección desregulada indiscriminado irresponsable arrasamiento aborigen furtivo extrayendo codicioso recolección impune furtiva campestre mermante arrancando suntuarias de recolección rural masivo saqueador floral despoblante despampanante floración silvestre virgen e industrias en afán botánico extractor de costosas para el aceite el esencial aromático originario acaparando exótico mutilando mermando empobreciendo y castrando trágicamente impidiendo la merma natural endémica nativa mermante limitadora estrangula truncadora originaria mermando biótica eclosión nativa truncamiento seminal generacional germinación biológica endémica y mermando frustrante floración futura y aborta imposibilita frenando la exótica asombrosa diseminación perpetuante biótica natural y originaria fecunda simiente y semilla exótica del esparcimiento botánico natural asilvestrado natural genésica y biológico engarce polinizante exótico mermante asombroso estancamiento germinante botánico AquaMundi.",
           "guardian": "Equilibrio Sostenido Ponderado Justo Sostenible Integrador Atávico Ecológico de Recolección Orgánica Cosecha Prudencial Agroecología Regenerativa Responsable Moderada e Integracionista de Recursos Renovados Naturales Perdurables Vitales Armónicos Equitativos Equilibrados y Amparo Vital Regenerador AquaMundi Ético y Cíclico Preservacionista."
         }
-      }
+      },
+      "cultural": "El jazmín ocupa un lugar especial en la cultura paquistaní y se utiliza a menudo en ceremonias religiosas y celebraciones tradicionales. Simboliza pureza, gracia, belleza y pureza espiritual."
     },
     "peruCantuta": {
       "name": "Perú",
@@ -956,7 +959,7 @@
       "nahiaraSynthesis": "Cantua buxifolia se integra referencial 21/25 (Estable)."
     },
     "tanzaniaClove": {
-      "name": "Tanzania",
+      "name": "tanzanía",
       "flowerName": "Clavo",
       "morphology": {
         "color": "Pétalos encarnados albergando núcleos crudos.",
@@ -979,7 +982,7 @@
     },
     "nicaraguaSacuanjoche": {
       "name": "Nicaragua",
-      "flowerName": "Sacuanjoche",
+      "flowerName": "sacuanjoche",
       "morphology": {
         "color": "Albo impoluto purísimo despuntando grana rubí e irisando centro del asombroso amarillo exótico botánico pálido exultante de cera.",
         "shape": "Fragante asombrosa abigarrada exótica silvestre asilvestrada andina corola cerosa retorcida sutil pálida grácil espiral flor.",
@@ -1001,7 +1004,7 @@
     },
     "jamaicaLignum": {
       "name": "Jamaica",
-      "flowerName": "Lignum Vitae",
+      "flowerName": "Línea vitae",
       "botanicalFamily": "Zygophyllaceae",
       "commonNames": "Árbol de la Vida, Guayacán, Lignum Vitae",
       "botanicalInfo": "Tardío exótico asombroso pletórico exultante leñoso andalus perenne floresta mística atávica rumbosa de portento caribe botánico y resina pletórica.",
@@ -1034,7 +1037,8 @@
           "description": "El afán edificador asuela andalus la roca cárstica botánica florística originaria selvática coralina costera y nativa refugio atávico florístico original.",
           "guardian": "Costa Prístina"
         }
-      }
+      },
+      "cultural": "El palo santo es la flor nacional de Jamaica y simboliza la fuerza, la resistencia y el patrimonio natural de la isla."
     },
     "scotlandThistle": {
       "name": "Escocia",
@@ -1071,7 +1075,8 @@
           "description": "Conversión de pastizales irregulares en modernos campos agrícolas uniformes.",
           "guardian": "Regeneración Silvestre"
         }
-      }
+      },
+      "cultural": "El cardo es la flor nacional de Escocia y simboliza la resiliencia, la protección y el espíritu escocés. Según la leyenda, ayudó a defender Escocia de los invasores nórdicos."
     },
     "germanyCornflower": {
       "name": "Alemania",
@@ -1964,5 +1969,304 @@
     "actionTitle": "Tu próximo paso en la naturaleza",
     "action": "Cultiva flores locales adecuadas sin pesticidas, deja algunas para los insectos y observa qué polinizadores las visitan.",
     "locked": "Restaura esta flor para desbloquear su diario."
+  },
+  "flowerProfiles": {
+    "ui": {
+      "resultOne": "1 flor encontrada",
+      "resultMany": "{count} flores encontradas",
+      "petals": "pétalos"
+    },
+    "profiles": {
+      "usRose": {
+        "scorfidon": {
+          "SCF-001": {
+            "threat": "Cambio Climático",
+            "description": "Los cambios en los patrones de temperatura interrumpen los ciclos de floración de las rosas y aumentan el estrés por sequía en las zonas de cultivo en todo el suroeste de Estados Unidos.",
+            "guardian": "Equilibrio natural"
+          },
+          "SCF-002": {
+            "threat": "Deforestación",
+            "description": "La pérdida de hábitats nativos de praderas y bosques reduce las poblaciones de especies de rosas silvestres (Rosa carolina, Rosa blanda, Rosa woodsii).",
+            "guardian": "Reforestación"
+          },
+          "SCF-003": {
+            "threat": "Explotación",
+            "description": "La producción comercial intensiva de flores cortadas depende del uso intensivo de pesticidas, lo que daña a los polinizadores y degrada la salud del suelo.",
+            "guardian": "Justicia floral"
+          },
+          "SCF-004": {
+            "threat": "ignorancia",
+            "description": "El desconocimiento generalizado de la enfermedad de las rosetas de las rosas (ERR), un virus mortal transmitido por ácaros, ha provocado pérdidas catastróficas de rosas paisajísticas en toda América del Norte.",
+            "guardian": "Educación"
+          },
+          "SCF-005": {
+            "threat": "Fuego intencional",
+            "description": "Los incendios forestales, exacerbados por la sequía y las olas de calor, destruyen los hábitats de los matorrales de rosas nativas en todo el oeste de los Estados Unidos.",
+            "guardian": "agua"
+          }
+        }
+      },
+      "spainCarnation": {
+        "scorfidon": {
+          "SCF-006": {
+            "threat": "Cambio Climático",
+            "description": "El aumento de la sequía y las olas de calor en el Mediterráneo amenazan las poblaciones de claveles silvestres y afectan el cultivo.",
+            "guardian": "Conservación del agua"
+          },
+          "SCF-007": {
+            "threat": "Pérdida de hábitat",
+            "description": "La urbanización y la expansión agrícola reducen los hábitats naturales del Dianthus caryophyllus silvestre.",
+            "guardian": "Áreas Protegidas"
+          },
+          "SCF-008": {
+            "threat": "Brotes de enfermedades",
+            "description": "Las enfermedades fúngicas como la marchitez por Fusarium pueden devastar los cultivos comerciales y propagarse a las poblaciones silvestres.",
+            "guardian": "Bioseguridad"
+          },
+          "SCF-009": {
+            "threat": "Explotación comercial",
+            "description": "Las prácticas de cultivo intensivo pueden provocar la degradación del suelo y la dependencia de insumos químicos.",
+            "guardian": "Agricultura Sostenible"
+          },
+          "SCF-010": {
+            "threat": "ignorancia",
+            "description": "Falta de conciencia sobre el papel ecológico de los claveles silvestres y su diversidad genética.",
+            "guardian": "Educación"
+          }
+        }
+      },
+      "indiaLotus": {
+        "scorfidon": {
+          "SCF-011": {
+            "threat": "Contaminación del agua",
+            "description": "La eutrofización y la escorrentía química degradan gravemente los hábitats acuáticos esenciales para el crecimiento del loto.",
+            "guardian": "Iniciativas de agua limpia"
+          },
+          "SCF-012": {
+            "threat": "Pérdida de humedales",
+            "description": "La conversión de humedales para la agricultura y el desarrollo urbano reduce los hábitats naturales de loto.",
+            "guardian": "Restauración de Humedales"
+          },
+          "SCF-013": {
+            "threat": "Especies invasoras",
+            "description": "La competencia de las plantas acuáticas invasoras puede superar a las poblaciones de lotos nativos.",
+            "guardian": "Gestión de ecosistemas"
+          },
+          "SCF-014": {
+            "threat": "Cambio Climático",
+            "description": "Los cambios en los patrones de lluvia y los niveles del agua pueden alterar los ciclos de crecimiento del loto.",
+            "guardian": "Adaptación climática"
+          },
+          "SCF-015": {
+            "threat": "Sobreexplotación",
+            "description": "La recolección insostenible de rizomas y semillas puede afectar a las poblaciones silvestres.",
+            "guardian": "Prácticas Sostenibles"
+          }
+        }
+      },
+      "pakistanJasmine": {
+        "scorfidon": {
+          "SCF-016": {
+            "threat": "Pérdida de hábitat",
+            "description": "La urbanización y la expansión agrícola reducen los hábitats naturales de las especies de jazmines silvestres.",
+            "guardian": "Protección del hábitat"
+          },
+          "SCF-017": {
+            "threat": "Sobreexplotación",
+            "description": "La recolección intensiva para la producción de aceites esenciales puede agotar las poblaciones silvestres.",
+            "guardian": "Abastecimiento sostenible"
+          },
+          "SCF-018": {
+            "threat": "Plagas y enfermedades",
+            "description": "El jazmín cultivado es susceptible a diversas plagas y enfermedades fúngicas.",
+            "guardian": "Manejo Integrado de Plagas"
+          },
+          "SCF-019": {
+            "threat": "Cambio Climático",
+            "description": "Los cambios en la temperatura y los patrones de lluvia pueden afectar el crecimiento y la floración del jazmín.",
+            "guardian": "Resiliencia climática"
+          },
+          "SCF-020": {
+            "threat": "ignorancia",
+            "description": "Falta de conciencia pública sobre la importancia ecológica de las variedades nativas de jazmín.",
+            "guardian": "Educación botánica"
+          }
+        }
+      },
+      "peruCantuta": {
+        "scorfidon": {
+          "SCF-021": {
+            "threat": "Pérdida de hábitat",
+            "description": "La expansión agrícola y el desarrollo urbano en los Andes reducen el hábitat natural de cantuta.",
+            "guardian": "Conservación Andina"
+          },
+          "SCF-022": {
+            "threat": "Sobrecolección",
+            "description": "La recolección insostenible para el comercio ornamental y usos tradicionales afecta a las poblaciones silvestres.",
+            "guardian": "Cosecha Sostenible"
+          },
+          "SCF-023": {
+            "threat": "Cambio Climático",
+            "description": "Los cambios en los patrones de temperatura y precipitación en los ecosistemas de gran altitud amenazan la supervivencia de la cantuta.",
+            "guardian": "Adaptación de las tierras altas"
+          },
+          "SCF-024": {
+            "threat": "ignorancia",
+            "description": "Falta de conciencia sobre el estado de conservación e importancia ecológica de la cantuta silvestre.",
+            "guardian": "Educación comunitaria"
+          },
+          "SCF-025": {
+            "threat": "Deforestación",
+            "description": "La pérdida de bosques andinos nativos impacta los microclimas y la estabilidad del suelo necesarios para la cantuta.",
+            "guardian": "Reforestación"
+          }
+        }
+      },
+      "tanzaniaClove": {
+        "scorfidon": {
+          "SCF-026": {
+            "threat": "Volatilidad del mercado",
+            "description": "La fluctuación de los precios mundiales del clavo puede desestabilizar las economías locales y los medios de vida de los agricultores.",
+            "guardian": "Diversificación Económica"
+          },
+          "SCF-027": {
+            "threat": "Cambio Climático",
+            "description": "Los cambios en los patrones de lluvia y temperatura amenazan la salud y el rendimiento de los árboles de clavo.",
+            "guardian": "Agricultura climáticamente inteligente"
+          },
+          "SCF-028": {
+            "threat": "Plagas y enfermedades",
+            "description": "Los árboles de clavo son susceptibles a diversas plagas y enfermedades, especialmente en monocultivos.",
+            "guardian": "Manejo Integrado de Plagas"
+          },
+          "SCF-029": {
+            "threat": "Pérdida de hábitat",
+            "description": "La expansión de otros cultivos o infraestructuras puede reducir la tierra adecuada para el cultivo de clavo.",
+            "guardian": "Uso Sostenible de la Tierra"
+          },
+          "SCF-030": {
+            "threat": "ignorancia",
+            "description": "Falta de conciencia sobre las prácticas agrícolas sostenibles y la salud a largo plazo de los ecosistemas del clavo.",
+            "guardian": "Educación agrícola"
+          }
+        }
+      },
+      "nicaraguaSacuanjoche": {
+        "scorfidon": {
+          "SCF-031": {
+            "threat": "Pérdida de hábitat",
+            "description": "La deforestación y la expansión agrícola en Centroamérica reducen los hábitats naturales de la Plumeria rubra silvestre.",
+            "guardian": "Protección forestal"
+          },
+          "SCF-032": {
+            "threat": "Hongo óxido",
+            "description": "El hongo de la roya plumeria puede defoliar gravemente los árboles, lo que afecta su salud y su valor estético.",
+            "guardian": "Manejo de enfermedades"
+          },
+          "SCF-033": {
+            "threat": "Cambio Climático",
+            "description": "Los cambios en la temperatura y los patrones de lluvia pueden afectar el crecimiento y la floración del sacuanjoche.",
+            "guardian": "Adaptación climática"
+          },
+          "SCF-034": {
+            "threat": "ignorancia",
+            "description": "Falta de conciencia pública sobre el papel ecológico de las especies nativas de Plumeria y sus necesidades de conservación.",
+            "guardian": "Educación Ambiental"
+          },
+          "SCF-035": {
+            "threat": "Cosecha insostenible",
+            "description": "La recolección excesiva de especímenes silvestres para el comercio ornamental puede agotar las poblaciones locales.",
+            "guardian": "Abastecimiento ético"
+          }
+        }
+      },
+      "jamaicaLignum": {
+        "scorfidon": {
+          "SCF-036": {
+            "threat": "Sobreexplotación (tala)",
+            "description": "La tala ilegal y la extracción insostenible de su valiosa madera han agotado gravemente las poblaciones.",
+            "guardian": "Lucha contra la caza furtiva y silvicultura sostenible"
+          },
+          "SCF-037": {
+            "threat": "Pérdida de hábitat",
+            "description": "El desarrollo costero y la conversión de tierras reducen sus hábitats de bosque seco.",
+            "guardian": "Áreas Protegidas y Reforestación"
+          },
+          "SCF-038": {
+            "threat": "Tasa de crecimiento lenta",
+            "description": "Su crecimiento extremadamente lento lo hace muy vulnerable a la presión de la cosecha y difícil de recuperar.",
+            "guardian": "Planificación de la conservación a largo plazo"
+          },
+          "SCF-039": {
+            "threat": "Cambio Climático",
+            "description": "Los cambios en los patrones de lluvia y el aumento de la intensidad de las tormentas pueden afectar sus hábitats costeros.",
+            "guardian": "Resiliencia costera"
+          },
+          "SCF-040": {
+            "threat": "ignorancia",
+            "description": "Falta de conciencia pública sobre su estado de peligro crítico y la importancia de su protección.",
+            "guardian": "Campañas de concientización pública"
+          }
+        }
+      },
+      "scotlandThistle": {
+        "scorfidon": {
+          "SCF-041": {
+            "threat": "Degradación del hábitat",
+            "description": "Las prácticas intensivas de agricultura y gestión de la tierra reducen los hábitats adecuados para los cardos silvestres.",
+            "guardian": "Agricultura respetuosa con la biodiversidad"
+          },
+          "SCF-042": {
+            "threat": "Uso de herbicidas",
+            "description": "El uso generalizado de herbicidas en áreas agrícolas y urbanas impacta negativamente a las poblaciones de cardos.",
+            "guardian": "Manejo ecológico de malezas"
+          },
+          "SCF-043": {
+            "threat": "Cambio Climático",
+            "description": "Los cambios en los patrones climáticos podrían alterar su distribución y capacidad competitiva.",
+            "guardian": "Monitoreo de ecosistemas"
+          },
+          "SCF-044": {
+            "threat": "ignorancia",
+            "description": "A menudo vista como una mala hierba, se subestima su valor ecológico como planta polinizadora.",
+            "guardian": "Conciencia sobre los polinizadores"
+          },
+          "SCF-045": {
+            "threat": "Fragmentación del hábitat",
+            "description": "La desconexión de áreas naturales puede limitar el flujo de genes y la resiliencia de las poblaciones de cardo.",
+            "guardian": "Corredores Ecológicos"
+          }
+        }
+      },
+      "germanyCornflower": {
+        "scorfidon": {
+          "SCF-046": {
+            "threat": "Intensificación agrícola",
+            "description": "Las prácticas agrícolas modernas, incluido el monocultivo y el arado profundo, destruyen su hábitat tradicional.",
+            "guardian": "Agroecología"
+          },
+          "SCF-047": {
+            "threat": "Uso de herbicidas",
+            "description": "El uso generalizado de herbicidas de amplio espectro elimina los acianos de los campos.",
+            "guardian": "Agricultura Sostenible"
+          },
+          "SCF-048": {
+            "threat": "Pérdida de hábitat",
+            "description": "Pérdida de márgenes de campos y praderas tradicionales por concentración parcelaria.",
+            "guardian": "Corredores de biodiversidad"
+          },
+          "SCF-049": {
+            "threat": "Cambio Climático",
+            "description": "Los cambios en los patrones de temperatura y precipitaciones pueden afectar sus ciclos de germinación y crecimiento.",
+            "guardian": "Adaptación climática"
+          },
+          "SCF-050": {
+            "threat": "ignorancia",
+            "description": "A menudo vista como una maleza, se pasa por alto su importancia ecológica como planta polinizadora y símbolo cultural.",
+            "guardian": "Conciencia pública"
+          }
+        }
+      }
+    }
   }
 }

@@ -842,7 +842,8 @@
           "description": "Industrial cut-flower production limits genetic diversity.",
           "guardian": "Crop Diversity"
         }
-      }
+      },
+      "cultural": "The Carnation symbolizes true love, passion and resilience. Since the 16th century it has been linked to Spanish royalty and today is inseparable from flamenco, popular festivities and Mediterranean identity."
     },
     "indiaLotus": {
       "name": "India",
@@ -894,7 +895,8 @@
           "description": "Deliberate burning of wetland margins for land conversion destroys lotus seed banks and rhizome networks.",
           "guardian": "Water"
         }
-      }
+      },
+      "cultural": "Sacred in Hinduism and Buddhism, the lotus represents divine beauty, purity, and spiritual awakening. It rises from muddy waters to bloom magnificently, symbolizing the journey from darkness to light."
     },
     "pakistanJasmine": {
       "name": "Pakistan",
@@ -931,7 +933,8 @@
           "description": "Unregulated picking of wild flowers for essential oils reduces natural seed set.",
           "guardian": "Sustainable Harvesting"
         }
-      }
+      },
+      "cultural": "Jasmine holds a special place in Pakistani culture, often used in religious ceremonies and traditional celebrations. It symbolizes purity, grace, beauty, and spiritual purity."
     },
     "peruCantuta": {
       "name": "Peru",
@@ -1034,7 +1037,8 @@
           "description": "Hotels and infrastructure destroying its native rocky dry coastal habitat.",
           "guardian": "Protected Coastlines"
         }
-      }
+      },
+      "cultural": "The lignum vitae is Jamaica's national flower, symbolizing strength, endurance, and the island's natural heritage."
     },
     "scotlandThistle": {
       "name": "Scotland",
@@ -1071,7 +1075,8 @@
           "description": "Conversion of rough pasture into uniform modern agricultural fields.",
           "guardian": "Rewilding"
         }
-      }
+      },
+      "cultural": "The thistle is Scotland's national flower, symbolizing resilience, protection, and the Scottish spirit. According to legend, it helped defend Scotland from Norse invaders."
     },
     "germanyCornflower": {
       "name": "Germany",
@@ -1780,5 +1785,304 @@
     "actionTitle": "Your next step in nature",
     "action": "Grow suitable local flowers without pesticides, leave some blooms for insects, and watch which pollinators visit.",
     "locked": "Restore this flower to unlock its journal."
+  },
+  "flowerProfiles": {
+    "ui": {
+      "resultOne": "1 flower found",
+      "resultMany": "{count} flowers found",
+      "petals": "petals"
+    },
+    "profiles": {
+      "usRose": {
+        "scorfidon": {
+          "SCF-001": {
+            "threat": "Climate Change",
+            "description": "Shifting temperature patterns disrupt rose bloom cycles and increase drought stress in cultivation zones across the American Southwest.",
+            "guardian": "Natural Balance"
+          },
+          "SCF-002": {
+            "threat": "Deforestation",
+            "description": "Loss of native meadow and woodland habitats reduces populations of wild rose species (Rosa carolina, Rosa blanda, Rosa woodsii).",
+            "guardian": "Reforestation"
+          },
+          "SCF-003": {
+            "threat": "Exploitation",
+            "description": "Intensive commercial cut-flower production relies on heavy pesticide use, harming pollinators and degrading soil health.",
+            "guardian": "Floral Justice"
+          },
+          "SCF-004": {
+            "threat": "Ignorance",
+            "description": "Widespread ignorance of Rose Rosette Disease (RRD) — a fatal mite-vectored virus — has led to catastrophic losses of landscape roses across North America.",
+            "guardian": "Education"
+          },
+          "SCF-005": {
+            "threat": "Intentional Fire",
+            "description": "Wildfire, exacerbated by drought and heat waves, destroys native rose scrubland habitats across the western United States.",
+            "guardian": "Water"
+          }
+        }
+      },
+      "spainCarnation": {
+        "scorfidon": {
+          "SCF-006": {
+            "threat": "Climate Change",
+            "description": "Increased drought and heatwaves in the Mediterranean threaten wild carnation populations and impact cultivation.",
+            "guardian": "Water Conservation"
+          },
+          "SCF-007": {
+            "threat": "Habitat Loss",
+            "description": "Urbanization and agricultural expansion reduce natural habitats for wild Dianthus caryophyllus.",
+            "guardian": "Protected Areas"
+          },
+          "SCF-008": {
+            "threat": "Disease Outbreaks",
+            "description": "Fungal diseases like Fusarium wilt can devastate commercial crops and spread to wild populations.",
+            "guardian": "Biosecurity"
+          },
+          "SCF-009": {
+            "threat": "Commercial Exploitation",
+            "description": "Intensive cultivation practices can lead to soil degradation and reliance on chemical inputs.",
+            "guardian": "Sustainable Farming"
+          },
+          "SCF-010": {
+            "threat": "Ignorance",
+            "description": "Lack of awareness regarding the ecological role of wild carnations and their genetic diversity.",
+            "guardian": "Education"
+          }
+        }
+      },
+      "indiaLotus": {
+        "scorfidon": {
+          "SCF-011": {
+            "threat": "Water Pollution",
+            "description": "Eutrophication and chemical runoff severely degrade aquatic habitats essential for lotus growth.",
+            "guardian": "Clean Water Initiatives"
+          },
+          "SCF-012": {
+            "threat": "Wetland Loss",
+            "description": "Conversion of wetlands for agriculture and urban development reduces natural lotus habitats.",
+            "guardian": "Wetland Restoration"
+          },
+          "SCF-013": {
+            "threat": "Invasive Species",
+            "description": "Competition from invasive aquatic plants can outcompete native lotus populations.",
+            "guardian": "Ecosystem Management"
+          },
+          "SCF-014": {
+            "threat": "Climate Change",
+            "description": "Changes in rainfall patterns and water levels can disrupt lotus growth cycles.",
+            "guardian": "Climate Adaptation"
+          },
+          "SCF-015": {
+            "threat": "Overharvesting",
+            "description": "Unsustainable harvesting of rhizomes and seeds can impact wild populations.",
+            "guardian": "Sustainable Practices"
+          }
+        }
+      },
+      "pakistanJasmine": {
+        "scorfidon": {
+          "SCF-016": {
+            "threat": "Habitat Loss",
+            "description": "Urbanization and agricultural expansion reduce natural habitats for wild jasmine species.",
+            "guardian": "Habitat Protection"
+          },
+          "SCF-017": {
+            "threat": "Overharvesting",
+            "description": "Intensive harvesting for essential oil production can deplete wild populations.",
+            "guardian": "Sustainable Sourcing"
+          },
+          "SCF-018": {
+            "threat": "Pests & Diseases",
+            "description": "Cultivated jasmine is susceptible to various pests and fungal diseases.",
+            "guardian": "Integrated Pest Management"
+          },
+          "SCF-019": {
+            "threat": "Climate Change",
+            "description": "Changes in temperature and rainfall patterns can affect jasmine growth and flowering.",
+            "guardian": "Climate Resilience"
+          },
+          "SCF-020": {
+            "threat": "Ignorance",
+            "description": "Lack of public awareness about the ecological importance of native jasmine varieties.",
+            "guardian": "Botanical Education"
+          }
+        }
+      },
+      "peruCantuta": {
+        "scorfidon": {
+          "SCF-021": {
+            "threat": "Habitat Loss",
+            "description": "Agricultural expansion and urban development in the Andes reduce cantuta's natural habitat.",
+            "guardian": "Andean Conservation"
+          },
+          "SCF-022": {
+            "threat": "Overcollection",
+            "description": "Unsustainable harvesting for ornamental trade and traditional uses impacts wild populations.",
+            "guardian": "Sustainable Harvesting"
+          },
+          "SCF-023": {
+            "threat": "Climate Change",
+            "description": "Changes in temperature and precipitation patterns in high-altitude ecosystems threaten cantuta's survival.",
+            "guardian": "Highland Adaptation"
+          },
+          "SCF-024": {
+            "threat": "Ignorance",
+            "description": "Lack of awareness about the conservation status and ecological importance of wild cantuta.",
+            "guardian": "Community Education"
+          },
+          "SCF-025": {
+            "threat": "Deforestation",
+            "description": "Loss of native Andean forests impacts the microclimates and soil stability needed for cantuta.",
+            "guardian": "Reforestation"
+          }
+        }
+      },
+      "tanzaniaClove": {
+        "scorfidon": {
+          "SCF-026": {
+            "threat": "Market Volatility",
+            "description": "Fluctuating global prices for cloves can destabilize local economies and farmer livelihoods.",
+            "guardian": "Economic Diversification"
+          },
+          "SCF-027": {
+            "threat": "Climate Change",
+            "description": "Changes in rainfall and temperature patterns threaten clove tree health and yield.",
+            "guardian": "Climate-Smart Agriculture"
+          },
+          "SCF-028": {
+            "threat": "Pests & Diseases",
+            "description": "Clove trees are susceptible to various pests and diseases, especially in monoculture.",
+            "guardian": "Integrated Pest Management"
+          },
+          "SCF-029": {
+            "threat": "Habitat Loss",
+            "description": "Expansion of other crops or infrastructure can reduce suitable land for clove cultivation.",
+            "guardian": "Sustainable Land Use"
+          },
+          "SCF-030": {
+            "threat": "Ignorance",
+            "description": "Lack of awareness about sustainable farming practices and the long-term health of clove ecosystems.",
+            "guardian": "Farmer Education"
+          }
+        }
+      },
+      "nicaraguaSacuanjoche": {
+        "scorfidon": {
+          "SCF-031": {
+            "threat": "Habitat Loss",
+            "description": "Deforestation and agricultural expansion in Central America reduce natural habitats for wild Plumeria rubra.",
+            "guardian": "Forest Protection"
+          },
+          "SCF-032": {
+            "threat": "Rust Fungus",
+            "description": "Plumeria rust fungus can severely defoliate trees, impacting their health and aesthetic value.",
+            "guardian": "Disease Management"
+          },
+          "SCF-033": {
+            "threat": "Climate Change",
+            "description": "Changes in temperature and rainfall patterns can affect sacuanjoche growth and flowering.",
+            "guardian": "Climate Adaptation"
+          },
+          "SCF-034": {
+            "threat": "Ignorance",
+            "description": "Lack of public awareness about the ecological role of native Plumeria species and their conservation needs.",
+            "guardian": "Environmental Education"
+          },
+          "SCF-035": {
+            "threat": "Unsustainable Harvesting",
+            "description": "Over-collection of wild specimens for ornamental trade can deplete local populations.",
+            "guardian": "Ethical Sourcing"
+          }
+        }
+      },
+      "jamaicaLignum": {
+        "scorfidon": {
+          "SCF-036": {
+            "threat": "Overexploitation (Logging)",
+            "description": "Illegal logging and unsustainable harvesting for its valuable timber have severely depleted populations.",
+            "guardian": "Anti-Poaching & Sustainable Forestry"
+          },
+          "SCF-037": {
+            "threat": "Habitat Loss",
+            "description": "Coastal development and land conversion reduce its dry forest habitats.",
+            "guardian": "Protected Areas & Reforestation"
+          },
+          "SCF-038": {
+            "threat": "Slow Growth Rate",
+            "description": "Its extremely slow growth makes it highly vulnerable to harvesting pressure and difficult to recover.",
+            "guardian": "Long-Term Conservation Planning"
+          },
+          "SCF-039": {
+            "threat": "Climate Change",
+            "description": "Changes in rainfall patterns and increased storm intensity can impact its coastal habitats.",
+            "guardian": "Coastal Resilience"
+          },
+          "SCF-040": {
+            "threat": "Ignorance",
+            "description": "Lack of public awareness about its critically endangered status and the importance of its protection.",
+            "guardian": "Public Awareness Campaigns"
+          }
+        }
+      },
+      "scotlandThistle": {
+        "scorfidon": {
+          "SCF-041": {
+            "threat": "Habitat Degradation",
+            "description": "Intensive agriculture and land management practices reduce suitable habitats for wild thistles.",
+            "guardian": "Biodiversity-Friendly Farming"
+          },
+          "SCF-042": {
+            "threat": "Herbicide Use",
+            "description": "Widespread use of herbicides in agricultural and urban areas negatively impacts thistle populations.",
+            "guardian": "Ecological Weed Management"
+          },
+          "SCF-043": {
+            "threat": "Climate Change",
+            "description": "Shifts in climate patterns could alter its distribution and competitive ability.",
+            "guardian": "Ecosystem Monitoring"
+          },
+          "SCF-044": {
+            "threat": "Ignorance",
+            "description": "Often viewed as a weed, its ecological value as a pollinator plant is underestimated.",
+            "guardian": "Pollinator Awareness"
+          },
+          "SCF-045": {
+            "threat": "Habitat Fragmentation",
+            "description": "Disconnection of natural areas can limit gene flow and resilience of thistle populations.",
+            "guardian": "Ecological Corridors"
+          }
+        }
+      },
+      "germanyCornflower": {
+        "scorfidon": {
+          "SCF-046": {
+            "threat": "Agricultural Intensification",
+            "description": "Modern farming practices, including monoculture and deep plowing, destroy its traditional habitat.",
+            "guardian": "Agroecology"
+          },
+          "SCF-047": {
+            "threat": "Herbicide Use",
+            "description": "Widespread use of broad-spectrum herbicides eliminates cornflowers from fields.",
+            "guardian": "Sustainable Agriculture"
+          },
+          "SCF-048": {
+            "threat": "Habitat Loss",
+            "description": "Loss of traditional field margins and meadows due to land consolidation.",
+            "guardian": "Biodiversity Corridors"
+          },
+          "SCF-049": {
+            "threat": "Climate Change",
+            "description": "Changes in temperature and rainfall patterns can affect its germination and growth cycles.",
+            "guardian": "Climate Adaptation"
+          },
+          "SCF-050": {
+            "threat": "Ignorance",
+            "description": "Often seen as a weed, its ecological importance as a pollinator plant and cultural symbol is overlooked.",
+            "guardian": "Public Awareness"
+          }
+        }
+      }
+    }
   }
 }

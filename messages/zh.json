@@ -842,7 +842,8 @@
           "description": "工业化的切花生产模式极大地限制了遗传多样性的扩散和存留。",
           "guardian": "物种遗传多样性"
         }
-      }
+      },
+      "cultural": "康乃馨象征着真爱、激情和坚韧。自 16 世纪以来，它一直与西班牙皇室联系在一起，如今又与弗拉门戈、流行庆祝活动和地中海特征密不可分。"
     },
     "indiaLotus": {
       "name": "印度",
@@ -894,7 +895,8 @@
           "description": "恶意且抱目的对池洼边缘作乱的火焰焚毁不仅焚荒霸地也导致潜入的自然原种子群断子绝孙。",
           "guardian": "至洁清源之生命之源水脉"
         }
-      }
+      },
+      "cultural": "在印度教和佛教中，莲花是神圣的，代表着神圣的美丽、纯洁和精神觉醒。它从浑水中升起，绚丽绽放，象征着从黑暗走向光明的旅程。"
     },
     "pakistanJasmine": {
       "name": "巴基斯坦",
@@ -931,7 +933,8 @@
           "description": "因贪无极提取极精的高额利润并一波不顾灭底的从枝断梗打翻无算来断去了正常留果生核做延代出代的传接后路的极自私灭生式商业拔害之动向。",
           "guardian": "行公法循大制而守根不断源之良序可持续性可永存去不干夺基与不伤自然态大节为上的法守的守公采道保护大明义保生态并存良治之大护佑与坚立长序循环守则道尊行动神力护体"
         }
-      }
+      },
+      "cultural": "茉莉花在巴基斯坦文化中占有特殊的地位，经常用于宗教仪式和传统庆祝活动。它象征着纯洁、优雅、美丽和精神上的纯洁。"
     },
     "peruCantuta": {
       "name": "秘鲁",
@@ -1060,7 +1063,8 @@
           "description": "酒店和基础设施破坏了其原生的岩石干燥沿海栖息地。",
           "guardian": "受保护的海岸线"
         }
-      }
+      },
+      "cultural": "木香是牙买加的国花，象征着力量、耐力和岛上的自然遗产。"
     },
     "scotlandThistle": {
       "name": "苏格兰",
@@ -1102,7 +1106,8 @@
           "description": "将粗糙牧场转变为统一的现代农田。",
           "guardian": "野化"
         }
-      }
+      },
+      "cultural": "蓟是苏格兰的国花，象征着坚韧、保护和苏格兰精神。据传说，它帮助保卫了苏格兰免受挪威侵略者的侵害。"
     },
     "germanyCornflower": {
       "name": "德国",
@@ -1835,5 +1840,304 @@
     "actionTitle": "为大自然迈出下一步",
     "action": "种植适合当地的花卉，不使用杀虫剂，留一些花给昆虫，并观察来访的传粉者。",
     "locked": "恢复这朵花，即可解锁它的日记。"
+  },
+  "flowerProfiles": {
+    "ui": {
+      "resultOne": "找到 1 种花卉",
+      "resultMany": "找到 {count} 种花卉",
+      "petals": "花瓣"
+    },
+    "profiles": {
+      "usRose": {
+        "scorfidon": {
+          "SCF-001": {
+            "threat": "气候变化",
+            "description": "温度模式的变化扰乱了玫瑰花的开花周期，并增加了美国西南部种植区的干旱压力。",
+            "guardian": "自然平衡"
+          },
+          "SCF-002": {
+            "threat": "森林砍伐",
+            "description": "原生草地和林地栖息地的丧失减少了野生玫瑰品种（卡罗莱纳蔷薇、布兰达蔷薇、伍氏蔷薇）的数量。",
+            "guardian": "重新造林"
+          },
+          "SCF-003": {
+            "threat": "剥削",
+            "description": "集约化的商业切花生产依赖于大量农药的使用，这会伤害传粉媒介并降低土壤健康。",
+            "guardian": "花正义"
+          },
+          "SCF-004": {
+            "threat": "无知",
+            "description": "人们对玫瑰花结病（RRD）——一种致命的螨虫传播病毒——的普遍忽视，导致了北美各地景观玫瑰的灾难性损失。",
+            "guardian": "教育"
+          },
+          "SCF-005": {
+            "threat": "故意开火",
+            "description": "干旱和热浪加剧了野火，摧毁了美国西部本土的玫瑰灌木丛栖息地。",
+            "guardian": "水"
+          }
+        }
+      },
+      "spainCarnation": {
+        "scorfidon": {
+          "SCF-006": {
+            "threat": "气候变化",
+            "description": "地中海干旱和热浪加剧威胁着野生康乃馨种群并影响种植。",
+            "guardian": "节约用水"
+          },
+          "SCF-007": {
+            "threat": "栖息地丧失",
+            "description": "城市化和农业扩张减少了野生石竹的自然栖息地。",
+            "guardian": "保护区"
+          },
+          "SCF-008": {
+            "threat": "疾病爆发",
+            "description": "镰刀菌枯萎病等真菌病会破坏经济作物并传播到野生种群。",
+            "guardian": "生物安全"
+          },
+          "SCF-009": {
+            "threat": "商业开发",
+            "description": "集约化耕作可能导致土壤退化和对化学投入的依赖。",
+            "guardian": "可持续农业"
+          },
+          "SCF-010": {
+            "threat": "无知",
+            "description": "对野生康乃馨的生态作用及其遗传多样性缺乏认识。",
+            "guardian": "教育"
+          }
+        }
+      },
+      "indiaLotus": {
+        "scorfidon": {
+          "SCF-011": {
+            "threat": "水污染",
+            "description": "富营养化和化学径流严重破坏了莲花生长所必需的水生栖息地。",
+            "guardian": "清洁水倡议"
+          },
+          "SCF-012": {
+            "threat": "湿地损失",
+            "description": "将湿地转变为农业和城市发展减少了莲花的自然栖息地。",
+            "guardian": "湿地恢复"
+          },
+          "SCF-013": {
+            "threat": "入侵物种",
+            "description": "来自入侵水生植物的竞争可能会超过本地莲花种群。",
+            "guardian": "生态系统管理"
+          },
+          "SCF-014": {
+            "threat": "气候变化",
+            "description": "降雨模式和水位的变化会扰乱莲花的生长周期。",
+            "guardian": "气候适应"
+          },
+          "SCF-015": {
+            "threat": "过度采伐",
+            "description": "不可持续地收获根茎和种子可能会影响野生种群。",
+            "guardian": "可持续实践"
+          }
+        }
+      },
+      "pakistanJasmine": {
+        "scorfidon": {
+          "SCF-016": {
+            "threat": "栖息地丧失",
+            "description": "城市化和农业扩张减少了野生茉莉花的自然栖息地。",
+            "guardian": "栖息地保护"
+          },
+          "SCF-017": {
+            "threat": "过度采伐",
+            "description": "为了生产精油而进行的密集采伐可能会耗尽野生种群。",
+            "guardian": "可持续采购"
+          },
+          "SCF-018": {
+            "threat": "病虫害",
+            "description": "栽培的茉莉花容易受到各种害虫和真菌病害的影响。",
+            "guardian": "害虫综合治理"
+          },
+          "SCF-019": {
+            "threat": "气候变化",
+            "description": "温度和降雨模式的变化会影响茉莉花的生长和开花。",
+            "guardian": "气候适应能力"
+          },
+          "SCF-020": {
+            "threat": "无知",
+            "description": "公众缺乏对本土茉莉花品种生态重要性的认识。",
+            "guardian": "植物教育"
+          }
+        }
+      },
+      "peruCantuta": {
+        "scorfidon": {
+          "SCF-021": {
+            "threat": "栖息地丧失",
+            "description": "安第斯山脉的农业扩张和城市发展减少了坎图塔的自然栖息地。",
+            "guardian": "安第斯自然保护区"
+          },
+          "SCF-022": {
+            "threat": "过度收集",
+            "description": "观赏贸易和传统用途的不可持续采伐影响了野生种群。",
+            "guardian": "可持续收获"
+          },
+          "SCF-023": {
+            "threat": "气候变化",
+            "description": "高海拔生态系统温度和降水模式的变化威胁着坎图塔的生存。",
+            "guardian": "高原适应"
+          },
+          "SCF-024": {
+            "threat": "无知",
+            "description": "对野生坎图塔的保护状况和生态重要性缺乏认识。",
+            "guardian": "社区教育"
+          },
+          "SCF-025": {
+            "threat": "森林砍伐",
+            "description": "安第斯山脉原生森林的丧失影响了坎图塔所需的小气候和土壤稳定性。",
+            "guardian": "重新造林"
+          }
+        }
+      },
+      "tanzaniaClove": {
+        "scorfidon": {
+          "SCF-026": {
+            "threat": "市场波动",
+            "description": "全球丁香价格波动可能会破坏当地经济和农民生计的稳定。",
+            "guardian": "经济多元化"
+          },
+          "SCF-027": {
+            "threat": "气候变化",
+            "description": "降雨和温度模式的变化威胁着丁香树的健康和产量。",
+            "guardian": "气候智能型农业"
+          },
+          "SCF-028": {
+            "threat": "病虫害",
+            "description": "丁香树容易受到各种病虫害的影响，特别是在单一栽培中。",
+            "guardian": "害虫综合治理"
+          },
+          "SCF-029": {
+            "threat": "栖息地丧失",
+            "description": "其他作物或基础设施的扩张可能会减少适合丁香种植的土地。",
+            "guardian": "可持续土地利用"
+          },
+          "SCF-030": {
+            "threat": "无知",
+            "description": "对可持续农业实践和丁香生态系统的长期健康缺乏认识。",
+            "guardian": "农民教育"
+          }
+        }
+      },
+      "nicaraguaSacuanjoche": {
+        "scorfidon": {
+          "SCF-031": {
+            "threat": "栖息地丧失",
+            "description": "中美洲的森林砍伐和农业扩张减少了野生鸡蛋花的自然栖息地。",
+            "guardian": "森林保护"
+          },
+          "SCF-032": {
+            "threat": "锈菌",
+            "description": "鸡蛋花锈菌会严重导致树木落叶，影响其健康和审美价值。",
+            "guardian": "疾病管理"
+          },
+          "SCF-033": {
+            "threat": "气候变化",
+            "description": "温度和降雨模式的变化会影响 sacuanjoche 的生长和开花。",
+            "guardian": "气候适应"
+          },
+          "SCF-034": {
+            "threat": "无知",
+            "description": "公众缺乏对本地鸡蛋花物种的生态作用及其保护需求的认识。",
+            "guardian": "环境教育"
+          },
+          "SCF-035": {
+            "threat": "不可持续的收获",
+            "description": "过度采集用于观赏贸易的野生标本可能会导致当地人口减少。",
+            "guardian": "道德采购"
+          }
+        }
+      },
+      "jamaicaLignum": {
+        "scorfidon": {
+          "SCF-036": {
+            "threat": "过度开发（伐木）",
+            "description": "非法采伐和不可持续的珍贵木材采伐导致人口严重减少。",
+            "guardian": "反偷猎与可持续林业"
+          },
+          "SCF-037": {
+            "threat": "栖息地丧失",
+            "description": "沿海开发和土地转变减少了其干燥的森林栖息地。",
+            "guardian": "保护区和重新造林"
+          },
+          "SCF-038": {
+            "threat": "增长缓慢",
+            "description": "其生长极其缓慢，使其极易受到采伐压力的影响且难以恢复。",
+            "guardian": "长期保护规划"
+          },
+          "SCF-039": {
+            "threat": "气候变化",
+            "description": "降雨模式的变化和风暴强度的增加可能会影响其沿海栖息地。",
+            "guardian": "沿海复原力"
+          },
+          "SCF-040": {
+            "threat": "无知",
+            "description": "公众缺乏对其极度濒危状态和保护重要性的认识。",
+            "guardian": "公众意识活动"
+          }
+        }
+      },
+      "scotlandThistle": {
+        "scorfidon": {
+          "SCF-041": {
+            "threat": "栖息地退化",
+            "description": "集约化农业和土地管理实践减少了野蓟的适宜栖息地。",
+            "guardian": "生物多样性友好型农业"
+          },
+          "SCF-042": {
+            "threat": "除草剂的使用",
+            "description": "除草剂在农业和城市地区的广泛使用对蓟种群产生了负面影响。",
+            "guardian": "生态杂草管理"
+          },
+          "SCF-043": {
+            "threat": "气候变化",
+            "description": "气候模式的变化可能会改变其分布和竞争能力。",
+            "guardian": "生态系统监控"
+          },
+          "SCF-044": {
+            "threat": "无知",
+            "description": "通常被视为杂草，其作为传粉植物的生态价值被低估。",
+            "guardian": "传粉者意识"
+          },
+          "SCF-045": {
+            "threat": "栖息地破碎化",
+            "description": "自然区域的断开会限制蓟种群的基因流动和恢复能力。",
+            "guardian": "生态廊道"
+          }
+        }
+      },
+      "germanyCornflower": {
+        "scorfidon": {
+          "SCF-046": {
+            "threat": "农业集约化",
+            "description": "现代农业实践，包括单一栽培和深耕，破坏了其传统栖息地。",
+            "guardian": "农业生态学"
+          },
+          "SCF-047": {
+            "threat": "除草剂的使用",
+            "description": "广谱除草剂的广泛使用使矢车菊从田间消失。",
+            "guardian": "可持续农业"
+          },
+          "SCF-048": {
+            "threat": "栖息地丧失",
+            "description": "由于土地整理而导致传统田地边缘和草地的丧失。",
+            "guardian": "生物多样性走廊"
+          },
+          "SCF-049": {
+            "threat": "气候变化",
+            "description": "温度和降雨模式的变化会影响其发芽和生长周期。",
+            "guardian": "气候适应"
+          },
+          "SCF-050": {
+            "threat": "无知",
+            "description": "通常被视为杂草，但其作为传粉植物和文化象征的生态重要性却被忽视了。",
+            "guardian": "公众意识"
+          }
+        }
+      }
+    }
   }
 }

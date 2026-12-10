@@ -786,8 +786,8 @@
       "description": "Il fiordaliso è il fiore nazionale della Germania e simboleggia la speranza, la libertà e la bellezza naturale. It represents the country's connection to nature and cultural heritage."
     },
     "usRose": {
-      "name": "United States",
-      "flowerName": "Rose",
+      "name": "Stati Uniti",
+      "flowerName": "Rosa",
       "morphology": {
         "color": "Wide chromatic range (red, pink, white, yellow, lavender)",
         "shape": "Fiori molto profumati con 5–60+ petali",
@@ -795,9 +795,9 @@
         "lifeCycle": "Fusti spinosi e foglie pennate composte"
       },
       "habitat": "Adattabile alle zone temperate di tutto il mondo: giardini, parchi, bordi stradali; specie autoctone nei prati, ai margini delle foreste e sui pendii rocciosi dell'emisfero settentrionale.",
-      "distribution": "Native to Asia, Europe, North America, and North Africa. The US grows approximately 1.2 billion cut roses annually; major cultivation in California, Oregon, and Texas.",
+      "distribution": "Originario dell'Asia, Europa, Nord America e Nord Africa. Negli Stati Uniti si coltivano circa 1,2 miliardi di rose recise all’anno; coltivazione principale in California, Oregon e Texas.",
       "historicalOrigin": "Le rose vengono coltivate da oltre 5.000 anni. Ancient Romans used them in festivals and perfumery. In 1986, President Ronald Reagan signed legislation designating Rosa as the official national floral emblem of the United States. Il potere simbolico della rosa abbraccia la mitologia greca (sacra ad Afrodite), il cristianesimo (il fiore della Vergine Maria) e l'araldica (la guerra delle rose in Inghilterra).",
-      "nationalStatus": "Official national floral emblem of the United States since 1986 (Public Law 99-449)",
+      "nationalStatus": "Emblema floreale nazionale ufficiale degli Stati Uniti dal 1986 (Legge Pubblica 99-449)",
       "traditionalUses": "Perfumery and essential oils (rose otto, rosa damascena); usi culinari (acqua di rose, tè alla rosa canina, marmellate); Ayurvedic and Western herbal medicine (rose hips rich in Vitamin C); orticoltura e floristica ornamentale; decorazione religiosa e cerimoniale.",
       "conservationStatus": "Varietà coltivate: Non Valutate (NE). Wild species: several native Rosa species listed as state or federal Species of Concern in the USA.",
       "mainThreats": "Rose Rosette Disease (RRD) — a devastating mite-transmitted virus; stress da siccità causato dal clima; dipendenza dai pesticidi nella coltivazione commerciale; perdita di habitat per le specie autoctone di rose selvatiche.",
@@ -809,7 +809,7 @@
     },
     "spainCarnation": {
       "name": "Spain",
-      "flowerName": "Carnation",
+      "flowerName": "Garofano",
       "botanicalFamily": "Caryophyllaceae",
       "commonNames": "Garofano, Chiodi di garofano rosa, Clavel",
       "botanicalInfo": "Una pianta da fiore perenne nota per i suoi petali sfrangiati e la fragranza dolce e speziata. Prospera nel clima mediterraneo della Spagna.",
@@ -842,7 +842,8 @@
           "description": "La produzione industriale di fiori recisi limita la diversità genetica.",
           "guardian": "Crop Diversity"
         }
-      }
+      },
+      "cultural": "Il garofano simboleggia il vero amore, la passione e la resilienza. Dal XVI secolo è legato ai reali spagnoli e oggi è inseparabile dal flamenco, dalle feste popolari e dall'identità mediterranea."
     },
     "indiaLotus": {
       "name": "India",
@@ -894,11 +895,12 @@
           "description": "L’incendio deliberato dei margini delle zone umide per la conversione della terra distrugge le banche dei semi di loto e le reti di rizomi.",
           "guardian": "Water"
         }
-      }
+      },
+      "cultural": "Sacro nell'Induismo e nel Buddismo, il loto rappresenta la bellezza divina, la purezza e il risveglio spirituale. Sorge dalle acque fangose ​​per fiorire magnificamente, simboleggiando il viaggio dall'oscurità alla luce."
     },
     "pakistanJasmine": {
       "name": "Pakistan",
-      "flowerName": "Jasmine",
+      "flowerName": "Gelsomino",
       "botanicalFamily": "Oleaceae",
       "commonNames": "Gelsomino Comune, Gelsomino del Poeta, Chambeli",
       "botanicalInfo": "Una pianta da fiore profumata con piccoli fiori bianchi a forma di stella. Conosciuto per il suo profumo dolce e inebriante, il gelsomino è ampiamente coltivato nei giardini e nei parchi del Pakistan.",
@@ -931,10 +933,11 @@
           "description": "La raccolta non regolamentata di fiori selvatici per gli oli essenziali riduce la formazione naturale dei semi.",
           "guardian": "Sustainable Harvesting"
         }
-      }
+      },
+      "cultural": "Il gelsomino occupa un posto speciale nella cultura pakistana, spesso utilizzato nelle cerimonie religiose e nelle celebrazioni tradizionali. Simboleggia la purezza, la grazia, la bellezza e la purezza spirituale."
     },
     "peruCantuta": {
-      "name": "Peru",
+      "name": "Perù",
       "flowerName": "Cantuta",
       "morphology": {
         "color": "Combinazioni vivaci di rosso, rosa, giallo e bianco",
@@ -951,13 +954,13 @@
       "mainThreats": "Deforestazione ad alta quota per l'agricoltura; pascolo eccessivo da parte del bestiame nelle zone della foresta nebbiosa; il cambiamento climatico che causa la migrazione verso l'alto delle linee di gelo; raccolta illegale di esemplari per il commercio internazionale di piante ornamentali.",
       "pfnoClassification": "Official National Flower",
       "relevantPollinator": "Oreotrochilus melanogaster (Colibrì stella di collina dal petto nero) - uno specialista impollinatore d'alta quota perfettamente adattato ai fiori tubolari della cantuta. Visitato anche dai Colibri coruscans (colibrì scintillante dalle orecchie viola).",
-      "cultural": "The cantuta is Peru's national flower, symbolizing the beauty and resilience of the Andean people. It represents the connection between nature and culture in the highlands.",
+      "cultural": "La cantuta è il fiore nazionale del Perù, simboleggia la bellezza e la resilienza del popolo andino. Rappresenta la connessione tra natura e cultura negli altopiani.",
       "conservation": "La cantuta è il fiore nazionale del Perù dal forte significato culturale. Misura Nahiara: 21/25 (Stabile).",
       "nahiaraSynthesis": "Cantua buxifolia si integra nell'universo Nahiara valutato 21/25 (Stabile) nella Misura Nahiara. Il sacro fiore Inca del Sole, la cantuta porta con sé 3.000 anni di patrimonio spirituale andino e rappresenta una delle relazioni ecologiche più specializzate in AquaMundi: un legame intimo con i colibrì d'alta quota. La cantuta rappresenta il riferimento dell'anima andina all'interno del sistema floreale AquaMundi."
     },
     "tanzaniaClove": {
       "name": "Tanzania",
-      "flowerName": "Clove",
+      "flowerName": "Chiodi di garofano",
       "morphology": {
         "color": "Petali cremisi che racchiudono un centro color crema",
         "shape": "Boccioli di fiori piccoli e aromatici",
@@ -973,7 +976,7 @@
       "mainThreats": "Vulnerabilità della monocoltura a parassiti e malattie (malattia della morte dei chiodi di garofano); cambiamenti delle precipitazioni guidati dal clima che influenzano i modelli stagionali di Zanzibar; invecchiamento delle popolazioni di chiodi di garofano sull'isola di Pemba; volatilità globale dei prezzi delle spezie.",
       "pfnoClassification": "Simbolo nazionale culturale ed economico",
       "relevantPollinator": "Apis mellifera (ape) e Trigona spp. (api senza pungiglione) – i fiori di chiodi di garofano producono abbondante nettare prima che i germogli vengano raccolti. A Zanzibar, le colonie gestite di Apis mellifera sono essenziali sia per l’impollinazione dei chiodi di garofano che per la produzione di miele.",
-      "cultural": "The clove is Tanzania's national flower, symbolizing the country's rich spice heritage and natural abundance. It represents the connection between people and the land.",
+      "cultural": "Il chiodo di garofano è il fiore nazionale della Tanzania, che simboleggia il ricco patrimonio di spezie e l'abbondanza naturale del paese. Rappresenta la connessione tra le persone e la terra.",
       "conservation": "Il chiodo di garofano è il fiore nazionale della Tanzania con importanza economica e culturale. Misura Nahiara: 19/25 (Stabile).",
       "nahiaraSynthesis": "Il Syzygium aromaticum si integra nell'universo Nahiara valutato 19/25 (Stabile) nella Misura Nahiara. Essendo la spezia che ha plasmato le rotte commerciali globali e la storia coloniale, il chiodo di garofano di Zanzibar rappresenta una delle piante economicamente e storicamente più potenti di AquaMundi. Il chiodo di garofano rappresenta il Patrimonio Economico di Riferimento per il continente africano all'interno di AquaMundi."
     },
@@ -995,12 +998,12 @@
       "mainThreats": "Ruggine della plumeria causata dal fungo Coleosporium plumeriae, un agente patogeno invasivo che ha devastato le popolazioni di plumeria ornamentali a livello globale dal 2001; il cambiamento climatico intensifica la siccità; disboscamento dei terreni per l’allevamento del bestiame.",
       "pfnoClassification": "Official National Flower",
       "relevantPollinator": "Falene sfinge (Manduca sexta e Cocytius antaeus) - il mimetismo della ricompensa della fragranza: sacuanjoche produce un profumo abbondante ma senza nettare, ingannando le falene falco.",
-      "cultural": "The sacuanjoche is Nicaragua's national flower, symbolizing beauty, grace, and spiritual enlightenment. It represents the country's tropical beauty and cultural richness.",
+      "cultural": "Il sacuanjoche è il fiore nazionale del Nicaragua, che simboleggia la bellezza, la grazia e l'illuminazione spirituale. Rappresenta la bellezza tropicale e la ricchezza culturale del paese.",
       "conservation": "Il sacuanjoche è il fiore nazionale del Nicaragua dal forte significato culturale. Misura Nahiara: 20/25 (Stabile).",
       "nahiaraSynthesis": "Plumeria rubra si integra nell'universo Nahiara valutato 20/25 (Stabile) nella Misura Nahiara. Il sacuanjoche del Nicaragua è ecologicamente affascinante: la sua strategia di impollinazione tramite inganno (non produce nettare mentre imita i fiori che contengono nettare per ingannare le falene-falco) lo rende un maestro dell'illusione floreale. Culturalmente, collega il sacro e il funerario, rappresentando il ciclo della vita nel cuore dell'universo Nahiara."
     },
     "jamaicaLignum": {
-      "name": "Jamaica",
+      "name": "Giamaica",
       "flowerName": "Lignum Vitae",
       "botanicalFamily": "Zygophyllaceae",
       "commonNames": "Lignum Vitae, Albero della Vita, Guaiaco",
@@ -1034,11 +1037,12 @@
           "description": "Hotel e infrastrutture distruggono il suo habitat costiero roccioso e secco nativo.",
           "guardian": "Protected Coastlines"
         }
-      }
+      },
+      "cultural": "Il lignum vitae è il fiore nazionale della Giamaica, simboleggia la forza, la resistenza e il patrimonio naturale dell'isola."
     },
     "scotlandThistle": {
       "name": "Scotland",
-      "flowerName": "Thistle",
+      "flowerName": "Cardo",
       "botanicalFamily": "Asteraceae",
       "commonNames": "Cardo selvatico di cotone, cardo scozzese, cardo araldico",
       "botanicalInfo": "Una pianta biennale robusta che cresce fino a 2,5 m di altezza, con steli spinosi e alati e grandi capolini sferici costituiti da fiori viola-viola. Cresce nei terreni asciutti e disturbati delle pianure scozzesi ed è una fonte di nettare vitale per gli impollinatori.",
@@ -1071,11 +1075,12 @@
           "description": "Conversione di pascoli magri in moderni campi agricoli uniformi.",
           "guardian": "Rewilding"
         }
-      }
+      },
+      "cultural": "Il cardo è il fiore nazionale della Scozia, simboleggia la resilienza, la protezione e lo spirito scozzese. Secondo la leggenda, aiutò a difendere la Scozia dagli invasori norvegesi."
     },
     "germanyCornflower": {
       "name": "Germany",
-      "flowerName": "Cornflower",
+      "flowerName": "Fiordaliso",
       "morphology": {
         "color": "Blu elettrico brillante con fiori a disco viola",
         "shape": "Capolini compositi con fiori di raggio sfrangiati",
@@ -1792,5 +1797,304 @@
     "actionTitle": "Il tuo prossimo gesto per la natura",
     "action": "Coltiva fiori locali adatti senza pesticidi, lascia qualche fiore agli insetti e osserva gli impollinatori.",
     "locked": "Ripristina questo fiore per aprire il suo diario."
+  },
+  "flowerProfiles": {
+    "ui": {
+      "resultOne": "1 fiore trovato",
+      "resultMany": "{count} fiori trovati",
+      "petals": "petali"
+    },
+    "profiles": {
+      "usRose": {
+        "scorfidon": {
+          "SCF-001": {
+            "threat": "Cambiamento climatico",
+            "description": "Il cambiamento dei modelli di temperatura interrompe i cicli di fioritura delle rose e aumenta lo stress da siccità nelle zone di coltivazione del sud-ovest americano.",
+            "guardian": "Equilibrio naturale"
+          },
+          "SCF-002": {
+            "threat": "Deforestazione",
+            "description": "La perdita di habitat nativi di prati e boschi riduce le popolazioni di specie di rose selvatiche (Rosa carolina, Rosa blanda, Rosa woodsii).",
+            "guardian": "Riforestazione"
+          },
+          "SCF-003": {
+            "threat": "Sfruttamento",
+            "description": "La produzione commerciale intensiva di fiori recisi si basa sull’uso massiccio di pesticidi, danneggiando gli impollinatori e deteriorando la salute del suolo.",
+            "guardian": "Giustizia floreale"
+          },
+          "SCF-004": {
+            "threat": "Ignoranza",
+            "description": "La diffusa ignoranza della malattia delle rose rosette (RRD), un virus mortale trasmesso dagli acari, ha portato a perdite catastrofiche di rose paesaggistiche in tutto il Nord America.",
+            "guardian": "Istruzione"
+          },
+          "SCF-005": {
+            "threat": "Fuoco intenzionale",
+            "description": "Gli incendi, esacerbati dalla siccità e dalle ondate di caldo, distruggono gli habitat nativi della macchia di rose negli Stati Uniti occidentali.",
+            "guardian": "Acqua"
+          }
+        }
+      },
+      "spainCarnation": {
+        "scorfidon": {
+          "SCF-006": {
+            "threat": "Cambiamento climatico",
+            "description": "L’aumento della siccità e delle ondate di caldo nel Mediterraneo minacciano le popolazioni di garofani selvatici e hanno un impatto negativo sulla coltivazione.",
+            "guardian": "Conservazione dell'acqua"
+          },
+          "SCF-007": {
+            "threat": "Perdita di habitat",
+            "description": "L’urbanizzazione e l’espansione agricola riducono gli habitat naturali del Dianthus caryophyllus selvatico.",
+            "guardian": "Aree Protette"
+          },
+          "SCF-008": {
+            "threat": "Epidemie",
+            "description": "Le malattie fungine come l’avvizzimento del Fusarium possono devastare i raccolti commerciali e diffondersi alle popolazioni selvatiche.",
+            "guardian": "Biosicurezza"
+          },
+          "SCF-009": {
+            "threat": "Sfruttamento commerciale",
+            "description": "Le pratiche di coltivazione intensiva possono portare al degrado del suolo e alla dipendenza da input chimici.",
+            "guardian": "Agricoltura sostenibile"
+          },
+          "SCF-010": {
+            "threat": "Ignoranza",
+            "description": "Mancanza di consapevolezza riguardo al ruolo ecologico dei garofani selvatici e alla loro diversità genetica.",
+            "guardian": "Istruzione"
+          }
+        }
+      },
+      "indiaLotus": {
+        "scorfidon": {
+          "SCF-011": {
+            "threat": "Inquinamento idrico",
+            "description": "L’eutrofizzazione e il deflusso chimico degradano gravemente gli habitat acquatici essenziali per la crescita del loto.",
+            "guardian": "Iniziative per l'acqua pulita"
+          },
+          "SCF-012": {
+            "threat": "Perdita di zone umide",
+            "description": "La conversione delle zone umide all’agricoltura e allo sviluppo urbano riduce gli habitat naturali del loto.",
+            "guardian": "Ripristino delle zone umide"
+          },
+          "SCF-013": {
+            "threat": "Specie invasive",
+            "description": "La concorrenza delle piante acquatiche invasive può superare le popolazioni autoctone di loto.",
+            "guardian": "Gestione dell'ecosistema"
+          },
+          "SCF-014": {
+            "threat": "Cambiamento climatico",
+            "description": "I cambiamenti nei modelli delle precipitazioni e nei livelli dell’acqua possono interrompere i cicli di crescita del loto.",
+            "guardian": "Adattamento climatico"
+          },
+          "SCF-015": {
+            "threat": "Raccolto eccessivo",
+            "description": "La raccolta insostenibile di rizomi e semi può avere un impatto sulle popolazioni selvatiche.",
+            "guardian": "Pratiche sostenibili"
+          }
+        }
+      },
+      "pakistanJasmine": {
+        "scorfidon": {
+          "SCF-016": {
+            "threat": "Perdita di habitat",
+            "description": "L’urbanizzazione e l’espansione agricola riducono gli habitat naturali per le specie selvatiche di gelsomino.",
+            "guardian": "Protezione dell'habitat"
+          },
+          "SCF-017": {
+            "threat": "Raccolto eccessivo",
+            "description": "La raccolta intensiva per la produzione di olio essenziale può impoverire le popolazioni selvatiche.",
+            "guardian": "Approvvigionamento sostenibile"
+          },
+          "SCF-018": {
+            "threat": "Parassiti e malattie",
+            "description": "Il gelsomino coltivato è suscettibile a vari parassiti e malattie fungine.",
+            "guardian": "Gestione integrata dei parassiti"
+          },
+          "SCF-019": {
+            "threat": "Cambiamento climatico",
+            "description": "I cambiamenti nella temperatura e nelle precipitazioni possono influenzare la crescita e la fioritura del gelsomino.",
+            "guardian": "Resilienza climatica"
+          },
+          "SCF-020": {
+            "threat": "Ignoranza",
+            "description": "Mancanza di consapevolezza pubblica sull'importanza ecologica delle varietà autoctone di gelsomino.",
+            "guardian": "Educazione botanica"
+          }
+        }
+      },
+      "peruCantuta": {
+        "scorfidon": {
+          "SCF-021": {
+            "threat": "Perdita di habitat",
+            "description": "L'espansione agricola e lo sviluppo urbano nelle Ande riducono l'habitat naturale della cantuta.",
+            "guardian": "Conservazione andina"
+          },
+          "SCF-022": {
+            "threat": "Raccolta eccessiva",
+            "description": "La raccolta insostenibile per il commercio ornamentale e gli usi tradizionali ha un impatto sulle popolazioni selvatiche.",
+            "guardian": "Raccolta sostenibile"
+          },
+          "SCF-023": {
+            "threat": "Cambiamento climatico",
+            "description": "I cambiamenti nella temperatura e nei modelli di precipitazione negli ecosistemi di alta quota minacciano la sopravvivenza della cantuta.",
+            "guardian": "Adattamento dell'altopiano"
+          },
+          "SCF-024": {
+            "threat": "Ignoranza",
+            "description": "Mancanza di consapevolezza sullo stato di conservazione e sull'importanza ecologica della cantuta selvatica.",
+            "guardian": "Educazione comunitaria"
+          },
+          "SCF-025": {
+            "threat": "Deforestazione",
+            "description": "La perdita delle foreste andine native influisce sui microclimi e sulla stabilità del suolo necessari per la cantuta.",
+            "guardian": "Riforestazione"
+          }
+        }
+      },
+      "tanzaniaClove": {
+        "scorfidon": {
+          "SCF-026": {
+            "threat": "Volatilità del mercato",
+            "description": "La fluttuazione dei prezzi globali dei chiodi di garofano può destabilizzare le economie locali e i mezzi di sussistenza degli agricoltori.",
+            "guardian": "Diversificazione economica"
+          },
+          "SCF-027": {
+            "threat": "Cambiamento climatico",
+            "description": "I cambiamenti nelle precipitazioni e nei modelli di temperatura minacciano la salute e la resa degli alberi di chiodi di garofano.",
+            "guardian": "Agricoltura rispettosa del clima"
+          },
+          "SCF-028": {
+            "threat": "Parassiti e malattie",
+            "description": "Gli alberi di chiodi di garofano sono sensibili a vari parassiti e malattie, soprattutto nella monocoltura.",
+            "guardian": "Gestione integrata dei parassiti"
+          },
+          "SCF-029": {
+            "threat": "Perdita di habitat",
+            "description": "L’espansione di altre colture o infrastrutture può ridurre i terreni idonei alla coltivazione dei chiodi di garofano.",
+            "guardian": "Uso sostenibile del territorio"
+          },
+          "SCF-030": {
+            "threat": "Ignoranza",
+            "description": "Mancanza di consapevolezza sulle pratiche agricole sostenibili e sulla salute a lungo termine degli ecosistemi dei chiodi di garofano.",
+            "guardian": "Educazione contadina"
+          }
+        }
+      },
+      "nicaraguaSacuanjoche": {
+        "scorfidon": {
+          "SCF-031": {
+            "threat": "Perdita di habitat",
+            "description": "La deforestazione e l’espansione agricola in America Centrale riducono gli habitat naturali della Plumeria rubra selvatica.",
+            "guardian": "Protezione delle foreste"
+          },
+          "SCF-032": {
+            "threat": "Fungo della ruggine",
+            "description": "Il fungo della ruggine Plumeria può defogliare gravemente gli alberi, compromettendone la salute e il valore estetico.",
+            "guardian": "Gestione delle malattie"
+          },
+          "SCF-033": {
+            "threat": "Cambiamento climatico",
+            "description": "I cambiamenti nella temperatura e nelle precipitazioni possono influenzare la crescita e la fioritura del sacuanjoche.",
+            "guardian": "Adattamento climatico"
+          },
+          "SCF-034": {
+            "threat": "Ignoranza",
+            "description": "Mancanza di consapevolezza pubblica sul ruolo ecologico delle specie autoctone di Plumeria e sulle loro esigenze di conservazione.",
+            "guardian": "Educazione ambientale"
+          },
+          "SCF-035": {
+            "threat": "Raccolta insostenibile",
+            "description": "La raccolta eccessiva di esemplari selvatici per il commercio ornamentale può impoverire le popolazioni locali.",
+            "guardian": "Approvvigionamento etico"
+          }
+        }
+      },
+      "jamaicaLignum": {
+        "scorfidon": {
+          "SCF-036": {
+            "threat": "Sfruttamento eccessivo (registrazione)",
+            "description": "Il disboscamento illegale e la raccolta insostenibile del suo prezioso legname hanno gravemente impoverito le popolazioni.",
+            "guardian": "Lotta al bracconaggio e silvicoltura sostenibile"
+          },
+          "SCF-037": {
+            "threat": "Perdita di habitat",
+            "description": "Lo sviluppo costiero e la conversione del territorio riducono gli habitat delle foreste secche.",
+            "guardian": "Aree Protette e Riforestazione"
+          },
+          "SCF-038": {
+            "threat": "Tasso di crescita lento",
+            "description": "La sua crescita estremamente lenta lo rende altamente vulnerabile alla pressione di raccolta e difficile da recuperare.",
+            "guardian": "Pianificazione della conservazione a lungo termine"
+          },
+          "SCF-039": {
+            "threat": "Cambiamento climatico",
+            "description": "I cambiamenti nell’andamento delle precipitazioni e l’aumento dell’intensità delle tempeste possono avere un impatto sui suoi habitat costieri.",
+            "guardian": "Resilienza costiera"
+          },
+          "SCF-040": {
+            "threat": "Ignoranza",
+            "description": "Mancanza di consapevolezza pubblica sul suo status di pericolo critico e sull’importanza della sua protezione.",
+            "guardian": "Campagne di sensibilizzazione del pubblico"
+          }
+        }
+      },
+      "scotlandThistle": {
+        "scorfidon": {
+          "SCF-041": {
+            "threat": "Degrado dell'habitat",
+            "description": "L'agricoltura intensiva e le pratiche di gestione del territorio riducono gli habitat adatti ai cardi selvatici.",
+            "guardian": "Agricoltura rispettosa della biodiversità"
+          },
+          "SCF-042": {
+            "threat": "Uso di erbicidi",
+            "description": "L'uso diffuso di erbicidi nelle aree agricole e urbane ha un impatto negativo sulle popolazioni di cardi.",
+            "guardian": "Gestione ecologica delle infestanti"
+          },
+          "SCF-043": {
+            "threat": "Cambiamento climatico",
+            "description": "I cambiamenti nei modelli climatici potrebbero alterarne la distribuzione e la capacità competitiva.",
+            "guardian": "Monitoraggio dell'ecosistema"
+          },
+          "SCF-044": {
+            "threat": "Ignoranza",
+            "description": "Spesso vista come un’erbaccia, il suo valore ecologico come pianta impollinatrice è sottovalutato.",
+            "guardian": "Consapevolezza degli impollinatori"
+          },
+          "SCF-045": {
+            "threat": "Frammentazione dell'habitat",
+            "description": "La disconnessione delle aree naturali può limitare il flusso genetico e la resilienza delle popolazioni di cardi.",
+            "guardian": "Corridoi ecologici"
+          }
+        }
+      },
+      "germanyCornflower": {
+        "scorfidon": {
+          "SCF-046": {
+            "threat": "Intensificazione agricola",
+            "description": "Le moderne pratiche agricole, tra cui la monocoltura e l’aratura profonda, distruggono il suo habitat tradizionale.",
+            "guardian": "Agroecologia"
+          },
+          "SCF-047": {
+            "threat": "Uso di erbicidi",
+            "description": "L’uso diffuso di erbicidi ad ampio spettro elimina i fiordalisi dai campi.",
+            "guardian": "Agricoltura sostenibile"
+          },
+          "SCF-048": {
+            "threat": "Perdita di habitat",
+            "description": "Perdita dei tradizionali margini dei campi e dei prati a causa del consolidamento dei terreni.",
+            "guardian": "Corridoi di biodiversità"
+          },
+          "SCF-049": {
+            "threat": "Cambiamento climatico",
+            "description": "I cambiamenti nella temperatura e nelle precipitazioni possono influenzare i suoi cicli di germinazione e crescita.",
+            "guardian": "Adattamento climatico"
+          },
+          "SCF-050": {
+            "threat": "Ignoranza",
+            "description": "Spesso vista come un'erbaccia, la sua importanza ecologica come pianta impollinatrice e simbolo culturale viene trascurata.",
+            "guardian": "Consapevolezza pubblica"
+          }
+        }
+      }
+    }
   }
 }

@@ -854,7 +854,8 @@
           "description": "Une agriculture des plus folles dédiées à cultiver le culte sans la graine : forçant le marché de l'ornement hors d'un cycle libre réduisant de ce fait un appauvrissement irrémédiable dans la lignée pure et ancestrale, isolant et condamnant la résurgence naturelle dans toute sa divine grande pureté.",
           "guardian": "Émancipation et Force Libératoire Par L'Hybridation et La Vocation Multi-Diversifiée De Toutes Semences Génétiques."
         }
-      }
+      },
+      "cultural": "L'œillet symbolise le véritable amour, la passion et la résilience. Depuis le XVIe siècle, elle est liée à la royauté espagnole et est aujourd'hui indissociable du flamenco, des festivités populaires et de l'identité méditerranéenne."
     },
     "indiaLotus": {
       "name": "Inde",
@@ -906,7 +907,8 @@
           "description": "Guerriers de feu sombres de morts infernales ardentes de flammes sans de loi réduisant ses domaines sauvages grandioses.",
           "guardian": "Gardien D'Une Vague Pure Submergente Du Sursaut et Équilibre Absolu Miracle des Terres des Océans. "
         }
-      }
+      },
+      "cultural": "Sacré dans l'hindouisme et le bouddhisme, le lotus représente la beauté divine, la pureté et l'éveil spirituel. Il surgit des eaux boueuses pour fleurir magnifiquement, symbolisant le voyage des ténèbres à la lumière."
     },
     "pakistanJasmine": {
       "name": "Pakistan",
@@ -943,7 +945,8 @@
           "description": "Exactions sans pures aucunes pitié aux lourds d'immenses pur d’écarts des effrénées industrielles folies de massacres s'accaparant tout avec un but affreux sombre aux d’épuisements intolérables de ces miraculeuses beautés floristiques pur sans espoir ! ",
           "guardian": "Protecteurs Sans Peur Du Renouveau Des Sanctuaires Immortels Divins Protégés De Justice Inexorable ! "
         }
-      }
+      },
+      "cultural": "Le jasmin occupe une place particulière dans la culture pakistanaise, souvent utilisé dans les cérémonies religieuses et les célébrations traditionnelles. Il symbolise la pureté, la grâce, la beauté et la pureté spirituelle."
     },
     "peruCantuta": {
       "name": "Pérou",
@@ -1072,7 +1075,8 @@
           "description": "Hôtels et infrastructures détruisant son habitat côtier rocheux et sec.",
           "guardian": "Littoraux protégés"
         }
-      }
+      },
+      "cultural": "La lignum vitae est la fleur nationale de la Jamaïque, symbolisant la force, l'endurance et le patrimoine naturel de l'île."
     },
     "scotlandThistle": {
       "name": "Écosse",
@@ -1114,7 +1118,8 @@
           "description": "Conversion de pâturages grossiers en champs agricoles modernes et uniformes.",
           "guardian": "Réensauvagement"
         }
-      }
+      },
+      "cultural": "Le chardon est la fleur nationale de l'Écosse, symbolisant la résilience, la protection et l'esprit écossais. Selon la légende, il a aidé à défendre l’Écosse contre les envahisseurs nordiques."
     },
     "germanyCornflower": {
       "name": "Allemagne",
@@ -1847,5 +1852,304 @@
     "actionTitle": "Ton prochain geste pour la nature",
     "action": "Cultive des fleurs locales adaptées sans pesticides, laisse des fleurs aux insectes et observe les pollinisateurs.",
     "locked": "Restaure cette fleur pour ouvrir son carnet."
+  },
+  "flowerProfiles": {
+    "ui": {
+      "resultOne": "1 fleur trouvée",
+      "resultMany": "{count} fleurs trouvées",
+      "petals": "pétales"
+    },
+    "profiles": {
+      "usRose": {
+        "scorfidon": {
+          "SCF-001": {
+            "threat": "Changement climatique",
+            "description": "Les changements de température perturbent les cycles de floraison des roses et augmentent le stress dû à la sécheresse dans les zones de culture du sud-ouest américain.",
+            "guardian": "Équilibre naturel"
+          },
+          "SCF-002": {
+            "threat": "Déforestation",
+            "description": "La perte d'habitats naturels de prairies et de forêts réduit les populations d'espèces de roses sauvages (Rosa carolina, Rosa blanda, Rosa woodsii).",
+            "guardian": "Reboisement"
+          },
+          "SCF-003": {
+            "threat": "Exploitation",
+            "description": "La production commerciale intensive de fleurs coupées repose sur une utilisation intensive de pesticides, qui nuisent aux pollinisateurs et dégradent la santé des sols.",
+            "guardian": "Justice florale"
+          },
+          "SCF-004": {
+            "threat": "Ignorance",
+            "description": "L’ignorance généralisée de la maladie de la rosette des roses (RRD) – un virus mortel transmis par les acariens – a entraîné des pertes catastrophiques de roses paysagères à travers l’Amérique du Nord.",
+            "guardian": "Éducation"
+          },
+          "SCF-005": {
+            "threat": "Feu intentionnel",
+            "description": "Les incendies de forêt, exacerbés par la sécheresse et les vagues de chaleur, détruisent les habitats de rosiers indigènes dans l’ouest des États-Unis.",
+            "guardian": "Eau"
+          }
+        }
+      },
+      "spainCarnation": {
+        "scorfidon": {
+          "SCF-006": {
+            "threat": "Changement climatique",
+            "description": "L'augmentation de la sécheresse et des vagues de chaleur en Méditerranée menace les populations d'œillets sauvages et a un impact sur la culture.",
+            "guardian": "Conservation de l'eau"
+          },
+          "SCF-007": {
+            "threat": "Perte d'habitat",
+            "description": "L'urbanisation et l'expansion agricole réduisent les habitats naturels du Dianthus caryophyllus sauvage.",
+            "guardian": "Aires protégées"
+          },
+          "SCF-008": {
+            "threat": "Épidémies de maladies",
+            "description": "Les maladies fongiques comme la fusariose peuvent dévaster les cultures commerciales et se propager aux populations sauvages.",
+            "guardian": "Biosécurité"
+          },
+          "SCF-009": {
+            "threat": "Exploitation commerciale",
+            "description": "Les pratiques agricoles intensives peuvent conduire à une dégradation des sols et à une dépendance aux intrants chimiques.",
+            "guardian": "Agriculture durable"
+          },
+          "SCF-010": {
+            "threat": "Ignorance",
+            "description": "Manque de sensibilisation au rôle écologique des œillets sauvages et à leur diversité génétique.",
+            "guardian": "Éducation"
+          }
+        }
+      },
+      "indiaLotus": {
+        "scorfidon": {
+          "SCF-011": {
+            "threat": "Pollution de l'eau",
+            "description": "L'eutrophisation et le ruissellement chimique dégradent gravement les habitats aquatiques essentiels à la croissance du lotus.",
+            "guardian": "Initiatives pour une eau propre"
+          },
+          "SCF-012": {
+            "threat": "Perte de zones humides",
+            "description": "La conversion des zones humides pour l’agriculture et le développement urbain réduit les habitats naturels des lotus.",
+            "guardian": "Restauration des zones humides"
+          },
+          "SCF-013": {
+            "threat": "Espèces envahissantes",
+            "description": "La concurrence des plantes aquatiques envahissantes peut supplanter les populations indigènes de lotus.",
+            "guardian": "Gestion des écosystèmes"
+          },
+          "SCF-014": {
+            "threat": "Changement climatique",
+            "description": "Les changements dans les régimes de précipitations et les niveaux d’eau peuvent perturber les cycles de croissance du lotus.",
+            "guardian": "Adaptation au climat"
+          },
+          "SCF-015": {
+            "threat": "Surexploitation",
+            "description": "La récolte non durable des rhizomes et des graines peut avoir un impact sur les populations sauvages.",
+            "guardian": "Pratiques durables"
+          }
+        }
+      },
+      "pakistanJasmine": {
+        "scorfidon": {
+          "SCF-016": {
+            "threat": "Perte d'habitat",
+            "description": "L'urbanisation et l'expansion agricole réduisent les habitats naturels des espèces de jasmin sauvages.",
+            "guardian": "Protection de l'habitat"
+          },
+          "SCF-017": {
+            "threat": "Surexploitation",
+            "description": "La récolte intensive pour la production d’huiles essentielles peut épuiser les populations sauvages.",
+            "guardian": "Approvisionnement durable"
+          },
+          "SCF-018": {
+            "threat": "Ravageurs et maladies",
+            "description": "Le jasmin cultivé est sensible à divers ravageurs et maladies fongiques.",
+            "guardian": "Lutte intégrée contre les nuisibles"
+          },
+          "SCF-019": {
+            "threat": "Changement climatique",
+            "description": "Les changements de température et de précipitations peuvent affecter la croissance et la floraison du jasmin.",
+            "guardian": "Résilience climatique"
+          },
+          "SCF-020": {
+            "threat": "Ignorance",
+            "description": "Manque de sensibilisation du public à l’importance écologique des variétés indigènes de jasmin.",
+            "guardian": "Éducation botanique"
+          }
+        }
+      },
+      "peruCantuta": {
+        "scorfidon": {
+          "SCF-021": {
+            "threat": "Perte d'habitat",
+            "description": "L'expansion agricole et le développement urbain dans les Andes réduisent l'habitat naturel de Cantuta.",
+            "guardian": "Conservation andine"
+          },
+          "SCF-022": {
+            "threat": "Surcollecte",
+            "description": "La récolte non durable pour le commerce des plantes ornementales et les usages traditionnels a un impact sur les populations sauvages.",
+            "guardian": "Récolte durable"
+          },
+          "SCF-023": {
+            "threat": "Changement climatique",
+            "description": "Les changements de température et de précipitations dans les écosystèmes de haute altitude menacent la survie de cantuta.",
+            "guardian": "Adaptation des hautes terres"
+          },
+          "SCF-024": {
+            "threat": "Ignorance",
+            "description": "Manque de sensibilisation à l’état de conservation et à l’importance écologique de la cantuta sauvage.",
+            "guardian": "Éducation communautaire"
+          },
+          "SCF-025": {
+            "threat": "Déforestation",
+            "description": "La perte des forêts andines indigènes a un impact sur les microclimats et la stabilité des sols nécessaires à la cantuta.",
+            "guardian": "Reboisement"
+          }
+        }
+      },
+      "tanzaniaClove": {
+        "scorfidon": {
+          "SCF-026": {
+            "threat": "Volatilité du marché",
+            "description": "La fluctuation des prix mondiaux des clous de girofle peut déstabiliser les économies locales et les moyens de subsistance des agriculteurs.",
+            "guardian": "Diversification économique"
+          },
+          "SCF-027": {
+            "threat": "Changement climatique",
+            "description": "Les changements dans les régimes de précipitations et de température menacent la santé et le rendement des girofliers.",
+            "guardian": "Agriculture intelligente face au climat"
+          },
+          "SCF-028": {
+            "threat": "Ravageurs et maladies",
+            "description": "Les clous de girofle sont sensibles à divers ravageurs et maladies, notamment en monoculture.",
+            "guardian": "Lutte intégrée contre les nuisibles"
+          },
+          "SCF-029": {
+            "threat": "Perte d'habitat",
+            "description": "L’expansion d’autres cultures ou infrastructures peut réduire les terres propices à la culture du clou de girofle.",
+            "guardian": "Utilisation durable des terres"
+          },
+          "SCF-030": {
+            "threat": "Ignorance",
+            "description": "Manque de sensibilisation aux pratiques agricoles durables et à la santé à long terme des écosystèmes de clous de girofle.",
+            "guardian": "Éducation des agriculteurs"
+          }
+        }
+      },
+      "nicaraguaSacuanjoche": {
+        "scorfidon": {
+          "SCF-031": {
+            "threat": "Perte d'habitat",
+            "description": "La déforestation et l'expansion agricole en Amérique centrale réduisent les habitats naturels du Plumeria rubra sauvage.",
+            "guardian": "Protection des forêts"
+          },
+          "SCF-032": {
+            "threat": "Champignon de rouille",
+            "description": "Le champignon de la rouille du Plumeria peut gravement défolier les arbres, ce qui a un impact sur leur santé et leur valeur esthétique.",
+            "guardian": "Gestion des maladies"
+          },
+          "SCF-033": {
+            "threat": "Changement climatique",
+            "description": "Les changements de température et de précipitations peuvent affecter la croissance et la floraison du sacuanjoche.",
+            "guardian": "Adaptation au climat"
+          },
+          "SCF-034": {
+            "threat": "Ignorance",
+            "description": "Manque de sensibilisation du public au rôle écologique des espèces indigènes de Plumeria et à leurs besoins en matière de conservation.",
+            "guardian": "Éducation environnementale"
+          },
+          "SCF-035": {
+            "threat": "Récolte non durable",
+            "description": "La surcollecte de spécimens sauvages à des fins commerciales ornementales peut épuiser les populations locales.",
+            "guardian": "Approvisionnement éthique"
+          }
+        }
+      },
+      "jamaicaLignum": {
+        "scorfidon": {
+          "SCF-036": {
+            "threat": "Surexploitation (exploitation forestière)",
+            "description": "L’exploitation forestière illégale et la récolte non durable de son précieux bois ont gravement décimé les populations.",
+            "guardian": "Lutte contre le braconnage et foresterie durable"
+          },
+          "SCF-037": {
+            "threat": "Perte d'habitat",
+            "description": "Le développement côtier et la conversion des terres réduisent ses habitats forestiers secs.",
+            "guardian": "Aires protégées et reboisement"
+          },
+          "SCF-038": {
+            "threat": "Taux de croissance lent",
+            "description": "Sa croissance extrêmement lente le rend très vulnérable à la pression des récoltes et difficile à récupérer.",
+            "guardian": "Planification de la conservation à long terme"
+          },
+          "SCF-039": {
+            "threat": "Changement climatique",
+            "description": "Les changements dans les régimes de précipitations et l’intensité accrue des tempêtes peuvent avoir un impact sur ses habitats côtiers.",
+            "guardian": "Résilience côtière"
+          },
+          "SCF-040": {
+            "threat": "Ignorance",
+            "description": "Manque de sensibilisation du public à son statut d’espèce en danger critique d’extinction et à l’importance de sa protection.",
+            "guardian": "Campagnes de sensibilisation du public"
+          }
+        }
+      },
+      "scotlandThistle": {
+        "scorfidon": {
+          "SCF-041": {
+            "threat": "Dégradation de l'habitat",
+            "description": "L’agriculture intensive et les pratiques de gestion des terres réduisent les habitats propices aux chardons sauvages.",
+            "guardian": "Une agriculture respectueuse de la biodiversité"
+          },
+          "SCF-042": {
+            "threat": "Utilisation d'herbicides",
+            "description": "L'utilisation généralisée d'herbicides dans les zones agricoles et urbaines a un impact négatif sur les populations de chardons.",
+            "guardian": "Gestion écologique des mauvaises herbes"
+          },
+          "SCF-043": {
+            "threat": "Changement climatique",
+            "description": "Les changements dans les régimes climatiques pourraient modifier sa répartition et sa capacité concurrentielle.",
+            "guardian": "Surveillance des écosystèmes"
+          },
+          "SCF-044": {
+            "threat": "Ignorance",
+            "description": "Souvent considérée comme une mauvaise herbe, sa valeur écologique en tant que plante pollinisatrice est sous-estimée.",
+            "guardian": "Sensibilisation aux pollinisateurs"
+          },
+          "SCF-045": {
+            "threat": "Fragmentation de l'habitat",
+            "description": "La déconnexion des zones naturelles peut limiter le flux génétique et la résilience des populations de chardons.",
+            "guardian": "Couloirs écologiques"
+          }
+        }
+      },
+      "germanyCornflower": {
+        "scorfidon": {
+          "SCF-046": {
+            "threat": "Intensification agricole",
+            "description": "Les pratiques agricoles modernes, notamment la monoculture et le labour profond, détruisent son habitat traditionnel.",
+            "guardian": "Agroécologie"
+          },
+          "SCF-047": {
+            "threat": "Utilisation d'herbicides",
+            "description": "L'utilisation généralisée d'herbicides à large spectre élimine les bleuets des champs.",
+            "guardian": "Agriculture durable"
+          },
+          "SCF-048": {
+            "threat": "Perte d'habitat",
+            "description": "Perte des marges de champs et des prairies traditionnelles en raison du remembrement des terres.",
+            "guardian": "Couloirs de biodiversité"
+          },
+          "SCF-049": {
+            "threat": "Changement climatique",
+            "description": "Les changements de température et de précipitations peuvent affecter ses cycles de germination et de croissance.",
+            "guardian": "Adaptation au climat"
+          },
+          "SCF-050": {
+            "threat": "Ignorance",
+            "description": "Souvent considérée comme une mauvaise herbe, son importance écologique en tant que plante pollinisatrice et symbole culturel est négligée.",
+            "guardian": "Sensibilisation du public"
+          }
+        }
+      }
+    }
   }
 }

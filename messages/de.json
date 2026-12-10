@@ -854,7 +854,8 @@
           "description": "Industrielle Schnittblumenproduktion gefährdet die Erhaltung der genetischen Vielfalt.",
           "guardian": "Genetische Artenvielfalt"
         }
-      }
+      },
+      "cultural": "Die Nelke symbolisiert wahre Liebe, Leidenschaft und Widerstandsfähigkeit. Seit dem 16. Jahrhundert ist es mit dem spanischen Königshaus verbunden und ist heute untrennbar mit Flamenco, Volksfesten und mediterraner Identität verbunden."
     },
     "indiaLotus": {
       "name": "Indien",
@@ -906,7 +907,8 @@
           "description": "Das absichtliche Abbrennen von Feuchtgebietsrändern zur Landumwandlung zerstört Lotussamenbanken und Rhizomnetzwerke.",
           "guardian": "Wasser"
         }
-      }
+      },
+      "cultural": "Der im Hinduismus und Buddhismus heilige Lotus steht für göttliche Schönheit, Reinheit und spirituelles Erwachen. Es erhebt sich aus schlammigen Gewässern und blüht prächtig, was den Weg von der Dunkelheit zum Licht symbolisiert."
     },
     "pakistanJasmine": {
       "name": "Pakistan",
@@ -943,7 +945,8 @@
           "description": "Das unkontrollierte Pflücken von Wildblumen zur Gewinnung ätherischer Öle verringert die natürliche Samenbildung.",
           "guardian": "Nachhaltige Ernte"
         }
-      }
+      },
+      "cultural": "Jasmin nimmt in der pakistanischen Kultur einen besonderen Platz ein und wird oft bei religiösen Zeremonien und traditionellen Festen verwendet. Es symbolisiert Reinheit, Anmut, Schönheit und spirituelle Reinheit."
     },
     "peruCantuta": {
       "name": "Peru",
@@ -1072,7 +1075,8 @@
           "description": "Hotels und Infrastruktur zerstören den natürlichen Lebensraum der felsigen, trockenen Küste.",
           "guardian": "Geschützte Küsten"
         }
-      }
+      },
+      "cultural": "Der Lignum Vitae ist Jamaikas Nationalblume und symbolisiert Stärke, Ausdauer und das Naturerbe der Insel."
     },
     "scotlandThistle": {
       "name": "Schottland",
@@ -1114,7 +1118,8 @@
           "description": "Umwandlung von Magerweiden in einheitliche moderne landwirtschaftliche Felder.",
           "guardian": "Wiederaufbau"
         }
-      }
+      },
+      "cultural": "Die Distel ist Schottlands Nationalblume und symbolisiert Widerstandskraft, Schutz und den schottischen Geist. Der Legende nach trug es dazu bei, Schottland vor nordischen Eindringlingen zu verteidigen."
     },
     "germanyCornflower": {
       "name": "Deutschland",
@@ -1848,5 +1853,304 @@
     "actionTitle": "Dein nächster Schritt für die Natur",
     "action": "Pflanze geeignete heimische Blumen ohne Pestizide, lasse Blüten für Insekten stehen und beobachte ihre Bestäuber.",
     "locked": "Stelle diese Blume wieder her, um ihr Blumenbuch zu öffnen."
+  },
+  "flowerProfiles": {
+    "ui": {
+      "resultOne": "1 Blume gefunden",
+      "resultMany": "{count} Blumen gefunden",
+      "petals": "Blütenblätter"
+    },
+    "profiles": {
+      "usRose": {
+        "scorfidon": {
+          "SCF-001": {
+            "threat": "Klimawandel",
+            "description": "Veränderte Temperaturmuster stören die Rosenblütenzyklen und erhöhen den Dürrestress in den Anbaugebieten im gesamten amerikanischen Südwesten.",
+            "guardian": "Natürliches Gleichgewicht"
+          },
+          "SCF-002": {
+            "threat": "Abholzung",
+            "description": "Der Verlust einheimischer Wiesen- und Waldlebensräume verringert die Populationen wilder Rosenarten (Rosa carolina, Rosa blanda, Rosa woodsii).",
+            "guardian": "Wiederaufforstung"
+          },
+          "SCF-003": {
+            "threat": "Ausbeutung",
+            "description": "Der intensive kommerzielle Schnittblumenanbau ist auf den starken Einsatz von Pestiziden angewiesen, was Bestäubern schadet und die Bodengesundheit beeinträchtigt.",
+            "guardian": "Blumengerechtigkeit"
+          },
+          "SCF-004": {
+            "threat": "Unwissenheit",
+            "description": "Die weit verbreitete Unkenntnis der Rose Rosette Disease (RRD) – eines tödlichen, durch Milben übertragenen Virus – hat in ganz Nordamerika zu katastrophalen Verlusten bei Landschaftsrosen geführt.",
+            "guardian": "Bildung"
+          },
+          "SCF-005": {
+            "threat": "Absichtlicher Brand",
+            "description": "Waldbrände, die durch Dürre und Hitzewellen verschärft werden, zerstören einheimische Lebensräume im Rosenbuschland im Westen der Vereinigten Staaten.",
+            "guardian": "Wasser"
+          }
+        }
+      },
+      "spainCarnation": {
+        "scorfidon": {
+          "SCF-006": {
+            "threat": "Klimawandel",
+            "description": "Zunehmende Dürre und Hitzewellen im Mittelmeer bedrohen die Wildnelkenpopulationen und beeinträchtigen den Anbau.",
+            "guardian": "Wasserschutz"
+          },
+          "SCF-007": {
+            "threat": "Lebensraumverlust",
+            "description": "Urbanisierung und landwirtschaftliche Expansion verringern die natürlichen Lebensräume für wildlebenden Dianthus caryophyllus.",
+            "guardian": "Schutzgebiete"
+          },
+          "SCF-008": {
+            "threat": "Krankheitsausbrüche",
+            "description": "Pilzkrankheiten wie die Fusarium-Welke können kommerzielle Nutzpflanzen zerstören und sich auf Wildpopulationen ausbreiten.",
+            "guardian": "Biosicherheit"
+          },
+          "SCF-009": {
+            "threat": "Kommerzielle Ausbeutung",
+            "description": "Intensive Anbaupraktiken können zu einer Verschlechterung der Bodenqualität und zur Abhängigkeit von Chemikalien führen.",
+            "guardian": "Nachhaltige Landwirtschaft"
+          },
+          "SCF-010": {
+            "threat": "Unwissenheit",
+            "description": "Mangelndes Bewusstsein hinsichtlich der ökologischen Rolle wilder Nelken und ihrer genetischen Vielfalt.",
+            "guardian": "Bildung"
+          }
+        }
+      },
+      "indiaLotus": {
+        "scorfidon": {
+          "SCF-011": {
+            "threat": "Wasserverschmutzung",
+            "description": "Eutrophierung und chemischer Abfluss beeinträchtigen die für das Lotuswachstum wichtigen aquatischen Lebensräume erheblich.",
+            "guardian": "Initiativen für sauberes Wasser"
+          },
+          "SCF-012": {
+            "threat": "Verlust von Feuchtgebieten",
+            "description": "Die Umwandlung von Feuchtgebieten für Landwirtschaft und Stadtentwicklung verringert die natürlichen Lebensräume von Lotuspflanzen.",
+            "guardian": "Wiederherstellung von Feuchtgebieten"
+          },
+          "SCF-013": {
+            "threat": "Invasive Arten",
+            "description": "Die Konkurrenz durch invasive Wasserpflanzen kann einheimische Lotuspopulationen verdrängen.",
+            "guardian": "Ökosystemmanagement"
+          },
+          "SCF-014": {
+            "threat": "Klimawandel",
+            "description": "Änderungen im Niederschlagsmuster und im Wasserstand können die Wachstumszyklen der Lotusblume stören.",
+            "guardian": "Klimaanpassung"
+          },
+          "SCF-015": {
+            "threat": "Überernte",
+            "description": "Eine nicht nachhaltige Ernte von Rhizomen und Samen kann Auswirkungen auf Wildpopulationen haben.",
+            "guardian": "Nachhaltige Praktiken"
+          }
+        }
+      },
+      "pakistanJasmine": {
+        "scorfidon": {
+          "SCF-016": {
+            "threat": "Lebensraumverlust",
+            "description": "Urbanisierung und landwirtschaftliche Expansion verringern die natürlichen Lebensräume wilder Jasminarten.",
+            "guardian": "Lebensraumschutz"
+          },
+          "SCF-017": {
+            "threat": "Überernte",
+            "description": "Eine intensive Ernte zur Herstellung ätherischer Öle kann zur Dezimierung der Wildpopulationen führen.",
+            "guardian": "Nachhaltige Beschaffung"
+          },
+          "SCF-018": {
+            "threat": "Schädlinge und Krankheiten",
+            "description": "Kulturjasmin ist anfällig für verschiedene Schädlinge und Pilzkrankheiten.",
+            "guardian": "Integriertes Schädlingsmanagement"
+          },
+          "SCF-019": {
+            "threat": "Klimawandel",
+            "description": "Änderungen der Temperatur und der Niederschlagsmuster können das Wachstum und die Blüte des Jasmins beeinträchtigen.",
+            "guardian": "Klimaresilienz"
+          },
+          "SCF-020": {
+            "threat": "Unwissenheit",
+            "description": "Mangelndes öffentliches Bewusstsein für die ökologische Bedeutung einheimischer Jasminsorten.",
+            "guardian": "Botanische Bildung"
+          }
+        }
+      },
+      "peruCantuta": {
+        "scorfidon": {
+          "SCF-021": {
+            "threat": "Lebensraumverlust",
+            "description": "Die Ausweitung der Landwirtschaft und die Stadtentwicklung in den Anden verringern den natürlichen Lebensraum von Cantuta.",
+            "guardian": "Andenschutz"
+          },
+          "SCF-022": {
+            "threat": "Übersammlung",
+            "description": "Nicht nachhaltiger Holzeinschlag für den Zierpflanzenhandel und für traditionelle Zwecke hat Auswirkungen auf die Wildpopulationen.",
+            "guardian": "Nachhaltige Ernte"
+          },
+          "SCF-023": {
+            "threat": "Klimawandel",
+            "description": "Änderungen der Temperatur- und Niederschlagsmuster in hochgelegenen Ökosystemen gefährden das Überleben von Cantuta.",
+            "guardian": "Highland-Anpassung"
+          },
+          "SCF-024": {
+            "threat": "Unwissenheit",
+            "description": "Mangelndes Bewusstsein über den Erhaltungszustand und die ökologische Bedeutung wilder Cantuta.",
+            "guardian": "Gemeinschaftsbildung"
+          },
+          "SCF-025": {
+            "threat": "Abholzung",
+            "description": "Der Verlust einheimischer Andenwälder wirkt sich auf das Mikroklima und die Bodenstabilität aus, die für Cantuta erforderlich sind.",
+            "guardian": "Wiederaufforstung"
+          }
+        }
+      },
+      "tanzaniaClove": {
+        "scorfidon": {
+          "SCF-026": {
+            "threat": "Marktvolatilität",
+            "description": "Schwankende globale Preise für Nelken können die lokale Wirtschaft und den Lebensunterhalt der Landwirte destabilisieren.",
+            "guardian": "Wirtschaftliche Diversifizierung"
+          },
+          "SCF-027": {
+            "threat": "Klimawandel",
+            "description": "Änderungen der Niederschlags- und Temperaturmuster gefährden die Gesundheit und den Ertrag von Nelkenbäumen.",
+            "guardian": "Klimafreundliche Landwirtschaft"
+          },
+          "SCF-028": {
+            "threat": "Schädlinge und Krankheiten",
+            "description": "Besonders in Monokultur sind Nelkenbäume anfällig für verschiedene Schädlinge und Krankheiten.",
+            "guardian": "Integriertes Schädlingsmanagement"
+          },
+          "SCF-029": {
+            "threat": "Lebensraumverlust",
+            "description": "Durch die Ausweitung anderer Kulturpflanzen oder der Infrastruktur kann die Fläche, die für den Nelkenanbau geeignet ist, verringert werden.",
+            "guardian": "Nachhaltige Landnutzung"
+          },
+          "SCF-030": {
+            "threat": "Unwissenheit",
+            "description": "Mangelndes Bewusstsein für nachhaltige Anbaumethoden und die langfristige Gesundheit von Nelkenökosystemen.",
+            "guardian": "Bauernausbildung"
+          }
+        }
+      },
+      "nicaraguaSacuanjoche": {
+        "scorfidon": {
+          "SCF-031": {
+            "threat": "Lebensraumverlust",
+            "description": "Abholzung und landwirtschaftliche Ausweitung in Mittelamerika verringern die natürlichen Lebensräume der wilden Plumeria rubra.",
+            "guardian": "Waldschutz"
+          },
+          "SCF-032": {
+            "threat": "Rostpilz",
+            "description": "Plumeria-Rostpilz kann Bäume stark entlauben und ihre Gesundheit und ihren ästhetischen Wert beeinträchtigen.",
+            "guardian": "Krankheitsmanagement"
+          },
+          "SCF-033": {
+            "threat": "Klimawandel",
+            "description": "Änderungen der Temperatur und der Niederschlagsmuster können das Wachstum und die Blüte von Sacuanjoche beeinflussen.",
+            "guardian": "Klimaanpassung"
+          },
+          "SCF-034": {
+            "threat": "Unwissenheit",
+            "description": "Mangelndes öffentliches Bewusstsein für die ökologische Rolle einheimischer Plumeria-Arten und ihre Erhaltungsbedürfnisse.",
+            "guardian": "Umwelterziehung"
+          },
+          "SCF-035": {
+            "threat": "Nicht nachhaltige Ernte",
+            "description": "Das übermäßige Sammeln von Wildexemplaren für den Zierhandel kann zu einer Dezimierung der lokalen Populationen führen.",
+            "guardian": "Ethische Beschaffung"
+          }
+        }
+      },
+      "jamaicaLignum": {
+        "scorfidon": {
+          "SCF-036": {
+            "threat": "Raubbau (Protokollierung)",
+            "description": "Der illegale Holzeinschlag und die nicht nachhaltige Ernte des wertvollen Holzes haben zu einer starken Dezimierung der Populationen geführt.",
+            "guardian": "Anti-Wilderei und nachhaltige Forstwirtschaft"
+          },
+          "SCF-037": {
+            "threat": "Lebensraumverlust",
+            "description": "Küstenentwicklung und Landumwandlung verringern die Trockenwaldlebensräume.",
+            "guardian": "Schutzgebiete und Wiederaufforstung"
+          },
+          "SCF-038": {
+            "threat": "Langsame Wachstumsrate",
+            "description": "Aufgrund seines extrem langsamen Wachstums ist es sehr anfällig für Erntedruck und schwer zu erholen.",
+            "guardian": "Langfristige Naturschutzplanung"
+          },
+          "SCF-039": {
+            "threat": "Klimawandel",
+            "description": "Veränderungen in den Niederschlagsmustern und eine erhöhte Sturmintensität können sich auf die Küstenlebensräume auswirken.",
+            "guardian": "Küstenresilienz"
+          },
+          "SCF-040": {
+            "threat": "Unwissenheit",
+            "description": "Mangelndes öffentliches Bewusstsein für den Status des vom Aussterben bedrohten Tiers und die Bedeutung seines Schutzes.",
+            "guardian": "Kampagnen zur Sensibilisierung der Öffentlichkeit"
+          }
+        }
+      },
+      "scotlandThistle": {
+        "scorfidon": {
+          "SCF-041": {
+            "threat": "Verschlechterung des Lebensraums",
+            "description": "Intensive Landwirtschaft und Landbewirtschaftungspraktiken reduzieren geeignete Lebensräume für wilde Disteln.",
+            "guardian": "Biodiversitätsfreundliche Landwirtschaft"
+          },
+          "SCF-042": {
+            "threat": "Verwendung von Herbiziden",
+            "description": "Der weit verbreitete Einsatz von Herbiziden in landwirtschaftlichen und städtischen Gebieten wirkt sich negativ auf die Distelpopulationen aus.",
+            "guardian": "Ökologisches Unkrautmanagement"
+          },
+          "SCF-043": {
+            "threat": "Klimawandel",
+            "description": "Veränderungen in den Klimamustern könnten seine Verbreitung und Wettbewerbsfähigkeit verändern.",
+            "guardian": "Ökosystemüberwachung"
+          },
+          "SCF-044": {
+            "threat": "Unwissenheit",
+            "description": "Oft als Unkraut betrachtet, wird sein ökologischer Wert als Bestäuberpflanze unterschätzt.",
+            "guardian": "Bewusstsein für Bestäuber"
+          },
+          "SCF-045": {
+            "threat": "Fragmentierung des Lebensraums",
+            "description": "Die Trennung natürlicher Gebiete kann den Genfluss und die Widerstandsfähigkeit von Distelpopulationen einschränken.",
+            "guardian": "Ökologische Korridore"
+          }
+        }
+      },
+      "germanyCornflower": {
+        "scorfidon": {
+          "SCF-046": {
+            "threat": "Intensivierung der Landwirtschaft",
+            "description": "Moderne landwirtschaftliche Praktiken, einschließlich Monokultur und Tiefpflügen, zerstören seinen traditionellen Lebensraum.",
+            "guardian": "Agrarökologie"
+          },
+          "SCF-047": {
+            "threat": "Verwendung von Herbiziden",
+            "description": "Durch den weit verbreiteten Einsatz von Breitbandherbiziden werden Kornblumen von den Feldern verdrängt.",
+            "guardian": "Nachhaltige Landwirtschaft"
+          },
+          "SCF-048": {
+            "threat": "Lebensraumverlust",
+            "description": "Verlust traditioneller Ackerränder und Wiesen durch Flurbereinigung.",
+            "guardian": "Biodiversitätskorridore"
+          },
+          "SCF-049": {
+            "threat": "Klimawandel",
+            "description": "Änderungen der Temperatur und der Niederschlagsmuster können sich auf die Keim- und Wachstumszyklen auswirken.",
+            "guardian": "Klimaanpassung"
+          },
+          "SCF-050": {
+            "threat": "Unwissenheit",
+            "description": "Oft als Unkraut betrachtet, wird seine ökologische Bedeutung als Bestäuberpflanze und kulturelles Symbol übersehen.",
+            "guardian": "Öffentliches Bewusstsein"
+          }
+        }
+      }
+    }
   }
 }
